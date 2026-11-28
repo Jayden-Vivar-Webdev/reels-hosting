@@ -1,0 +1,8 @@
+The Bunny Man (Fairfax County, Virginia, Oct 1970). Format: "the legend that turned out to be true".
+bunny.js is inserted into scene.html before window.render. Kokoro preview (vo.py with SPD=1.32 VSPD=1.25 env overrides; quotes in am_fenrir:low)
+because ElevenLabs returned quota_exceeded (0 credits) on 2026-11-29 (9:43 am slot). wind/crickets synthesized inline; roofsfx.py for thump.
+mix.py: glitch gain 0.05 and hush mask held 0.6 s past the scene end (the drone coming back masked the first word of the next line). MUSIC=0.13 with music_tc.py.
+Sources: research.fairfaxcounty.gov/local-history/bunnyman (Brian Conley, FCPL; reproduces 1970 Washington Post articles + FCPD report);
+washingtonian.com 2015 (Matt Blitz); en.wikipedia.org/wiki/Bunny_Man; ghostsofdc.org 2025 (AI-assisted, used only for agreement).
+Left out (sources disagree or single source): exact dates (Oct 18/19, Oct 29/31), weight, which window side, what happened to the hatchet afterwards,
+the fiancee's capirote account, number of later sightings, the guard's name, the "chop off your head" quote variant.
