@@ -845,5 +845,15 @@
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
   "video": "nexa/videos/qr-code-trap/qr-code-trap_preview_silent.mp4",
   "note": "5:17 pm reel slot. Facts per QR generator support docs (qr-code-generator.com, the-qrcode-generator.com, qrstuff): dynamic codes route through the provider and can be deactivated when a trial/subscription ends; static codes encode the URL directly and don't expire. QR pattern in the video is random and not scannable. Made-up business only. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py, capcheck + synccheck."
+ },
+ {
+  "slug": "internet-stories-ep13-pizzanet",
+  "format": "reel",
+  "topic": "Internet Stories ep.13: PizzaNet. Pizza Hut + SCO (Santa Cruz software company) pilot launched Aug 22 1994 in the Santa Cruz area (SCO/Pizza Hut press release); web form (Mosaic) -> central server at Pizza Hut HQ in Wichita, Kansas -> relayed to the nearest store, which phoned first-time users to verify; money changed hands at delivery; Pizza Hut says first order was a large pepperoni, mushrooms, extra cheese (QSR); reporter reportedly asked 'Does the pizza actually come out of the computer?' (Santa Cruz Tech Beat 2016, ex-SCO PR). Google founded 1998. Lesson: let customers book/order/quote on your site, reply to enquiries fast. Made-up business Saltbush Plumbing, Ballarat.",
+  "posted": false,
+  "approved": false,
+  "post_on": "2026-11-29",
+  "created": "2026-11-29 20:40 AEDT",
+  "note": "8:17 pm reel slot. SILENT PREVIEW: ElevenLabs returned quota_exceeded (0 credits remaining) so not voiced; timings estimated (est_timing.py). After a working key: vo_el.py, join2.py, align.py, build_modern.py, render, mix.py (needs sfx/ + rewrite of cue list for 12 lines), capcheck + synccheck + transcript. capcheck 0 problems on preview."
  }
 ]
