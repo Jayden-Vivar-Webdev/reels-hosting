@@ -808,5 +808,28 @@
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
   "video": "nexa/videos/favicon-fix/favicon-fix_preview_silent.mp4",
   "note": "11:17 am reel slot. Facts per Google Search Central 'Define a favicon to show in search results' (square, recommended larger than 48x48; default icon if none). Made-up businesses only. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py, capcheck + synccheck."
+ },
+ {
+  "slug": "website-security-5",
+  "format": "carousel",
+  "topic": "5 boring website security habits (made-up Coastline Pool Care): 2-step login (MFA) on website admin/hosting/domain/email, email is the master key (password resets) + password manager, updates + delete unused plugins, one login per person/remove ex staff and old web devs, backups stored elsewhere + test restore. CTA: cyber.gov.au free small business guides.",
+  "hook": "Your website's front door is probably unlocked",
+  "style": "navy photo style (google-reviews-5 template): CC0 photo top fading to navy, outlined lavender numbers, DM Sans ExtraBold, white UI cards, Why it hurts + Fix. Chosen to vary from the last two light carousels.",
+  "media": [
+   "nexa/images/website-security-5/01.jpg",
+   "nexa/images/website-security-5/02.jpg",
+   "nexa/images/website-security-5/03.jpg",
+   "nexa/images/website-security-5/04.jpg",
+   "nexa/images/website-security-5/05.jpg",
+   "nexa/images/website-security-5/06.jpg",
+   "nexa/images/website-security-5/07.jpg"
+  ],
+  "caption": "Your website's front door is probably unlocked 🔑\n\n5 boring security habits that keep your site (and your domain) yours. Most take 10 minutes. Save this and do them this week.\n\nWhich one have you never done? Be honest in the comments 👇\n\nWebsite tips from the team at Nexa Web Development. Follow @nexaweb_dev for more.\n\n#websitesecurity #cybersecurity #smallbusinessaustralia #smallbusinesstips #websitetips #wordpress #webdesign #tradie",
+  "created": "2026-11-29 13:45 AEDT",
+  "post_on": "2026-11-29",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "1:17 pm carousel slot. Advice only, no stats. Checked against cyber.gov.au small business handbook (MFA, updates, backups, access). No dashes."
  }
 ]
