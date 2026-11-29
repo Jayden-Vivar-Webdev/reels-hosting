@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#F4F1EA}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A82A8}
+.mono{font-family:'DejaVu Sans Mono',monospace;letter-spacing:-.02em}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div id="cap"></div><div id="tag">WEBSITE TIP · QR CODES</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+function at(p,d,html,x,y,o={}){if(y>800&&o.c!==false)x-=40;const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const bar=(w,c='#E8E5F0',h=20)=>`<div style="height:${h}px;width:${w}%;background:${c};border-radius:6px;margin:14px 0"></div>`;
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+// stamp that slams in (scale from 1.6)
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h,scrollY=0){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative"><div style="position:absolute;left:0;right:0;top:${-scrollY}px">${inner}</div><div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',TEAL='#0E7C66';
+const DOM='tallowoodpest.com.au', THEIRS='free-qr-site.link/k8Td2';
+// fake (non-scannable) QR pattern, seeded
+function qr(sz,dim=false){const N=25,c=sz/N;let r=7,s='';const rnd=()=>{r=(r*16807)%2147483647;return r/2147483647};
+ const fin=(x,y)=>`<rect x="${x*c}" y="${y*c}" width="${7*c}" height="${7*c}" fill="${NAVY}"/><rect x="${(x+1)*c}" y="${(y+1)*c}" width="${5*c}" height="${5*c}" fill="#fff"/><rect x="${(x+2)*c}" y="${(y+2)*c}" width="${3*c}" height="${3*c}" fill="${NAVY}"/>`;
+ for(let y=0;y<N;y++)for(let x=0;x<N;x++){if((x<8&&y<8)||(x>16&&y<8)||(x<8&&y>16))continue;if(rnd()<.5)s+=`<rect x="${x*c}" y="${y*c}" width="${c+.5}" height="${c+.5}" fill="${NAVY}"/>`}
+ return `<svg width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}" style="display:block;background:#fff;${dim?'opacity:.5':''}">${fin(0,0)}${fin(18,0)}${fin(0,18)}${s}</svg>`}
+const qrTile=(sz,pad=18)=>`<div style="background:#fff;padding:${pad}px;border-radius:${pad}px;box-shadow:0 10px 30px rgba(21,12,43,.15);display:inline-block">${qr(sz)}</div>`;
+const bug=(sz,c='#fff')=>`<svg width="${sz}" height="${sz}" viewBox="0 0 40 40"><ellipse cx="20" cy="23" rx="9" ry="12" fill="${c}"/><circle cx="20" cy="9" r="5" fill="${c}"/><path d="M11 18 L3 14 M11 24 L3 24 M11 30 L4 35 M29 18 L37 14 M29 24 L37 24 M29 30 L36 35" stroke="${c}" stroke-width="2.6" stroke-linecap="round"/></svg>`;
+const logo=(sc=1)=>`<div style="display:flex;align-items:center;gap:${14*sc}px"><div style="width:${64*sc}px;height:${64*sc}px;border-radius:${16*sc}px;background:${TEAL};display:flex;align-items:center;justify-content:center">${bug(44*sc)}</div><div style="text-align:left;line-height:1"><div style="font-family:'DejaVu Serif',serif;font-weight:700;font-size:${38*sc}px;color:${NAVY}">Tallowood</div><div style="font-weight:700;font-size:${20*sc}px;letter-spacing:${4*sc}px;color:${TEAL};margin-top:${6*sc}px">PEST CONTROL</div></div></div>`;
+function van(w,qrOn=1){const h=w*.5;return `<div style="position:relative;width:${w}px;height:${h}px">
+ <svg width="${w}" height="${h}" viewBox="0 0 200 100" style="position:absolute;inset:0"><path d="M8 18 Q8 10 16 10 H128 Q136 10 142 16 L168 44 H186 Q194 44 194 52 V78 Q194 84 188 84 H12 Q8 84 8 78Z" fill="#fff" stroke="#D8D3C6" stroke-width="1.5"/><path d="M134 18 L160 44 H134Z" fill="#BFD6E6"/><rect x="8" y="64" width="186" height="8" fill="${TEAL}"/><circle cx="44" cy="86" r="12" fill="${NAVY}"/><circle cx="44" cy="86" r="5" fill="#9A96A8"/><circle cx="158" cy="86" r="12" fill="${NAVY}"/><circle cx="158" cy="86" r="5" fill="#9A96A8"/></svg>
+ <div style="position:absolute;left:${w*.08}px;top:${h*.26}px">${logo(w/1100)}</div>
+ <div style="position:absolute;left:${w*.08}px;top:${h*.5}px;font-weight:700;font-size:${w*.026}px;color:#5A5470">Scan for a free quote →</div>
+ ${qrOn?`<div style="position:absolute;left:${w*.5}px;top:${h*.2}px;background:#fff;padding:${w*.008}px;border:${w*.004}px solid #E2DED2">${qr(w*.14)}</div>`:''}</div>`}
+function phone(inner,w,h){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:${NAVY};padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative">${inner}<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:${NAVY}"></div></div></div>`}
+const urlbar=(u,c='#5F6368')=>`<div style="margin:70px 22px 0;background:#F1F3F4;border-radius:999px;padding:12px 22px;font-weight:600;font-size:22px;color:${c};white-space:nowrap;overflow:hidden">${u}</div>`;
+const deadPage=(sc=1,msg='This QR code has been deactivated')=>`${urlbar(THEIRS)}<div style="padding:${50*sc}px ${36*sc}px;text-align:center"><div style="font-size:${110*sc}px">⚠️</div><div class="h" style="font-size:${44*sc}px;margin-top:${20*sc}px;line-height:1.1">${msg}</div><div style="font-weight:600;font-size:${26*sc}px;color:#7A7490;margin-top:${20*sc}px">The owner's plan has ended.</div><div style="margin-top:${36*sc}px;display:inline-block;background:#F59E0B;color:#fff;font-weight:800;font-size:${28*sc}px;padding:${16*sc}px ${32*sc}px;border-radius:999px">Upgrade to reactivate</div></div>`;
+const sitePage=(sc=1,quote=false)=>`${urlbar('🔒 '+DOM+(quote?'/quote':''))}<div style="padding:${30*sc}px ${30*sc}px;text-align:left">${logo(.8*sc)}${quote?`<div class="h" style="font-size:${46*sc}px;margin-top:${30*sc}px">Get a free quote</div>${['Name','Phone','Suburb'].map(f=>`<div style="margin-top:${16*sc}px;border:3px solid #E2DED2;border-radius:${14*sc}px;padding:${14*sc}px ${18*sc}px;font-weight:600;font-size:${24*sc}px;color:#9A96A8">${f}</div>`).join('')}<div style="margin-top:${20*sc}px;background:${TEAL};color:#fff;text-align:center;font-weight:800;font-size:${28*sc}px;padding:${18*sc}px;border-radius:${14*sc}px">Send</div>`:`<div style="height:${200*sc}px;border-radius:${18*sc}px;margin-top:${26*sc}px;background:linear-gradient(160deg,#CFE3D9,#8DB8A6)"></div><div class="h" style="font-size:${40*sc}px;margin-top:${22*sc}px">Pest control in Toowoomba</div>${bar(90)}${bar(70)}`}</div>`;
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEF0EE'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const cross=(on)=>tick(on,RED).replace('✓','✕');
+const arrow=(p,d,x,y,len,col=IND,rot=0)=>{const q=ease((p-d)*4);return `<div style="position:absolute;left:${x}px;top:${y}px;width:${len*q}px;height:10px;background:${col};border-radius:5px;transform:rotate(${rot}deg);transform-origin:0 50%"><div style="position:absolute;right:-6px;top:-13px;width:0;height:0;border-left:30px solid ${col};border-top:18px solid transparent;border-bottom:18px solid transparent;opacity:${q>.9?1:0}"></div></div>`};
+const box=(txt,sub,col,w=360)=>`<div class="card" style="width:${w}px;padding:28px 30px;text-align:center;box-shadow:0 0 0 5px ${col},0 24px 60px rgba(21,12,43,.1)"><div class="h" style="font-size:44px">${txt}</div><div style="font-weight:600;font-size:26px;color:#7A7490;margin-top:10px">${sub}</div></div>`;
+const ring=(p,d,x,y,r)=>{const q=ease((p-d)*4);return `<svg style="position:absolute;left:${x-r-10}px;top:${y-r-10}px;overflow:visible" width="${2*r+20}" height="${2*r+20}"><circle cx="${r+10}" cy="${r+10}" r="${r}" fill="none" stroke="${IND}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${6.3*r}" stroke-dashoffset="${6.3*r*(1-q)}" transform="rotate(-80 ${r+10} ${r+10})"/></svg>`};
+const SC=[
+ // 0 hook: van, phone scan, dead
+ (p,t)=>at(p,0,van(940),540,290,{r:-1})
+  +at(p,.3,phone(p>.62?deadPage(.75):`${urlbar('Scanning…')}<div style="padding:50px;text-align:center">${qr(240)}</div>`,400,580),540,740,{r:3})
+  +slam(p,.72,stamp('STOPPED WORKING',RED,58),540,1220,-6),
+ // 1 what's inside the code
+ (p,t)=>{const hi=p>.55;return at(p,0,qrTile(300),540,280,{r:-2})
+  +at(p,.15,`<div class="lab" style="text-align:center">WHAT'S INSIDE THE CODE</div>`,540,680)
+  +at(p,.22,`<div class="card" style="width:860px;padding:30px 40px;display:flex;align-items:center;gap:30px;opacity:${hi?.45:1}"><div class="h mono" style="font-size:38px;flex:1;text-decoration:${hi?'line-through':'none'}">${DOM}</div>${hi?cross(1):''}</div>`,540,750,{r:1})
+  +(hi?at(p,.55,`<div class="card" style="width:860px;padding:30px 40px;display:flex;align-items:center;gap:30px;box-shadow:0 0 0 6px ${RED},0 24px 60px rgba(21,12,43,.12)"><div class="h mono" style="font-size:38px;flex:1;color:${RED}">${THEIRS}</div></div>`,540,930,{r:-1})
+  +at(p,.7,`<div class="pill" style="font-size:40px">their link, not yours</div>`,540,1150,{r:2}):'')},
+ // 2 redirect chain
+ (p,t)=>at(p,0,box('📱 Scan','your customer',NAVY,300),230,330)
+  +arrow(p,.15,395,410,140)+at(p,.2,box('🖥 Their server','free QR website',RED,330),720,330)
+  +arrow(p,.4,700,560,200,IND,90)
+  +at(p,.45,box('🏠 Your site',DOM,GRN,560),720,800)
+  +slam(p,.75,`<div class="pill" style="background:${NAVY};color:#fff;font-size:52px">…for now ⏳</div>`,540,1180,-3),
+ // 3 trial ends
+ (p,t)=>{const off=p>.4;return at(p,0,`<div class="card" style="width:860px;padding:36px 44px;display:flex;align-items:center;gap:30px"><div style="font-size:90px">⏰</div><div style="flex:1;text-align:left"><div class="lab">FREE TRIAL</div><div class="h" style="font-size:58px;margin-top:8px">${off?'<span style="color:'+RED+'">Ended</span>':'14 days left'}</div></div><div style="width:150px;height:80px;border-radius:40px;background:${off?'#D6D2C8':GRN};position:relative"><div style="position:absolute;top:8px;left:${off?8:78}px;width:64px;height:64px;border-radius:50%;background:#fff"></div></div></div>`,540,290,{r:-1})
+  +(p>.5?at(p,.5,phone(deadPage(.8),420,700),540,600,{r:2}):'')},
+ // 4 printed everywhere
+ (p,t)=>{const c=(d,lab,inner,y,r)=>at(p,d,`<div class="card" style="width:880px;padding:28px 40px;display:flex;align-items:center;gap:30px"><div style="flex:1;text-align:left"><div class="h" style="font-size:52px">${lab}</div></div>${inner}</div>`,540,y,{r});
+  return c(0,'🚐 Your van',`<div style="transform:scale(.9)">${van(420)}</div>`,280,-1)
+  +c(.25,'📄 Flyers',`<div style="width:200px;height:260px;background:#fff;border:3px solid #E2DED2;border-radius:10px;padding:16px;display:flex;flex-direction:column;justify-content:space-between">${logo(.32)}<div style="align-self:flex-end">${qr(90)}</div></div>`,600,1)
+  +c(.5,'💳 Business cards',`<div style="width:300px;height:170px;background:#fff;border:3px solid #E2DED2;border-radius:14px;padding:16px;display:flex;justify-content:space-between;align-items:flex-end">${logo(.3)}${qr(80)}</div>`,960,-1)},
+ // 5 made-up van scan
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">MADE-UP EXAMPLE</div>`,540,300)
+  +at(p,.05,van(860),540,350,{r:-1})
+  +ring(p,.25,610,452,90)
+  +(p>.45?at(p,.45,phone(deadPage(.75,'Page not found'),400,560),540,770,{r:-2}):''),
+ // 6 static fix
+ (p,t)=>at(p,0,`<div class="h" style="font-size:96px;text-align:center;white-space:nowrap">Use a <span class="hl">static</span> QR</div>`,540,330)
+  +at(p,.2,qrTile(240),300,470,{r:-2})
+  +arrow(p,.35,450,620,120,GRN)
+  +at(p,.38,`<div class="card" style="width:420px;padding:26px 24px;box-shadow:0 0 0 5px ${GRN},0 24px 60px rgba(21,12,43,.1)"><div class="lab">INSIDE</div><div class="h mono" style="font-size:27px;margin-top:10px;white-space:nowrap">${DOM}</div></div>`,790,530,{r:1})
+  +slam(p,.7,`<div class="pill" style="background:${GRN};color:#fff;font-size:48px">✓ doesn't expire</div>`,540,900,-2),
+ // 7 real page
+ (p,t)=>at(p,0,`<div style="text-align:center"><div class="lab" style="margin-bottom:14px">HOMEPAGE</div>${phone(sitePage(.7),380,640)}</div>`,290,300,{r:-2})
+  +at(p,.3,`<div style="text-align:center"><div class="lab" style="margin-bottom:14px;color:${GRN}">QUOTE FORM ✓</div>${phone(sitePage(.7,true),380,640)}</div>`,790,300,{r:2})
+  +at(p,.6,`<div class="pill" style="font-size:40px">send them straight there</div>`,540,1060,{r:-1}),
+ // 8 test on phones
+ (p,t)=>{const ph=(d,x,lab,r)=>at(p,d,`<div style="text-align:center">${phone(`<div style="padding-top:110px;text-align:center">${qr(150)}<div style="margin-top:30px">${tick(p>d+.12)}</div></div>`,250,440)}<div class="h" style="font-size:34px;margin-top:20px">${lab}</div></div>`,x,330,{r,c:true});
+  return ph(0,215,'iPhone',-2)+ph(.15,540,'Android',1)+ph(.3,865,'Old phone',-1)
+   +at(p,.6,`<div class="card" style="padding:28px 44px"><div class="h" style="font-size:58px;white-space:nowrap">before you print <span class="hl">500</span></div></div>`,540,960,{r:1})},
+ // 9 CTA
+ (p,t)=>{const o=(txt,d,y,hi)=>`<div style="position:absolute;top:${y}px;left:0;width:1080px">${at(p,d,`<div class="card" style="width:700px;padding:26px 36px;${hi?'box-shadow:0 0 0 5px '+IND+',0 24px 60px rgba(21,12,43,.1)':''}"><div class="h" style="font-size:48px">${txt}</div></div>`,540,0)}</div>`;
+  return at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px;line-height:1.05">When did you last<br>scan <span class="hl">your own</span> QR?</div>`,540,290)
+   +o('✅ This week',.08,560,1)+o('😬 Never',.16,710)+o('📱 Scanning now',.24,860)
+   +at(p,.42,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1080)},
+];
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 18%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 78%,rgba(185,166,255,.22),transparent 70%),#F1EDE4`;
+ const zoom=1+0.025*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.08*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>

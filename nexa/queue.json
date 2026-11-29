@@ -831,5 +831,19 @@
   "posted": false,
   "status": "awaiting approval",
   "note": "1:17 pm carousel slot. Advice only, no stats. Checked against cyber.gov.au small business handbook (MFA, updates, backups, access). No dashes."
+ },
+ {
+  "slug": "qr-code-trap",
+  "format": "reel",
+  "topic": "Website tip: your QR code could stop working. Many free QR generator sites make 'dynamic' codes that hold their own short link and redirect to your site; when the free trial/plan ends some deactivate the code or show an upgrade page, after it's printed on vans, flyers, business cards. Made-up Tallowood Pest Control (Toowoomba) van. Fix: static QR (your actual URL inside, doesn't expire), point it at a real page like the quote form, test on a few phones before printing.",
+  "hook": "That QR code on your van could stop working, and you'd never know.",
+  "caption": "That QR code on your van could stop working, and you'd never know 📱\n\nMany free QR sites put their own link inside your code, not your web address. When the trial ends, some switch it off.\n\nWhen did you last scan your own? Save this before your next print run.\n\nFollow @nexaweb_dev for more website tips from Nexa Web Development.\n\n#qrcode #websitetips #smallbusinessaustralia #smallbusinesstips #tradiesofaustralia #marketingtips #webdesign #digitalmarketing",
+  "post_on": "2026-11-29",
+  "created": "2026-11-29 17:28 AEDT",
+  "approved": false,
+  "posted": false,
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
+  "video": "nexa/videos/qr-code-trap/qr-code-trap_preview_silent.mp4",
+  "note": "5:17 pm reel slot. Facts per QR generator support docs (qr-code-generator.com, the-qrcode-generator.com, qrstuff): dynamic codes route through the provider and can be deactivated when a trial/subscription ends; static codes encode the URL directly and don't expire. QR pattern in the video is random and not scannable. Made-up business only. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py, capcheck + synccheck."
  }
 ]
