@@ -1,0 +1,8 @@
+The Yuba County Five (Yuba County / Chico / Plumas National Forest, California, Feb-Jun 1978; unsolved). Format: unsolved mystery / creepiest-detail hook.
+Insert examples/true-yogtze/yog.js + yuba.js into scene.html before window.render (yuba scenes reuse yog helpers: lbl, yTag, yLab, yBig, ySky, yGolf).
+Kokoro preview (vo.py with SPD=1.36 env override, default gap 0.2 s, tail 0.9 s, trim pre-roll 4800) because ElevenLabs returned quota_exceeded (0 credits) again on 2026-11-30 (12:43 pm slot).
+Lines starting with weak words ("A", "That", "In", "And") lost their first word in Kokoro at 1.36, so openers were rephrased. say.json: "Yoo-buh", "Muh-thigh-us".
+SFX: hsfx.py (OUT="sfx") + examples/true-israel-keyes/extra.py (wind/hum) + music_tc.py; glitch gain 0.05; MUSIC=0.14 python3 mix.py. No 'hit' sfx (owner).
+Sources: en.wikipedia.org/wiki/Yuba_County_Five; charleyproject.org/case/gary-dale-mathias; mentalfloss.com (Jake Rossen, 2018); aetv.com (A&E, 2025).
+Left out (sources disagree or single source): exact weight lost (said "around a hundred pounds"), how many weeks/months he lived, number of cans opened, snow depth,
+distances of the other bodies, cause of death, toe loss, the watch, Schons' name/age/heart attack, the lights/flashlights going out, Mathias's medication, hearsay theories.
