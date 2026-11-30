@@ -1,0 +1,15 @@
+[
+ {"text": "Those wobbly words you typed to prove you're not a robot? You were copying old books."},
+ {"text": "They're called CAPTCHAs. They blocked spam bots, because computers couldn't read warped letters."},
+ {"text": "One of their creators, at Carnegie Mellon University, did the maths."},
+ {"text": "About 200 million typed a day. Around 10 seconds each.", "say": "About two hundred million typed a day. Around ten seconds each."},
+ {"text": "That's roughly 500,000 hours of human time, every day.", "say": "That's roughly five hundred thousand hours of human time, every day."},
+ {"text": "So his team built reCAPTCHA. You got two words, not one.", "say": "So his team built re-CAPTCHA. You got two words, not one."},
+ {"text": "One it already knew, to check you. One from a scanned book the computer couldn't read."},
+ {"text": "When enough people agreed on that word, it was solved."},
+ {"text": "It helped digitise The New York Times archive, back to 1851.", "say": "It helped digitise The New York Times archive, back to eighteen fifty one."},
+ {"text": "Google bought it in 2009. Now you often just tick a box.", "say": "Google bought it in two thousand and nine. Now you often just tick a box."},
+ {"text": "The lesson? Every extra step on your contact form is a chance for a customer to give up."},
+ {"text": "So skip the puzzles. Use spam protection that works quietly in the background."},
+ {"text": "Did you know you were doing this? Follow for more Internet Stories."}
+]

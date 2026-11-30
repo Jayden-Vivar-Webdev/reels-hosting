@@ -920,5 +920,19 @@
   "posted": false,
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
   "note": "5:17 pm reel slot. Tip: custom 404 pages. Fact per Google Search Central (custom 404 pages / HTTP status docs): error pages should return a real 404 status, a 200 makes a soft 404. Made-up business (Copperline Plumbing), ACMA fictional number 0491 570 156. capcheck 0 problems on preview. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py, capcheck + synccheck + transcript."
+ },
+ {
+  "slug": "internet-stories-ep14-captcha",
+  "format": "reel",
+  "topic": "Internet Stories ep.14: CAPTCHAs secretly digitised books. CAPTCHAs (in use since 2000) blocked spam bots because computers couldn't read warped letters; Luis von Ahn (Carnegie Mellon, unnamed in reel) estimated ~200 million typed a day, ~10 s each, ~500,000 hours of human time a day (NPR 2008); reCAPTCHA (2007) showed two words: a known control word and an unreadable word from a scanned book, solved when enough people agreed; helped digitise The New York Times archive back to 1851 (SciAm/NPR) and Internet Archive books; Google bought it Sept 2009; now often a checkbox or invisible. Lesson: every extra step on a contact form is a chance for a customer to give up; use quiet background spam protection. Made-up business Fernvale Roofing.",
+  "media": [
+   "nexa/videos/internet-stories-ep14-captcha/ep14_preview_silent.mp4"
+  ],
+  "created": "2026-11-30 20:50 AEDT",
+  "post_on": "2026-11-30",
+  "approved": false,
+  "posted": false,
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
+  "note": "8:17 pm reel slot. Sources: NPR 2008-08-14, Scientific American 2008, Wikipedia reCAPTCHA, The Register/TidBITS 2009-09-16. capcheck 0 problems (49 chunks) on preview. When voiced: vo_el.py, join2.py, align.py, build_modern.py, render, mix.py (copy sfx/ from page-not-found/src and rewrite cue list for 13 lines), capcheck + synccheck + transcript."
  }
 ]
