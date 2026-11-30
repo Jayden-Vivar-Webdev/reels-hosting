@@ -1,0 +1,4 @@
+Samuel Little (USA, 1970-2005). sl.js (includes its own lbl) inserted into scene.html before window.render; slsketch also calls followBox.
+ElevenLabs quota was exhausted on 2026-11-30 (0 credits), so this draft is Kokoro am_onyx (vo.py speed 1.15, gaps 0.2, tail 0.9) + say.json + pauses.json; tagged.json/gen.py are ready to re-voice with Jack when credits return. music_tc.py; MUSIC=0.2 python3 mix.py.
+Sources: fbi.gov (ViCAP links murders to prolific serial killer, 2018); NPR 2018-11-28 and 2020-12-31; AP via Al Jazeera 2019-10-07; NBC News (sketches); Dallas Morning News 2020-12-31.
+Left out (single source or sources disagree): 'from memory', Louisville, birth year, exact sketch count, 'nearly 60' confirmed, victims' names.
