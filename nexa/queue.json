@@ -938,10 +938,10 @@
   {
     "slug": "customer-words-5",
     "format": "carousel",
-    "posted": false,
-    "approved": false,
+    "posted": true,
+    "approved": true,
     "post_on": "2026-12-01",
-    "status": "awaiting approval",
+    "status": "posted",
     "topic": "Your customers don't search for what you call it: 5 trades (made-up businesses) where the site uses trade words but customers search plain words. Electrician 'Switchboard Solutions' vs 'power keeps tripping'; plumber 'Comprehensive Drainage Solutions' vs 'blocked drain kitchen sink'; cafe 'elevated brunch experience' vs 'dog friendly cafe near me'; landscaper 'bespoke consultation' vs 'how much does a retaining wall cost'; pest control 'Integrated Pest Management' vs 'white ants in the house'. Why it hurts + Fix per slide. Last slide: find their words free (listen, Google suggestions + People also ask, Search Console Performance report) + save/follow CTA.",
     "image_urls": [
       "https://raw.githubusercontent.com/Jayden-Vivar-Webdev/reels-hosting/main/nexa/images/customer-words-5/01.jpg",
@@ -952,6 +952,7 @@
       "https://raw.githubusercontent.com/Jayden-Vivar-Webdev/reels-hosting/main/nexa/images/customer-words-5/06.jpg",
       "https://raw.githubusercontent.com/Jayden-Vivar-Webdev/reels-hosting/main/nexa/images/customer-words-5/07.jpg"
     ],
-    "note": "8:17 am carousel slot. Tips/opinion only, no stats. Made-up businesses. CC0 photos (src/img/CREDITS.md). Warm white style with search bar vs website mockup. No dashes."
+    "note": "8:17 am carousel slot. Tips/opinion only, no stats. Made-up businesses. CC0 photos (src/img/CREDITS.md). Warm white style with search bar vs website mockup. No dashes. | approved by Jayden and posted 2026-12-01 09:55 AEDT",
+    "media_id": "18653094526029163"
   }
 ]
