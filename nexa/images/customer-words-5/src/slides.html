@@ -1,0 +1,181 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#FAF9F7;--red:#E5484D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:62px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#6d6880}
+.tag b{background:var(--ind);color:#fff;border-radius:30px;padding:7px 18px;font:800 23px 'DM Sans';letter-spacing:.02em}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 66px/1.04 'DM Sans';letter-spacing:-.035em}
+.h em{font-style:normal;background:linear-gradient(transparent 62%,rgba(185,166,255,.75) 62%,rgba(185,166,255,.75) 92%,transparent 92%);padding:0 4px}
+.lbl{position:absolute;font:700 19px Inter;letter-spacing:.14em;text-transform:uppercase;color:#9a94ad}
+.q{position:absolute;left:72px;right:72px;height:92px;background:#fff;border-radius:46px;box-shadow:0 14px 36px rgba(30,20,70,.12),0 0 0 1px #e8e5ee;display:flex;align-items:center;padding:0 34px;gap:22px;font:500 36px Inter;color:#1d1a28}
+.q svg{flex:none}
+.q .cur{display:inline-block;width:3px;height:40px;background:var(--ind);margin-left:4px;vertical-align:-7px}
+.cards{position:absolute;left:56px;right:56px;top:900px;display:flex;gap:20px;height:360px}
+.c{flex:1;border-radius:26px;padding:30px 30px;font:400 28px/1.4 Inter}
+.c .k{display:block;font:700 20px Inter;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.c.w{background:#fff;color:#2a2540;box-shadow:0 0 0 1px #ebe8f0}.c.w .k{color:#9a92b5}
+.c.f{background:var(--navy);color:#fff;font-weight:500}.c.f .k{color:var(--lav)}
+.ft{position:absolute;left:72px;right:72px;bottom:34px;display:flex;justify-content:space-between;align-items:center;font:500 23px Inter;color:#8f8a9e}
+.dots{display:flex;gap:9px}.dots span{width:10px;height:10px;border-radius:5px;background:#d9d4e6}.dots span.on{width:34px;background:var(--ind)}
+.br{position:absolute;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(30,20,70,.16),0 0 0 1px #e2def0}
+.bar{height:46px;display:flex;align-items:center;gap:12px;padding:0 22px;border-bottom:1px solid #eceaf2;background:#f7f6f4}
+.bar .d{width:12px;height:12px;border-radius:50%;background:#ff5f57;box-shadow:20px 0 0 #febc2e,40px 0 0 #28c840;margin-right:46px}
+.bar .url{flex:1;height:28px;border-radius:9px;background:#ecebe8;display:flex;align-items:center;padding:0 16px;font:500 16px Inter;color:#6f6b7d}
+.bar .url i{font-style:normal;filter:blur(3.5px)}
+.nav{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;background:#fff;border-bottom:1px solid #eee9e1}
+.nav .l{display:flex;gap:20px;font:500 15px Inter;color:#5b6766}
+.hero{position:relative;height:250px}
+.photo{position:absolute;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.btn{display:inline-block;border-radius:8px;padding:10px 18px;font:600 16px Inter}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:9}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.1)}
+.row{display:flex;gap:22px;align-items:flex-start;background:#fff;border-radius:20px;padding:20px 24px;box-shadow:0 0 0 1px #ebe8f0}
+.row b{flex:none;width:46px;height:46px;border-radius:23px;background:var(--ind);color:#fff;display:flex;align-items:center;justify-content:center;font:800 23px 'DM Sans'}
+.row div{font:500 26px/1.38 Inter;color:#2a2540;padding-top:5px}
+.row div strong{font-weight:700;color:var(--navy)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div class="photo" style="left:0;right:0;top:0;height:640px"><img src="img/phone.jpg" style="object-position:50% 45%"></div>
+ <div style="position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(180deg,rgba(250,249,247,0) 55%,rgba(250,249,247,1) 100%)"></div>
+ <div class="q" style="top:300px;left:110px;right:110px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>power keeps tripping<span class="cur"></span></span></div>
+ <div class="h" style="top:660px;font-size:90px;line-height:.99">Your customers don't search for <em>what you call it.</em></div>
+ <div style="position:absolute;left:72px;right:100px;top:1000px;font:400 31px/1.42 Inter;color:#4a4560">5 examples, why it costs you calls, and the fix. Made-up businesses, real tips. Swipe →</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 ELECTRICIAN -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>Electrician</div>
+ <div class="h">They search the <em>problem,</em> not the part</div>
+ <div class="lbl" style="left:100px;top:300px">They search</div>
+ <div class="q" style="top:334px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>power keeps tripping<span class="cur"></span></span></div>
+ <div class="lbl" style="left:100px;top:466px">Your website says</div>
+ <div class="br" style="left:80px;right:80px;top:500px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wirrahelectrical.com.au</i></div></div>
+  <div class="nav"><div style="font:800 23px 'Inter Display';color:#C2410C;letter-spacing:-.01em">WIRRAH<span style="color:#1f2937;font-weight:500"> Electrical</span></div><div class="l"><span>Services</span><span>About</span><span>Contact</span></div></div>
+  <div class="hero"><div class="photo" style="inset:0"><img src="img/breaker.jpg" style="object-position:50% 40%"></div>
+   <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,24,39,.92),rgba(17,24,39,.35) 80%)"></div>
+   <div style="position:absolute;left:32px;top:42px;color:#fff;font:800 38px/1.15 'Inter Display';width:560px"><span data-c>Switchboard Solutions</span></div>
+   <div style="position:absolute;left:32px;top:110px;color:#d8dde6;font:400 20px/1.5 Inter;width:520px">Compliant upgrades for residential and commercial properties.</div>
+   <div style="position:absolute;left:32px;top:184px"><span class="btn" style="background:#C2410C;color:#fff">Enquire now</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:620px;top:812px">...is that me?</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Someone whose power keeps cutting out doesn't know they need a switchboard. Your page never says "tripping", so it's harder to match, and they don't see their problem.</div><div class="c f"><span class="k">Fix</span>Add a heading in their words: "Power keeps tripping?" Then explain the usual causes and that you fix it.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 PLUMBER -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>Plumber</div>
+ <div class="h">Nobody types <em>"solutions"</em> at 7am</div>
+ <div class="lbl" style="left:100px;top:300px">They search</div>
+ <div class="q" style="top:334px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>blocked drain kitchen sink<span class="cur"></span></span></div>
+ <div class="lbl" style="left:100px;top:466px">Your website says</div>
+ <div class="br" style="left:80px;right:80px;top:500px;transform:rotate(1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>corellaplumbing.com.au</i></div></div>
+  <div class="nav"><div style="font:700 23px 'Fira Sans';color:#0F4C81">Corella <span style="font-weight:400;color:#4b6584">Plumbing</span></div><div class="l"><span>Services</span><span>Areas</span><span>Contact</span></div></div>
+  <div class="hero" style="background:#EEF4FA">
+   <div class="photo" style="right:0;top:0;bottom:0;width:330px"><img src="img/pipes.jpg" style="object-position:50% 50%"></div>
+   <div style="position:absolute;left:32px;top:40px;color:#0F2F4F;font:700 36px/1.18 'Fira Sans';width:520px">Comprehensive Drainage<br><span data-c>Solutions</span></div>
+   <div style="position:absolute;left:32px;top:142px;color:#4b6584;font:400 19px/1.5 'Fira Sans';width:420px">Delivering quality outcomes across the region.</div>
+   <div style="position:absolute;left:32px;top:190px"><span class="btn" style="background:#0F4C81;color:#fff;font-family:'Fira Sans'">Learn more</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:560px;top:812px">my sink is full of water</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Someone with a flooded sink types the job, not your trade word. If they can't spot "blocked drain" fast, they hit back and call the next plumber.</div><div class="c f"><span class="k">Fix</span>Name the jobs the way people say them. Blocked drains, burst pipes, leaking taps, no hot water. Each with its own heading.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 CAFE -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>Cafe</div>
+ <div class="h">Nobody searches for <em>an experience</em></div>
+ <div class="lbl" style="left:100px;top:300px">They search</div>
+ <div class="q" style="top:334px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>dog friendly cafe near me<span class="cur"></span></span></div>
+ <div class="lbl" style="left:100px;top:466px">Your website says</div>
+ <div class="br" style="left:80px;right:80px;top:500px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>littlewrencafe.com.au</i></div></div>
+  <div class="nav" style="background:#FBF6EE"><div style="font:italic 600 26px Georgia,serif;color:#3F3A2E">Little Wren</div><div class="l" style="font-family:Georgia,serif"><span>Menu</span><span>Story</span><span>Visit</span></div></div>
+  <div class="hero"><div class="photo" style="inset:0"><img src="img/dog.jpg" style="object-position:50% 35%"></div>
+   <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,34,22,.85),rgba(40,34,22,.1) 75%)"></div>
+   <div style="position:absolute;left:32px;top:50px;color:#fff;font:italic 600 40px/1.15 Georgia,serif;width:520px"><span data-c>An elevated brunch</span><br>experience.</div>
+   <div style="position:absolute;left:32px;top:160px;color:#efe6d6;font:400 19px/1.5 Georgia,serif;width:440px">Seasonal. Considered. Crafted with intention.</div>
+  </div>
+ </div>
+ <div class="note" style="left:600px;top:812px">can I bring the dog?</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>People pick a cafe on details. Dogs, parking, gluten free, open now. If those facts aren't on your site, you're not even in the running.</div><div class="c f"><span class="k">Fix</span>Put the plain facts on the page as text, not only in a menu photo. "Dogs welcome outside. Gluten free options. Open 7 to 2."</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 LANDSCAPER -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>Landscaper</div>
+ <div class="h">They want <em>a rough price</em> first</div>
+ <div class="lbl" style="left:100px;top:300px">They search</div>
+ <div class="q" style="top:334px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>how much does a retaining wall cost<span class="cur"></span></span></div>
+ <div class="lbl" style="left:100px;top:466px">Your website says</div>
+ <div class="br" style="left:80px;right:80px;top:500px;transform:rotate(1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>stonebarklandscapes.com.au</i></div></div>
+  <div class="nav"><div style="font:800 22px 'Inter Display';color:#2F5D3A;letter-spacing:.04em">STONEBARK</div><div class="l"><span>Projects</span><span>About</span><span>Contact</span></div></div>
+  <div class="hero"><div class="photo" style="inset:0"><img src="img/yard.jpg" style="object-position:50% 60%"></div>
+   <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,38,24,.9),rgba(20,38,24,.2) 80%)"></div>
+   <div style="position:absolute;left:32px;top:40px;color:#fff;font:700 36px/1.18 'Inter Display';width:560px">Outdoor spaces, reimagined.</div>
+   <div style="position:absolute;left:32px;top:96px;color:#dfe9e0;font:400 19px/1.5 Inter;width:480px">Every project is unique. Pricing on application.</div>
+   <div style="position:absolute;left:32px;top:178px"><span class="btn" style="background:#fff;color:#2F5D3A"><span data-c>Book a bespoke consultation</span></span></div>
+  </div>
+ </div>
+ <div class="note" style="left:600px;top:812px">just tell me roughly</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Lots of people check cost before they ring anyone. If your page dodges price, the page that explains it gets their trust, and the call.</div><div class="c f"><span class="k">Fix</span>Add "What does it cost?" Give a from price, or what changes it: height, length, material, access.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 PEST -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>Pest control</div>
+ <div class="h">Use their <em>"wrong"</em> words too</div>
+ <div class="lbl" style="left:100px;top:300px">They search</div>
+ <div class="q" style="top:334px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>white ants in the house<span class="cur"></span></span></div>
+ <div class="lbl" style="left:100px;top:466px">Your website says</div>
+ <div class="br" style="left:80px;right:80px;top:500px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>gumleafpest.com.au</i></div></div>
+  <div class="nav"><div style="font:700 23px 'Fira Sans';color:#14532D">Gumleaf <span style="font-weight:400;color:#4d7c5f">Pest Control</span></div><div class="l"><span>Services</span><span>Areas</span><span>Book</span></div></div>
+  <div class="hero" style="background:#F2F6F1">
+   <div class="photo" style="right:0;top:0;bottom:0;width:300px"><img src="img/termite.jpg" style="object-position:50% 45%"></div>
+   <div style="position:absolute;left:32px;top:44px;color:#14301F;font:700 36px/1.18 'Fira Sans';width:520px"><span data-c>Integrated Pest Management</span></div>
+   <div style="position:absolute;left:32px;top:100px;color:#4d6a57;font:400 19px/1.5 'Fira Sans';width:440px">Subterranean termite detection, treatment and ongoing monitoring programs.</div>
+   <div style="position:absolute;left:32px;top:186px"><span class="btn" style="background:#14532D;color:#fff;font-family:'Fira Sans'">Get a quote</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:640px;top:812px">so... white ants?</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Plenty of Aussies call termites "white ants". Your term is correct, but if their word isn't on the page, they're less sure you do what they need.</div><div class="c f"><span class="k">Fix</span>Use both. "Termite (white ant) inspections." Still correct, and it speaks their language.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 HOW TO + CTA -->
+<div class="s" id="s7">
+ <div class="photo" style="left:40px;right:40px;top:40px;height:400px;border-radius:30px"><img src="img/notebook.jpg" style="object-position:50% 50%"></div>
+ <div class="h" style="top:480px;font-size:66px">Find <em>their words</em> for free</div>
+ <div style="position:absolute;left:72px;right:72px;top:590px;display:flex;flex-direction:column;gap:14px">
+  <div class="row"><b>1</b><div><strong>Listen.</strong> Write down exactly what people say when they ring or email you.</div></div>
+  <div class="row"><b>2</b><div><strong>Google it.</strong> Type your service in and read the suggestions and "People also ask".</div></div>
+  <div class="row"><b>3</b><div><strong>Search Console.</strong> The Performance report shows the searches your site already appears for.</div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:1030px;font:400 30px/1.45 Inter;color:#2a2540">Then use those words in your headings. Save this for your next website update. Follow <b style="color:var(--ind)">@nexaweb_dev</b> for more like this.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>
