@@ -887,5 +887,28 @@
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
   "created": "2026-11-30 11:45 AEDT",
   "caption": "Your homepage slider is a slideshow nobody is watching. 🎠\n\nOne university tracked theirs: about 1% of visitors clicked it, and most of those clicks were on slide one. One clear message and one button does more work.\n\nDoes your homepage have a slider? Tell us below 👇 and save this for your next redesign.\n\nMore website tips from Nexa Web Development, follow @nexaweb_dev.\n\n#webdesign #websitetips #smallbusinessaustralia #homepage #ux #conversionrate #websitedesign #smallbusinesstips"
+ },
+ {
+  "slug": "ad-money-leaks-5",
+  "format": "carousel",
+  "topic": "Paying for ads? 5 ways your website wastes the money (made-up Saltbush Hot Water, Perth): every click sent to the homepage, ad's offer missing from the page, slow page (pay per click = you pay for the tap even if it never loads), hard to contact (12 field form, phone in footer), no conversion tracking (Google Ads / Meta Pixel on forms and calls). Why it hurts + Fix per slide. CTA checklist.",
+  "hook": "Your ads work. Your website leaks.",
+  "style": "navy photo style (website-security-5 template): CC0 photo top fading to navy, outlined lavender numbers, DM Sans ExtraBold, white UI cards (ad + landing page mockups), Why it hurts + Fix. Chosen to vary from the lavender ai-website-tells-5.",
+  "media": [
+   "nexa/images/ad-money-leaks-5/01.jpg",
+   "nexa/images/ad-money-leaks-5/02.jpg",
+   "nexa/images/ad-money-leaks-5/03.jpg",
+   "nexa/images/ad-money-leaks-5/04.jpg",
+   "nexa/images/ad-money-leaks-5/05.jpg",
+   "nexa/images/ad-money-leaks-5/06.jpg",
+   "nexa/images/ad-money-leaks-5/07.jpg"
+  ],
+  "caption": "Your ads might be working fine. Your website is where the money leaks out 💸\n\nRunning Google or Facebook ads? Check these 5 before you spend another dollar. Which one is your site guilty of? Tell me in the comments, and save this for your next campaign.\n\nFollow @nexaweb_dev for more website and marketing tips from Nexa Web Development.\n\n#facebookads #googleads #landingpage #smallbusinessaustralia #websitetips #digitalmarketing #conversionrate #tradiebusiness",
+  "created": "2026-11-30 13:40 AEDT",
+  "post_on": "2026-11-30",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "1:17 pm carousel slot. Tips/opinion only; spend/click figures are illustrative for a made-up business. No dashes."
  }
 ]
