@@ -911,5 +911,14 @@
   "status": "posted",
   "note": "1:17 pm carousel slot. Tips/opinion only; spend/click figures are illustrative for a made-up business. No dashes. | approved by Jayden and posted 2026-11-30 13:39 AEDT",
   "media_id": "18207095026335296"
+ },
+ {
+  "slug": "page-not-found",
+  "format": "reel",
+  "post_on": "2026-11-30",
+  "approved": false,
+  "posted": false,
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
+  "note": "5:17 pm reel slot. Tip: custom 404 pages. Fact per Google Search Central (custom 404 pages / HTTP status docs): error pages should return a real 404 status, a 200 makes a soft 404. Made-up business (Copperline Plumbing), ACMA fictional number 0491 570 156. capcheck 0 problems on preview. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py, capcheck + synccheck + transcript."
  }
 ]

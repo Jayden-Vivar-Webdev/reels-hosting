@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#F4F1EA}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A82A8}
+.mono{font-family:'DejaVu Sans Mono',monospace;letter-spacing:-.02em}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div id="cap"></div><div id="tag">WEBSITE TIP · 404 PAGES</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+function at(p,d,html,x,y,o={}){if(y>800&&o.c!==false)x-=40;const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const bar=(w,c='#E8E5F0',h=20)=>`<div style="height:${h}px;width:${w}%;background:${c};border-radius:6px;margin:14px 0"></div>`;
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+// stamp that slams in (scale from 1.6)
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h,scrollY=0){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative"><div style="position:absolute;left:0;right:0;top:${-scrollY}px">${inner}</div><div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',CU='#B4602A';
+const DOM='copperlineplumbing.com.au';
+const logo=(sc=1)=>`<div style="display:flex;align-items:center;gap:${12*sc}px"><div style="width:${54*sc}px;height:${54*sc}px;border-radius:${14*sc}px;background:${CU};display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:${32*sc}px">C</div><div style="text-align:left;line-height:1"><div style="font-weight:800;font-size:${30*sc}px;color:${NAVY};letter-spacing:-.02em">Copperline</div><div style="font-weight:700;font-size:${15*sc}px;letter-spacing:${4*sc}px;color:${CU};margin-top:${5*sc}px">PLUMBING</div></div></div>`;
+const nav=(sc=1)=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:${18*sc}px ${24*sc}px;border-bottom:2px solid #EEE">${logo(.8*sc)}<div style="display:flex;flex-direction:column;gap:${6*sc}px">${('<div style="width:'+34*sc+'px;height:'+5*sc+'px;background:'+NAVY+';border-radius:3px"></div>').repeat(3)}</div></div>`;
+const urlbar=(u,cur=false)=>`<div style="margin:64px 20px 0;background:#F1F3F4;border-radius:999px;padding:12px 22px;font-weight:600;font-size:21px;color:#5F6368;white-space:nowrap;overflow:hidden;text-align:left">🔒 ${u}${cur?'<span style="display:inline-block;width:2px;height:24px;background:#5F6368;vertical-align:middle;margin-left:2px"></span>':''}</div>`;
+const bare=(path)=>`${urlbar(DOM+path)}<div style="padding:40px 28px;text-align:left;font-family:'DejaVu Serif',serif;color:#000"><div style="font-size:44px;font-weight:700">Not Found</div><div style="font-size:22px;margin-top:22px;line-height:1.4">The requested URL ${path} was not found on this server.</div><div style="border-top:1px solid #999;margin-top:26px;padding-top:14px;font-style:italic;font-size:18px;color:#333">Apache Server at ${DOM} Port 443</div></div>`;
+const good=(sc=.78,n=5)=>{const sh=k=>n>k?1:0;return `${urlbar(DOM+'/blocked-drains')}<div style="opacity:${sh(0)}">${nav(sc)}</div><div style="padding:${30*sc}px ${28*sc}px;text-align:left">
+<div style="opacity:${sh(1)}"><div class="h" style="font-size:${50*sc}px;line-height:1.05">Sorry, that page has moved.</div><div style="font-weight:600;font-size:${23*sc}px;color:#6A6480;margin-top:${12*sc}px">Let’s get you sorted.</div></div>
+<div style="opacity:${sh(2)};margin-top:${26*sc}px;background:${CU};color:#fff;text-align:center;font-weight:800;font-size:${32*sc}px;padding:${20*sc}px;border-radius:${14*sc}px">📞 Call 0491 570 156</div>
+<div style="opacity:${sh(3)};margin-top:${20*sc}px;border:3px solid #DDD;border-radius:${14*sc}px;padding:${16*sc}px ${20*sc}px;font-weight:600;font-size:${24*sc}px;color:#999">🔍 Search the site…</div>
+<div style="opacity:${sh(4)};margin-top:${24*sc}px"><div style="font-weight:800;font-size:${20*sc}px;letter-spacing:${3*sc}px;color:#8A82A8">POPULAR SERVICES</div>${['Blocked drains','Hot water repairs','Leaking taps'].map(s=>`<div style="display:flex;justify-content:space-between;padding:${16*sc}px 0;border-bottom:2px solid #EEE;font-weight:700;font-size:${26*sc}px">${s}<span style="color:${CU}">›</span></div>`).join('')}</div></div>`};
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEF0EE'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const cross=(on)=>tick(on,RED).replace('✓','✕');
+const row=(icon,txt,mark)=>`<div class="card" style="width:820px;padding:26px 36px;display:flex;align-items:center;gap:28px"><div style="font-size:60px">${icon}</div><div class="h" style="font-size:54px;flex:1">${txt}</div>${mark}</div>`;
+const results=(hi)=>`${urlbar('search: plumber near me')}<div style="padding:24px 22px;text-align:left">${[['Copperline Plumbing','Page not found',RED],['Another plumber','★ 4.8 · Open now',GRN],['Plumber number three','★ 4.6',null]].map(([a,b,c],k)=>`<div style="padding:20px;border-radius:18px;margin-bottom:16px;background:${k==1&&hi?'#E9F7EF':'#fff'};box-shadow:0 0 0 ${k==1&&hi?4:2}px ${k==1&&hi?GRN:'#EEE'}"><div style="font-weight:800;font-size:28px;color:#1A3FA0">${a}</div><div style="font-weight:600;font-size:22px;color:${c||'#777'};margin-top:8px">${b}</div></div>`).join('')}</div>`;
+const SC=[
+ // 0 hook: type random word, bare 404 appears
+ (p,t)=>{const w='/banana',n=Math.round(clamp((p-.05)/.35)*w.length);const pg=p<.45?`${urlbar(DOM+w.slice(0,n),true)}<div style="padding:30px">${'<div style="height:20px;background:#EEE;border-radius:6px;margin:16px 0"></div>'.repeat(4)}</div>`:bare(w);
+  return at(p,0,phone(pg,420,860),540,290,{r:-2})+slam(p,.6,stamp("THE FORGOTTEN PAGE",RED,52),540,1235,-6)},
+ // 1 what a 404 is
+ (p,t)=>at(p,0,`<div class="h" style="font-size:300px;color:${IND};text-align:center">404</div>`,540,290)
+  +at(p,.12,`<div class="h" style="font-size:64px;text-align:center;white-space:nowrap">= <span class="hl">page not found</span></div>`,540,620)
+  +[['🔗','Broken link'],['📦','Page moved'],['🗑','Page deleted']].map(([e,l],k)=>at(p,.35+k*.13,`<div class="pill" style="font-size:44px">${e} ${l}</div>`,[270,810,540][k],[820,820,960][k],{r:k%2?2:-2})).join(''),
+ // 2 how people land there
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">HOW PEOPLE END UP THERE</div>`,540,290)
+  +at(p,.05,`<div class="card" style="width:860px;padding:30px 36px"><div style="font-weight:600;font-size:24px;color:#4D5156">${DOM} › old-specials</div><div style="font-weight:700;font-size:38px;color:#1A3FA0;margin-top:8px">Winter hot water special 2022</div><div class="lab" style="margin-top:12px;color:${RED}">OLD SEARCH RESULT</div></div>`,540,350,{r:-1})
+  +at(p,.3,`<div class="card" style="width:860px;padding:30px 36px"><div class="mono" style="font-size:40px">${DOM.slice(0,10)}…/<span style="background:#FDE2E3">contcat</span></div><div class="lab" style="margin-top:12px;color:${RED}">A TYPO</div></div>`,540,630,{r:1})
+  +at(p,.55,`<div class="card" style="width:860px;padding:30px 36px"><div style="display:flex;gap:18px;align-items:center"><div style="width:60px;height:60px;border-radius:50%;background:${CU}"></div><div><div style="font-weight:800;font-size:30px">Copperline Plumbing</div><div style="font-weight:600;font-size:22px;color:#777">Posted 3 years ago</div></div></div><div style="font-weight:600;font-size:30px;margin-top:16px">Check out our new page 👉 ${DOM.slice(0,11)}…/deals</div><div class="lab" style="margin-top:12px;color:${RED}">OLD SOCIAL POST</div></div>`,540,860,{r:-1}),
+ // 3 the ugly default
+ (p,t)=>at(p,0,phone(bare('/blocked-drains'),420,760),80,330,{c:false,r:-1})
+  +[['No menu'],['No logo'],['No way back']].map(([l],k)=>at(p,.25+k*.16,`<div class="card" style="width:370px;padding:22px 26px;display:flex;align-items:center;gap:20px"><div class="h" style="font-size:40px;flex:1">${l}</div>${cross(p>.3+k*.16)}</div>`,770,430+k*170,{r:k%2?1:-1})).join(''),
+ // 4 visitor goes back to competitor
+ (p,t)=>at(p,0,phone(results(p>.45),420,760),540,290,{r:1})
+  +(p<.45?slam(p,.15,`<div class="pill" style="background:${NAVY};color:#fff;font-size:48px">← Back</div>`,540,1150,-3):slam(p,.62,stamp('CUSTOMER GONE',RED,56),540,1170,-5)),
+ // 5 made-up plumber, deleted page
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">MADE-UP EXAMPLE</div>`,540,290)
+  +at(p,.04,`<div class="card" style="width:900px;padding:30px 36px;display:flex;align-items:center;gap:24px">${logo(1)}<div style="flex:1"></div><div class="pill" style="font-size:30px">New website ✨</div></div>`,540,350)
+  +at(p,.2,`<div class="card" style="width:900px;padding:30px 36px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:42px;flex:1;text-decoration:${p>.4?'line-through':'none'};text-decoration-color:${RED};text-decoration-thickness:6px">/blocked-drains</div>${p>.4?cross(1):tick(1)}</div>`,540,560)
+  +(p>.5?at(p,.5,`<div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;width:900px">${['Google result','Old ad','Facebook post','Saved bookmark'].map(s=>`<div class="pill" style="font-size:34px">${s} → 404</div>`).join('')}</div>`,540,760):'')
+  +slam(p,.72,stamp('DEAD END',RED,64),540,1120,-6),
+ // 6 the fix
+ (p,t)=>at(p,0,`<div class="h" style="font-size:120px;text-align:center;white-space:nowrap">The <span class="hl">fix</span></div>`,540,330)
+  +at(p,.22,row('🙂','Friendly',tick(p>.32)),540,560,{r:-1})+at(p,.42,row('🧭','Useful',tick(p>.52)),540,760,{r:1}),
+ // 7 good 404 builds up
+ (p,t)=>{const n=1+Math.floor(clamp((p-.02)/.8)*5);return at(p,0,phone(good(.78,Math.min(n,5)),420,860),540,290,{r:-1})
+  +(p>.85?slam(p,.86,`<div class="pill" style="background:${GRN};color:#fff;font-size:46px">✓ lost visitor, still a customer</div>`,540,1215,-2):'')},
+ // 8 real 404 status
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">BEHIND THE SCENES</div>`,540,290)
+  +at(p,.1,`<div class="card" style="width:880px;padding:34px 40px;display:flex;align-items:center;gap:26px;box-shadow:0 0 0 5px ${GRN},0 24px 60px rgba(21,12,43,.1)"><div style="flex:1"><div class="mono h" style="font-size:58px">404 Not Found</div><div style="font-weight:700;font-size:30px;color:#6A6480;margin-top:10px">Google: “this page is gone” </div></div>${tick(p>.25)}</div>`,540,370,{r:-1})
+  +at(p,.4,`<div class="card" style="width:880px;padding:34px 40px;display:flex;align-items:center;gap:26px;opacity:.95"><div style="flex:1"><div class="mono h" style="font-size:58px">200 OK</div><div style="font-weight:700;font-size:30px;color:#6A6480;margin-top:10px">Google: “so this is a real page?” 🤔</div></div>${cross(p>.55)}</div>`,540,640,{r:1})
+  +(p>.65?at(p,.65,`<div class="pill" style="font-size:40px">ask your developer to check it</div>`,540,930):''),
+ // 9 CTA
+ (p,t)=>{const w='/banana',n=Math.round(clamp((p-.1)/.3)*w.length);
+  return at(p,0,`<div class="h" style="font-size:96px;text-align:center;width:960px;line-height:1.05">Try it on<br>your <span class="hl">site</span> now</div>`,540,300)
+   +at(p,.08,`<div class="card" style="width:860px;padding:30px 36px"><div class="mono" style="font-size:44px;white-space:nowrap">yoursite.com.au${w.slice(0,n)}<span style="display:inline-block;width:3px;height:44px;background:${NAVY};vertical-align:middle;opacity:${(t*2|0)%2}"></span></div></div>`,540,600,{r:-1})
+   +at(p,.2,`<div class="h" style="font-size:52px;text-align:center;white-space:nowrap">Friendly? Or a dead end?</div>`,540,800)
+   +at(p,.42,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1040)},
+];
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 18%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 78%,rgba(185,166,255,.22),transparent 70%),#F1EDE4`;
+ const zoom=1+0.025*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.08*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>
