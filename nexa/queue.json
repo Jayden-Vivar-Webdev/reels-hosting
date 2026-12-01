@@ -994,5 +994,21 @@
   "posted": false,
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing.",
   "note": "5:17 pm reel slot. Tips/opinion only, no stats or factual claims. Made-up business, review and numbers (ACMA fictional 0491 570 156, (02) 5550 4412). capcheck 0 problems (49 chunks) on preview. When voiced: vo_el.py, join2.py, align.py, build.py, render, mix.py (rewrite cue list for 11 lines), capcheck + synccheck + transcribe."
+ },
+ {
+  "slug": "internet-stories-ep15-petscom",
+  "format": "reel",
+  "post_on": "2026-12-01",
+  "approved": false,
+  "posted": false,
+  "topic": "Internet Stories ep.15: Pets.com. Pet supplies delivered online (launched late 1998, San Francisco). Super Bowl XXXIV ad Jan 2000 cost $1.2M; heavy litter/food made shipping expensive; sold below cost and covered shipping, lost money on nearly every sale; first fiscal year $619,000 revenue vs $11.8M ad spend; IPO Feb 2000 raised $82.5M; Nov 2000 announced shutdown; PetSmart bought the domain (Dec 2000), still redirects there. Lesson: visits aren't the goal, enquiries/sales that make money are; track calls, forms, bookings and cost per customer. Facts per Wikipedia (Pets.com) and Tedium 2017.",
+  "hook": "In 2000, a website paid over a million dollars for one Super Bowl ad. Ten months later, it was gone.",
+  "style": "light modern reel (ep14/page-not-found look)",
+  "voice": "ElevenLabs Brian v3 (NOT YET VOICED)",
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems.",
+  "media": [
+   "nexa/videos/internet-stories-ep15-petscom/ep15_preview_silent.mp4"
+  ],
+  "note": "8:17 pm slot. When voiced: vo_el.py, join2.py, align.py, build_modern.py, render.mjs, mix.py (needs ep15 SFX cue list), capcheck + synccheck + transcript."
  }
 ]
