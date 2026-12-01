@@ -1,0 +1,16 @@
+The Mad Gasser of Mattoon (Mattoon, Illinois, Aug-Sept 1944). Format: unsolved mystery / "the legend that might be true".
+STATUS 2026-12-01 6:43 pm slot: script verified, ready to voice; NOT voiced/rendered - ElevenLabs quota_exceeded (0 credits) again.
+Voice with Jack via ../true-samuel-little/gen.py (reads tagged.json) + ../dating-game-killer/join.py, atempo 1.2, v5 layout.json. ~150 words, aim ~50 s.
+Confirmed in 2+ sources: Sept 1944 woman woke to sweet odour and her legs became paralysed (Wikipedia, Skeptoid, Belt, The Week);
+husband saw a figure at the window in dark clothes and tight-fitting cap (Wikipedia, Belt, The Week); 25-30+ reports in about two weeks (Wikipedia, Skeptoid, Belt);
+FBI involved (Wikipedia, Belt, The Week); white cloth found on a porch, woman who smelled it got ill (Wikipedia, Skeptoid); no chemicals/results found on it (Wikipedia, Belt);
+officials called it mass hysteria / no gas attacks (Wikipedia, Belt, The Week); reports then dropped off (Wikipedia, Skeptoid, Belt);
+2003 local high-school chemistry teacher Scott Maruna named a suspect, a town loner/outcast with chemistry training and a home lab (Skeptoid, Belt, The Week); unproven (Skeptoid).
+Left out: victim names, the child, exact first-attack date (Raef Aug 31 vs Kearney Sept 1), headline wording, key/lipstick (single source), suspect's name/sexuality,
+asylum commitment date (single source), report count specifics (25/30/35 disagree), Virginia gasser, factory-gas explanation details.
+Sources: en.wikipedia.org/wiki/Mad_Gasser_of_Mattoon; skeptoid.com/episodes/550; beltmag.com/the-mattoon-mad-gasser-looking-back-at-a-textbook-case-of-mass-hysteria;
+theweek.com/news/world-news/us/957868/mystery-mad-gasser-mattoon
+Caption: In 1944, a whole town said a stranger was gassing them in their beds. The police said it was all in their heads. 🕯️
+Was the Mad Gasser real, or mass hysteria? 👇
+#truecrime #truestory #unsolvedmysteries #scarystories #urbanlegend #creepy #fyp #madgasser #mattoon
+YouTube title: A Town Said a Stranger Was Gassing Them in Their Sleep. Was He Real? #shorts #truecrime
