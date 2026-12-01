@@ -1,0 +1,16 @@
+The Hammersmith Ghost murder case (Hammersmith, London, Dec 1803 - Jan 1804). Format: "the legend that turned out to be true... and deadly".
+STATUS 2026-12-01 3:43 pm slot: script verified and ready to voice; NOT voiced/rendered because ElevenLabs returned quota_exceeded (0 credits).
+Voice with Jack via ../true-samuel-little/gen.py (reads tagged.json) + ../dating-game-killer/join.py, atempo 1.2, v5 layout.json.
+Confirmed in 2+ sources: sightings of tall white figure that grabbed people near the churchyard; armed patrols; 3 Jan 1804 Black Lion Lane;
+Smith challenged "who are you and what are you" (Wikipedia, Londonist) then shot; Millwood a bricklayer in white work clothes walking home;
+mistaken for the ghost before and wife/family asked him to wear a coat (Wikipedia, LOC, Londonist); jury said manslaughter, judge refused, murder, death sentence;
+reduced to one year hard labour (Wikipedia, Londonist, Mental Floss; LOC: one year imprisonment); John Graham shoemaker used a white sheet to scare apprentices
+who had scared his children with ghost stories (all four).
+Left out: ghost said to be a suicide (content rule), deaths from fright (sources disagree), Smith's job/age, wound details, Millwood's age (single source),
+original sentence form, R v Williams year, Graham's punishment, later pub-haunting legends.
+Sources: en.wikipedia.org/wiki/Hammersmith_Ghost_murder_case; blogs.loc.gov/law/2015/10/the-case-of-a-ghost-haunted-england-for-over-two-hundred-years/;
+londonist.com/london/features/hammersmith-ghost-story-murder; mentalfloss.com/history/law/english-court-case-inspired-ghost
+Caption: In 1804, a London man hunted a ghost and shot it. It was a bricklayer walking home in his work clothes. 👻
+The real "ghost" was hiding under a bedsheet. Who do you think is to blame? 👇
+#truecrime #truestory #scarystories #urbanlegend #creepy #fyp #hammersmithghost #londonhistory
+YouTube title: He Shot the "Ghost" Haunting London. It Was a Man Walking Home #shorts #truecrime
