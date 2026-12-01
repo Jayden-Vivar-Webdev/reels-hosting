@@ -1010,5 +1010,28 @@
    "nexa/videos/internet-stories-ep15-petscom/ep15_preview_silent.mp4"
   ],
   "note": "8:17 pm slot. When voiced: vo_el.py, join2.py, align.py, build_modern.py, render.mjs, mix.py (needs ep15 SFX cue list), capcheck + synccheck + transcript."
+ },
+ {
+  "slug": "about-page-5",
+  "format": "carousel",
+  "topic": "5 About page mistakes (made-up Kestrel Electrical, Wollongong): opens with company history instead of who/what/where, no real photo or names (grey placeholder boxes), no proof you're legit (show licence no., insurance, ABN, service area), wall of text on a phone, dead end with no quote button / tap to call. Checklist CTA.",
+  "hook": "Nobody reads your About page. Except people about to hire you.",
+  "style": "navy photo style (website-security-5 template): CC0 photos top fading to navy, outlined lavender numbers, DM Sans ExtraBold, white browser/phone mockups, Why it hurts + Fix. Chosen to vary from the last two light carousels (customer-words-5, homepage-makeover-groomer).",
+  "media": [
+   "nexa/images/about-page-5/01.jpg",
+   "nexa/images/about-page-5/02.jpg",
+   "nexa/images/about-page-5/03.jpg",
+   "nexa/images/about-page-5/04.jpg",
+   "nexa/images/about-page-5/05.jpg",
+   "nexa/images/about-page-5/06.jpg",
+   "nexa/images/about-page-5/07.jpg"
+  ],
+  "caption": "Nobody reads your About page. Except the people about to hire you 👀\n\nHow many of these 5 does your About page have? Save this for your next website update.\n\nFollow @nexaweb_dev for more website tips from Nexa Web Development.\n\n#webdesign #websitetips #smallbusinessaustralia #tradies #smallbusinesstips #aboutpage #websitedesign #australianbusiness",
+  "created": "2026-12-02 08:30 AEDT",
+  "post_on": "2026-12-02",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "8:17 am carousel slot. Tips/opinion only, no stats or factual claims. Made-up business; licence number and ABN blurred. CC0 photos (src/img/CREDITS.md). No dashes."
  }
 ]
