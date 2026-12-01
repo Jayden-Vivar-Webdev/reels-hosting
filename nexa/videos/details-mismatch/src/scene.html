@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#F4F1EA}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A82A8}
+.mono{font-family:'DejaVu Sans Mono',monospace;letter-spacing:-.02em}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div id="cap"></div><div id="tag">WEBSITE TIP · MATCHING DETAILS</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+function at(p,d,html,x,y,o={}){if(y>800&&o.c!==false)x-=40;const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const bar=(w,c='#E8E5F0',h=20)=>`<div style="height:${h}px;width:${w}%;background:${c};border-radius:6px;margin:14px 0"></div>`;
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+// stamp that slams in (scale from 1.6)
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h,scrollY=0){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative"><div style="position:absolute;left:0;right:0;top:${-scrollY}px">${inner}</div><div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',SG='#2E7D6B';
+const logo=(sc=1)=>`<div style="display:flex;align-items:center;gap:${14*sc}px"><div style="width:${58*sc}px;height:${58*sc}px;border-radius:50%;background:${SG};display:flex;align-items:center;justify-content:center;color:#fff;font-size:${30*sc}px">☕</div><div style="text-align:left;line-height:1"><div style="font-family:'DejaVu Serif',serif;font-weight:700;font-size:${32*sc}px;color:${NAVY}">Saltgrass</div><div style="font-weight:700;font-size:${15*sc}px;letter-spacing:${4*sc}px;color:${SG};margin-top:${6*sc}px">CAFE · BALLINA</div></div></div>`;
+const src=(name,c)=>`<div style="display:inline-block;font-weight:800;font-size:26px;letter-spacing:4px;color:${c};text-transform:uppercase">${name}</div>`;
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEF0EE'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const cross=(on)=>tick(on,RED).replace('✓','✕');
+const info=(s,c,val,mark='',w=860)=>`<div class="card" style="width:${w}px;padding:28px 36px;display:flex;align-items:center;gap:24px"><div style="flex:1">${src(s,c)}<div class="h" style="font-size:60px;margin-top:10px;white-space:nowrap">${val}</div></div>${mark}</div>`;
+const CW=['#6557E8','#1A73E8','#3B5998'];
+const SC=[
+ // 0 hook: three sources, three answers
+ (p,t)=>at(p,0,info('Your website',CW[0],'Closes 5 pm'),540,330,{r:-1.5})
+  +at(p,.3,info('Google',CW[1],'Closes 6 pm'),540,600,{r:1.5})
+  +at(p,.6,info('Facebook',CW[2],'Open Sundays'),540,870,{r:-1})
+  +slam(p,.8,stamp('3 DIFFERENT ANSWERS',RED,56),540,1240,-5),
+ // 1 which one do they believe
+ (p,t)=>at(p,0,`<div class="h" style="font-size:380px;color:${IND};text-align:center">?</div>`,540,280)
+  +at(p,.2,`<div class="h" style="font-size:70px;text-align:center;width:900px;line-height:1.1">They believe<br>whatever they<br><span class="hl">see first</span></div>`,540,720)
+  +at(p,.5,`<div class="pill" style="font-size:40px">🔍 usually Google, not your site</div>`,540,1150),
+ // 2 made-up cafe, only website updated
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">MADE-UP EXAMPLE</div>`,540,280)
+  +at(p,.04,`<div class="card" style="width:860px;padding:28px 36px;display:flex;align-items:center">${logo(1.1)}<div style="flex:1"></div><div class="pill" style="font-size:30px">❄️ New winter hours</div></div>`,540,340)
+  +at(p,.25,info('Website','#6557E8','Closed Sundays',tick(p>.32),860),540,620,{r:-1})
+  +at(p,.45,info('Google Maps','#1A73E8','Open Sundays',cross(p>.52),860),540,860,{r:1})
+  +at(p,.6,info('Facebook','#3B5998','Open Sundays',cross(p>.67),860),540,1100,{r:-1}),
+ // 3 Sunday drive, doors locked
+ (p,t)=>{const q=clamp((p-.1)/.45);return at(p,0,`<div class="card" style="width:880px;height:560px;overflow:hidden;padding:0;background:#E8EEE6">
+   <svg width="880" height="560" viewBox="0 0 880 560"><path d="M0 120 H880 M0 380 H880 M220 0 V560 M600 0 V560" stroke="#fff" stroke-width="30"/><path d="M90 470 C 260 470 220 250 400 250 S 640 120 760 110" fill="none" stroke="#1A73E8" stroke-width="16" stroke-linecap="round" stroke-dasharray="900" stroke-dashoffset="${900*(1-q)}"/><circle cx="90" cy="470" r="20" fill="#1A73E8"/><path d="M760 60 c-26 0-44 20-44 44 0 34 44 74 44 74 s44-40 44-74 c0-24-18-44-44-44z" fill="${RED}"/><circle cx="760" cy="104" r="15" fill="#fff"/></svg>
+   <div style="position:absolute;left:28px;top:24px" class="pill">🚗 Sunday, 9:40 am</div></div>`,540,300,{r:-1})
+  +(p>.6?slam(p,.6,`<div class="card" style="width:520px;padding:34px;text-align:center;border:10px solid ${NAVY}"><div class="h" style="font-size:110px;color:${RED};letter-spacing:6px">CLOSED</div><div style="font-weight:700;font-size:32px;margin-top:10px;color:#6A6480">See you Monday 🔒</div></div>`,540,1100,-4):'')},
+ // 4 review
+ (p,t)=>at(p,0,`<div class="lab" style="text-align:center">MADE-UP REVIEW</div>`,540,280)
+  +at(p,.05,`<div class="card" style="width:880px;padding:36px 40px"><div style="display:flex;gap:18px;align-items:center"><div style="width:70px;height:70px;border-radius:50%;background:#C9C3E6;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:34px;color:#fff">M</div><div><div style="font-weight:800;font-size:32px">Mel</div><div style="font-size:40px;color:#F4B400;letter-spacing:4px">★<span style="color:#DDD">★★★★</span></div></div></div><div style="font-weight:600;font-size:50px;line-height:1.3;margin-top:24px">“Google said open. Drove 20 minutes and it was shut. Not impressed.”</div></div>`,540,380,{r:-1})
+  +at(p,.35,`<div style="display:flex;gap:30px"><div class="pill" style="font-size:42px;text-decoration:line-through;opacity:.6">Blames Google</div><div class="pill" style="font-size:42px;background:${RED};color:#fff">Blames the cafe</div></div>`,540,1120),
+ // 5 phone numbers
+ (p,t)=>at(p,0,info('Facebook',CW[2],'0491 570 156',`<div class="pill" style="font-size:28px">old mobile</div>`),540,290,{r:-1})
+  +at(p,.2,info('Website',CW[0],'(02) 5550 4412',`<div class="pill" style="font-size:28px">landline</div>`),540,560,{r:1})
+  +at(p,.45,`<div class="card" style="width:860px;padding:34px 36px;display:flex;align-items:center;gap:24px"><div style="font-size:70px;transform:rotate(${Math.sin(t*30)*12}deg)">📞</div><div style="flex:1"><div class="h" style="font-size:56px">Ringing${'.'.repeat(1+((t*3|0)%3))}</div><div style="font-weight:700;font-size:30px;color:#6A6480;margin-top:8px">no answer, no voicemail</div></div>${cross(p>.75)}</div>`,540,880)
+  +at(p,.1,`<div style="font-weight:700;font-size:26px;color:#8A82A8;text-align:center">(made-up numbers)</div>`,540,1180),
+ // 6 drift apart
+ (p,t)=>{const d=ease(clamp((p-.25)/.6));return at(p,0,`<div class="h" style="font-size:84px;text-align:center;white-space:nowrap">Not just <span class="hl">hours</span></div>`,540,300)
+  +[['📍 Address',-1],['💲 Prices',1],['🛠 Services',-1],['🕘 Hours',1]].map(([l,s],k)=>at(p,.1+k*.08,`<div class="pill" style="font-size:52px;padding:22px 44px">${l}</div>`,540+s*d*(120+k*30),580+k*180,{r:s*d*6})).join('')},
+ // 7 fix: master copy
+ (p,t)=>at(p,0,`<div class="h" style="font-size:120px;text-align:center;white-space:nowrap">The <span class="hl">fix</span></div>`,540,300)
+  +at(p,.2,`<div class="card" style="width:820px;padding:40px;text-align:center;box-shadow:0 0 0 6px ${IND},0 24px 60px rgba(21,12,43,.12)"><div style="font-size:90px">⭐</div><div class="h" style="font-size:72px;margin-top:6px">One master copy</div><div style="font-weight:700;font-size:36px;color:#6A6480;margin-top:14px">usually your website</div></div>`,540,580,{r:-1})
+  +(p>.6?slam(p,.6,`<div class="pill" style="background:${NAVY};color:#fff;font-size:44px">everything else copies it</div>`,540,1160,-2):''),
+ // 8 flow: website first, then the rest
+ (p,t)=>at(p,0,`<div class="card" style="width:620px;padding:26px 30px;text-align:center;box-shadow:0 0 0 5px ${IND},0 24px 60px rgba(21,12,43,.12)"><div class="lab">1. UPDATE FIRST</div><div class="h" style="font-size:58px;margin-top:8px">Your website</div></div>`,540,300)
+  +at(p,.12,`<div class="h" style="font-size:80px;color:${IND}">↓</div>`,540,490)
+  +['Google Business Profile','Facebook','Instagram','Directories'].map((s,k)=>at(p,.2+k*.13,`<div class="card" style="width:820px;padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="h" style="font-size:48px;flex:1;white-space:nowrap">${s}</div>${tick(p>.27+k*.13)}</div>`,540,620+k*160,{r:k%2?1:-1})).join(''),
+ // 9 twice a year
+ (p,t)=>{const q='Saltgrass Cafe Ballina',n=Math.round(clamp((p-.35)/.35)*q.length);
+  return at(p,0,`<div style="display:flex;gap:22px">${['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'].map((m,k)=>`<div style="width:56px;text-align:center;font-weight:800;font-size:24px;padding:14px 0;border-radius:14px;${(k==0||k==6)&&p>.15+k*.02?`background:${IND};color:#fff`:'background:#fff;color:#8A82A8'}">${m}</div>`).join('')}</div>`,540,320)
+  +at(p,.08,`<div class="h" style="font-size:72px;text-align:center;white-space:nowrap">Twice a <span class="hl">year</span></div>`,540,480)
+  +at(p,.3,`<div class="card" style="width:860px;padding:26px 34px;border-radius:999px"><div style="font-weight:600;font-size:42px;white-space:nowrap">🔍 ${q.slice(0,n)}<span style="display:inline-block;width:3px;height:44px;background:${NAVY};vertical-align:middle;opacity:${(t*2|0)%2}"></span></div></div>`,540,700)
+  +(p>.75?at(p,.75,`<div class="pill" style="background:${GRN};color:#fff;font-size:44px">✓ every listing matches</div>`,540,1000):'')},
+ // 10 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:96px;text-align:center;width:960px;line-height:1.05">Check your<br><span class="hl">hours</span> on Google</div>`,540,300)
+  +at(p,.15,info('Google says','#1A73E8','Open until ___?'),540,680,{r:-1})
+  +at(p,.42,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1080),
+];
+
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 18%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 78%,rgba(185,166,255,.22),transparent 70%),#F1EDE4`;
+ const zoom=1+0.025*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.08*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>

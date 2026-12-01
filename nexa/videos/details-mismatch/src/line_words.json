@@ -1,0 +1,864 @@
+[
+ [
+  {
+   "w": "Your",
+   "start": 0.3,
+   "end": 0.57
+  },
+  {
+   "w": "website",
+   "start": 0.57,
+   "end": 0.93
+  },
+  {
+   "w": "says",
+   "start": 0.93,
+   "end": 1.2
+  },
+  {
+   "w": "you",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "w": "close",
+   "start": 1.44,
+   "end": 1.74
+  },
+  {
+   "w": "at",
+   "start": 1.74,
+   "end": 1.95
+  },
+  {
+   "w": "five.",
+   "start": 1.95,
+   "end": 2.22
+  },
+  {
+   "w": "Google",
+   "start": 2.34,
+   "end": 2.67
+  },
+  {
+   "w": "says",
+   "start": 2.67,
+   "end": 2.94
+  },
+  {
+   "w": "six.",
+   "start": 2.94,
+   "end": 3.18
+  },
+  {
+   "w": "Facebook",
+   "start": 3.3,
+   "end": 3.69
+  },
+  {
+   "w": "says",
+   "start": 3.69,
+   "end": 3.96
+  },
+  {
+   "w": "you're",
+   "start": 3.96,
+   "end": 4.29
+  },
+  {
+   "w": "open",
+   "start": 4.29,
+   "end": 4.56
+  },
+  {
+   "w": "Sundays.",
+   "start": 4.56,
+   "end": 4.92
+  }
+ ],
+ [
+  {
+   "w": "So",
+   "start": 5.34,
+   "end": 5.55
+  },
+  {
+   "w": "which",
+   "start": 5.55,
+   "end": 5.85
+  },
+  {
+   "w": "one",
+   "start": 5.85,
+   "end": 6.09
+  },
+  {
+   "w": "is",
+   "start": 6.09,
+   "end": 6.3
+  },
+  {
+   "w": "a",
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "w": "customer",
+   "start": 6.48,
+   "end": 6.87
+  },
+  {
+   "w": "meant",
+   "start": 6.87,
+   "end": 7.17
+  },
+  {
+   "w": "to",
+   "start": 7.17,
+   "end": 7.38
+  },
+  {
+   "w": "believe?",
+   "start": 7.38,
+   "end": 7.74
+  },
+  {
+   "w": "Usually,",
+   "start": 7.86,
+   "end": 8.22
+  },
+  {
+   "w": "whichever",
+   "start": 8.34,
+   "end": 8.76
+  },
+  {
+   "w": "one",
+   "start": 8.76,
+   "end": 9.0
+  },
+  {
+   "w": "they",
+   "start": 9.0,
+   "end": 9.27
+  },
+  {
+   "w": "see",
+   "start": 9.27,
+   "end": 9.51
+  },
+  {
+   "w": "first.",
+   "start": 9.51,
+   "end": 9.81
+  }
+ ],
+ [
+  {
+   "w": "Here's",
+   "start": 10.23,
+   "end": 10.56
+  },
+  {
+   "w": "a",
+   "start": 10.56,
+   "end": 10.74
+  },
+  {
+   "w": "made-up",
+   "start": 10.74,
+   "end": 11.1
+  },
+  {
+   "w": "cafe.",
+   "start": 11.1,
+   "end": 11.37
+  },
+  {
+   "w": "Its",
+   "start": 11.49,
+   "end": 11.73
+  },
+  {
+   "w": "hours",
+   "start": 11.73,
+   "end": 12.03
+  },
+  {
+   "w": "changed",
+   "start": 12.03,
+   "end": 12.39
+  },
+  {
+   "w": "last",
+   "start": 12.39,
+   "end": 12.66
+  },
+  {
+   "w": "winter,",
+   "start": 12.66,
+   "end": 12.99
+  },
+  {
+   "w": "but",
+   "start": 13.11,
+   "end": 13.35
+  },
+  {
+   "w": "only",
+   "start": 13.35,
+   "end": 13.62
+  },
+  {
+   "w": "the",
+   "start": 13.62,
+   "end": 13.86
+  },
+  {
+   "w": "website",
+   "start": 13.86,
+   "end": 14.22
+  },
+  {
+   "w": "got",
+   "start": 14.22,
+   "end": 14.46
+  },
+  {
+   "w": "updated.",
+   "start": 14.46,
+   "end": 14.82
+  }
+ ],
+ [
+  {
+   "w": "So",
+   "start": 15.24,
+   "end": 15.45
+  },
+  {
+   "w": "a",
+   "start": 15.45,
+   "end": 15.63
+  },
+  {
+   "w": "customer",
+   "start": 15.63,
+   "end": 16.02
+  },
+  {
+   "w": "checks",
+   "start": 16.02,
+   "end": 16.35
+  },
+  {
+   "w": "Google",
+   "start": 16.35,
+   "end": 16.68
+  },
+  {
+   "w": "Maps,",
+   "start": 16.68,
+   "end": 16.95
+  },
+  {
+   "w": "drives",
+   "start": 17.07,
+   "end": 17.4
+  },
+  {
+   "w": "over",
+   "start": 17.4,
+   "end": 17.67
+  },
+  {
+   "w": "on",
+   "start": 17.67,
+   "end": 17.88
+  },
+  {
+   "w": "a",
+   "start": 17.88,
+   "end": 18.06
+  },
+  {
+   "w": "Sunday,",
+   "start": 18.06,
+   "end": 18.39
+  },
+  {
+   "w": "and",
+   "start": 18.51,
+   "end": 18.75
+  },
+  {
+   "w": "finds",
+   "start": 18.75,
+   "end": 19.05
+  },
+  {
+   "w": "the",
+   "start": 19.05,
+   "end": 19.29
+  },
+  {
+   "w": "doors",
+   "start": 19.29,
+   "end": 19.59
+  },
+  {
+   "w": "locked.",
+   "start": 19.59,
+   "end": 19.92
+  }
+ ],
+ [
+  {
+   "w": "They",
+   "start": 20.34,
+   "end": 20.61
+  },
+  {
+   "w": "don't",
+   "start": 20.61,
+   "end": 20.91
+  },
+  {
+   "w": "blame",
+   "start": 20.91,
+   "end": 21.21
+  },
+  {
+   "w": "Google.",
+   "start": 21.21,
+   "end": 21.54
+  },
+  {
+   "w": "They",
+   "start": 21.66,
+   "end": 21.93
+  },
+  {
+   "w": "blame",
+   "start": 21.93,
+   "end": 22.23
+  },
+  {
+   "w": "the",
+   "start": 22.23,
+   "end": 22.47
+  },
+  {
+   "w": "cafe.",
+   "start": 22.47,
+   "end": 22.74
+  },
+  {
+   "w": "Sometimes",
+   "start": 22.86,
+   "end": 23.28
+  },
+  {
+   "w": "in",
+   "start": 23.28,
+   "end": 23.49
+  },
+  {
+   "w": "a",
+   "start": 23.49,
+   "end": 23.67
+  },
+  {
+   "w": "review.",
+   "start": 23.67,
+   "end": 24.0
+  }
+ ],
+ [
+  {
+   "w": "Phone",
+   "start": 24.42,
+   "end": 24.72
+  },
+  {
+   "w": "numbers",
+   "start": 24.72,
+   "end": 25.08
+  },
+  {
+   "w": "are",
+   "start": 25.08,
+   "end": 25.32
+  },
+  {
+   "w": "worse.",
+   "start": 25.32,
+   "end": 25.62
+  },
+  {
+   "w": "An",
+   "start": 25.74,
+   "end": 25.95
+  },
+  {
+   "w": "old",
+   "start": 25.95,
+   "end": 26.19
+  },
+  {
+   "w": "mobile",
+   "start": 26.19,
+   "end": 26.52
+  },
+  {
+   "w": "on",
+   "start": 26.52,
+   "end": 26.73
+  },
+  {
+   "w": "Facebook,",
+   "start": 26.73,
+   "end": 27.12
+  },
+  {
+   "w": "a",
+   "start": 27.24,
+   "end": 27.42
+  },
+  {
+   "w": "landline",
+   "start": 27.42,
+   "end": 27.81
+  },
+  {
+   "w": "on",
+   "start": 27.81,
+   "end": 28.02
+  },
+  {
+   "w": "the",
+   "start": 28.02,
+   "end": 28.26
+  },
+  {
+   "w": "website,",
+   "start": 28.26,
+   "end": 28.62
+  },
+  {
+   "w": "and",
+   "start": 28.74,
+   "end": 28.98
+  },
+  {
+   "w": "one",
+   "start": 28.98,
+   "end": 29.22
+  },
+  {
+   "w": "of",
+   "start": 29.22,
+   "end": 29.43
+  },
+  {
+   "w": "them",
+   "start": 29.43,
+   "end": 29.7
+  },
+  {
+   "w": "just",
+   "start": 29.7,
+   "end": 29.97
+  },
+  {
+   "w": "rings",
+   "start": 29.97,
+   "end": 30.27
+  },
+  {
+   "w": "out.",
+   "start": 30.27,
+   "end": 30.51
+  }
+ ],
+ [
+  {
+   "w": "And",
+   "start": 30.93,
+   "end": 31.17
+  },
+  {
+   "w": "it's",
+   "start": 31.17,
+   "end": 31.44
+  },
+  {
+   "w": "not",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "just",
+   "start": 31.68,
+   "end": 31.95
+  },
+  {
+   "w": "hours.",
+   "start": 31.95,
+   "end": 32.25
+  },
+  {
+   "w": "Your",
+   "start": 32.37,
+   "end": 32.64
+  },
+  {
+   "w": "address,",
+   "start": 32.64,
+   "end": 33.0
+  },
+  {
+   "w": "prices",
+   "start": 33.12,
+   "end": 33.45
+  },
+  {
+   "w": "and",
+   "start": 33.45,
+   "end": 33.69
+  },
+  {
+   "w": "services",
+   "start": 33.69,
+   "end": 34.08
+  },
+  {
+   "w": "can",
+   "start": 34.08,
+   "end": 34.32
+  },
+  {
+   "w": "drift",
+   "start": 34.32,
+   "end": 34.62
+  },
+  {
+   "w": "apart",
+   "start": 34.62,
+   "end": 34.92
+  },
+  {
+   "w": "the",
+   "start": 34.92,
+   "end": 35.16
+  },
+  {
+   "w": "same",
+   "start": 35.16,
+   "end": 35.43
+  },
+  {
+   "w": "way.",
+   "start": 35.43,
+   "end": 35.67
+  }
+ ],
+ [
+  {
+   "w": "The",
+   "start": 36.09,
+   "end": 36.33
+  },
+  {
+   "w": "fix.",
+   "start": 36.33,
+   "end": 36.57
+  },
+  {
+   "w": "Pick",
+   "start": 36.69,
+   "end": 36.96
+  },
+  {
+   "w": "one",
+   "start": 36.96,
+   "end": 37.2
+  },
+  {
+   "w": "place",
+   "start": 37.2,
+   "end": 37.5
+  },
+  {
+   "w": "as",
+   "start": 37.5,
+   "end": 37.71
+  },
+  {
+   "w": "the",
+   "start": 37.71,
+   "end": 37.95
+  },
+  {
+   "w": "master",
+   "start": 37.95,
+   "end": 38.28
+  },
+  {
+   "w": "copy.",
+   "start": 38.28,
+   "end": 38.55
+  },
+  {
+   "w": "For",
+   "start": 38.67,
+   "end": 38.91
+  },
+  {
+   "w": "most",
+   "start": 38.91,
+   "end": 39.18
+  },
+  {
+   "w": "businesses,",
+   "start": 39.18,
+   "end": 39.63
+  },
+  {
+   "w": "that's",
+   "start": 39.75,
+   "end": 40.08
+  },
+  {
+   "w": "your",
+   "start": 40.08,
+   "end": 40.35
+  },
+  {
+   "w": "website.",
+   "start": 40.35,
+   "end": 40.71
+  }
+ ],
+ [
+  {
+   "w": "When",
+   "start": 41.13,
+   "end": 41.4
+  },
+  {
+   "w": "anything",
+   "start": 41.4,
+   "end": 41.79
+  },
+  {
+   "w": "changes,",
+   "start": 41.79,
+   "end": 42.15
+  },
+  {
+   "w": "update",
+   "start": 42.27,
+   "end": 42.6
+  },
+  {
+   "w": "it",
+   "start": 42.6,
+   "end": 42.81
+  },
+  {
+   "w": "there",
+   "start": 42.81,
+   "end": 43.11
+  },
+  {
+   "w": "first.",
+   "start": 43.11,
+   "end": 43.41
+  },
+  {
+   "w": "Then",
+   "start": 43.53,
+   "end": 43.8
+  },
+  {
+   "w": "Google",
+   "start": 43.8,
+   "end": 44.13
+  },
+  {
+   "w": "Business",
+   "start": 44.13,
+   "end": 44.52
+  },
+  {
+   "w": "Profile,",
+   "start": 44.52,
+   "end": 44.88
+  },
+  {
+   "w": "Facebook,",
+   "start": 45.0,
+   "end": 45.39
+  },
+  {
+   "w": "Instagram,",
+   "start": 45.51,
+   "end": 45.93
+  },
+  {
+   "w": "and",
+   "start": 46.05,
+   "end": 46.29
+  },
+  {
+   "w": "any",
+   "start": 46.29,
+   "end": 46.53
+  },
+  {
+   "w": "directories.",
+   "start": 46.53,
+   "end": 47.01
+  }
+ ],
+ [
+  {
+   "w": "And",
+   "start": 47.43,
+   "end": 47.67
+  },
+  {
+   "w": "twice",
+   "start": 47.67,
+   "end": 47.97
+  },
+  {
+   "w": "a",
+   "start": 47.97,
+   "end": 48.15
+  },
+  {
+   "w": "year,",
+   "start": 48.15,
+   "end": 48.42
+  },
+  {
+   "w": "search",
+   "start": 48.54,
+   "end": 48.87
+  },
+  {
+   "w": "your",
+   "start": 48.87,
+   "end": 49.14
+  },
+  {
+   "w": "own",
+   "start": 49.14,
+   "end": 49.38
+  },
+  {
+   "w": "business",
+   "start": 49.38,
+   "end": 49.77
+  },
+  {
+   "w": "name",
+   "start": 49.77,
+   "end": 50.04
+  },
+  {
+   "w": "and",
+   "start": 50.04,
+   "end": 50.28
+  },
+  {
+   "w": "check",
+   "start": 50.28,
+   "end": 50.58
+  },
+  {
+   "w": "every",
+   "start": 50.58,
+   "end": 50.88
+  },
+  {
+   "w": "listing",
+   "start": 50.88,
+   "end": 51.24
+  },
+  {
+   "w": "matches.",
+   "start": 51.24,
+   "end": 51.6
+  }
+ ],
+ [
+  {
+   "w": "Go",
+   "start": 52.02,
+   "end": 52.23
+  },
+  {
+   "w": "check",
+   "start": 52.23,
+   "end": 52.53
+  },
+  {
+   "w": "your",
+   "start": 52.53,
+   "end": 52.8
+  },
+  {
+   "w": "hours",
+   "start": 52.8,
+   "end": 53.1
+  },
+  {
+   "w": "on",
+   "start": 53.1,
+   "end": 53.31
+  },
+  {
+   "w": "Google",
+   "start": 53.31,
+   "end": 53.64
+  },
+  {
+   "w": "right",
+   "start": 53.64,
+   "end": 53.94
+  },
+  {
+   "w": "now.",
+   "start": 53.94,
+   "end": 54.18
+  },
+  {
+   "w": "Follow",
+   "start": 54.3,
+   "end": 54.63
+  },
+  {
+   "w": "for",
+   "start": 54.63,
+   "end": 54.87
+  },
+  {
+   "w": "more",
+   "start": 54.87,
+   "end": 55.14
+  },
+  {
+   "w": "website",
+   "start": 55.14,
+   "end": 55.5
+  },
+  {
+   "w": "tips.",
+   "start": 55.5,
+   "end": 55.77
+  }
+ ]
+]
