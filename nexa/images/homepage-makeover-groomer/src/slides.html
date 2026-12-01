@@ -1,0 +1,251 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#EEEBF9;--red:#E5484D;--teal:#0E6B62;--cream:#FBF7F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:60px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#5f5a78}
+.tag b{background:var(--navy);color:#fff;border-radius:30px;padding:7px 18px;font:800 22px 'DM Sans';letter-spacing:.04em}
+.h{position:absolute;left:72px;right:72px;top:116px;font:800 64px/1.04 'DM Sans';letter-spacing:-.035em}
+.h em{font-style:normal;color:var(--ind)}
+.pill{position:absolute;left:72px;font:800 19px 'DM Sans';letter-spacing:.14em;padding:6px 16px;border-radius:20px;z-index:5}
+.pill.b{background:#d9d5e6;color:#6a6480}.pill.a{background:var(--ind);color:#fff}
+.br{position:absolute;left:72px;right:72px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(30,20,70,.14),0 0 0 1px #dcd8ea}
+.bar{height:42px;display:flex;align-items:center;gap:12px;padding:0 20px;border-bottom:1px solid #eceaf2;background:#f6f5f3}
+.bar .d{width:11px;height:11px;border-radius:50%;background:#ff5f57;box-shadow:19px 0 0 #febc2e,38px 0 0 #28c840;margin-right:44px}
+.bar .url{flex:1;height:26px;border-radius:8px;background:#eae9e6;display:flex;align-items:center;padding:0 14px;font:500 15px Inter;color:#6f6b7d}
+.bar .url i{font-style:normal;filter:blur(3.5px)}
+.nav{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;background:#fff;border-bottom:1px solid #eee9e1}
+.nav .l{display:flex;gap:18px;font:500 15px Inter;color:#6b6b6b}
+.photo{position:absolute;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:9px;padding:11px 20px;font:600 17px 'Fira Sans'}
+/* old site */
+.old .nav{background:#fff7fb}.old .logo{font:italic 700 26px Georgia,serif;color:#c0567f}
+.old .nav .l{font-family:Georgia,serif;color:#9a6b80}
+/* new site */
+.new .logo{font:700 22px 'Fira Sans';color:var(--teal)}.new .logo span{font-weight:400;color:#5b7f7a}
+.new .nav .l{font-family:'Fira Sans';color:#4f6461}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:9}
+.note{position:absolute;font:800 29px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.why{position:absolute;left:72px;right:72px;top:1040px;background:#fff;border-radius:24px;padding:28px 32px;font:400 28px/1.42 Inter;color:#2a2540;box-shadow:0 0 0 1px #e2def0}
+.why b{color:var(--ind);font-weight:700}
+.ft{position:absolute;left:72px;right:72px;bottom:32px;display:flex;justify-content:space-between;align-items:center;font:500 23px Inter;color:#7f7a95}
+.dots{display:flex;gap:9px}.dots span{width:10px;height:10px;border-radius:5px;background:#cfc9e3}.dots span.on{width:34px;background:var(--ind)}
+.phone{position:absolute;width:420px;height:860px;border-radius:58px;background:#111;padding:14px;box-shadow:0 30px 70px rgba(20,10,50,.28)}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#fff}
+.phone .island{position:absolute;left:50%;top:12px;width:110px;height:32px;margin-left:-55px;background:#000;border-radius:20px;z-index:3}
+.phone .stat{height:52px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 30px 6px;font:600 15px Inter;color:#111}
+.phone .safari{position:absolute;left:12px;right:12px;bottom:14px;height:44px;border-radius:14px;background:rgba(240,240,242,.96);display:flex;align-items:center;justify-content:center;font:500 14px Inter;color:#555;z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.phone .safari i{font-style:normal;filter:blur(3px)}
+.row{display:flex;gap:20px;align-items:center;background:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 0 0 1px #e2def0}
+.row b{flex:none;width:44px;height:44px;border-radius:22px;background:var(--ind);color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px 'DM Sans'}
+.row div{font:500 26px/1.3 Inter;color:#2a2540}.row div strong{font-weight:700;color:var(--navy)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div class="h" style="top:70px;font-size:84px;line-height:1">Same business.<br><em>5 changes.</em></div>
+ <div style="position:absolute;left:72px;top:262px;font:500 32px/1.35 Inter;color:#4a4560">Which one would you book?</div>
+ <!-- before phone -->
+ <div class="pill b" style="left:96px;top:345px">BEFORE</div>
+ <div class="phone old" style="left:72px;top:390px;transform:rotate(-3deg)"><div class="scr"><div class="island"></div>
+  <div class="stat"><span>9:41</span><span>●●● 5G</span></div>
+  <div class="nav" style="height:50px;padding:0 18px"><div class="logo" style="font-size:21px">Wattlebrook</div><div style="font:600 24px Inter;color:#9a6b80">☰</div></div>
+  <div style="position:relative;height:330px"><div class="photo" style="inset:0"><img src="img/puppies.jpg" style="object-position:60% 50%"></div>
+   <div style="position:absolute;inset:0;background:rgba(255,235,245,.45)"></div>
+   <div style="position:absolute;left:0;right:0;top:92px;text-align:center;font:italic 700 34px/1.15 Georgia,serif;color:#fff;text-shadow:0 2px 10px rgba(120,40,80,.6)">Welcome to<br>Wattlebrook</div>
+   <div style="position:absolute;left:0;right:0;top:186px;text-align:center;font:italic 400 17px Georgia,serif;color:#fff;text-shadow:0 1px 6px rgba(120,40,80,.7)">Where every pet is family</div>
+   <div style="position:absolute;left:0;right:0;top:238px;text-align:center"><span class="btn" style="background:#e58fb0;color:#fff;font-family:Georgia,serif;font-size:15px">Learn more</span></div>
+  </div>
+  <div style="padding:22px 22px 0;font:italic 700 22px Georgia,serif;color:#c0567f">Our Services</div>
+  <div style="padding:10px 22px;font:400 15px/1.7 Georgia,serif;color:#8a7a82">Wash &amp; Dry<br>Full Groom<br>Nail Trim<br><span style="color:#c0567f">Contact us for a quote</span></div>
+  <div style="padding:18px 22px 0;font:italic 700 22px Georgia,serif;color:#c0567f">About Us</div>
+  <div style="padding:8px 22px;font:400 15px/1.6 Georgia,serif;color:#8a7a82">We are passionate about providing quality care in a loving environment.</div>
+  <div class="safari"><i>wattlebrookgrooming.com.au</i></div>
+ </div></div>
+ <!-- after phone -->
+ <div class="pill a" style="left:612px;top:345px">AFTER</div>
+ <div class="phone new" style="left:588px;top:390px;transform:rotate(2deg)"><div class="scr" style="background:var(--cream)"><div class="island"></div>
+  <div class="stat" style="background:#fff"><span>9:41</span><span>●●● 5G</span></div>
+  <div class="nav" style="height:50px;padding:0 18px"><div class="logo" style="font-size:19px">Wattlebrook <span>Dog Grooming</span></div><div style="font:600 24px Inter;color:#4f6461">☰</div></div>
+  <div style="position:relative;height:210px"><div class="photo" style="inset:0"><img src="img/groom.jpg" style="object-position:62% 40%"></div></div>
+  <div style="padding:20px 22px 0;font:700 31px/1.12 'Fira Sans';color:#123b37">Dog grooming in Ipswich.</div>
+  <div style="padding:8px 22px 0;font:400 16px/1.45 'Fira Sans';color:#4f6461">Wash, clip and nails for every size of dog. Small dogs from $65.</div>
+  <div style="padding:16px 22px 0;display:flex;gap:10px"><span class="btn" style="background:var(--teal);color:#fff;font-size:15px;padding:10px 16px">Book a groom</span><span class="btn" style="background:#fff;color:var(--teal);font-size:15px;padding:9px 14px;box-shadow:inset 0 0 0 2px var(--teal)">✆ Call us</span></div>
+  <div style="margin:18px 22px 0;padding:12px 14px;border-radius:12px;background:#fff;font:500 14px/1.45 'Fira Sans';color:#123b37;box-shadow:0 0 0 1px #e8e1d5"><b style="color:#1a8a4a">●</b> Open today 8am to 4pm<br>Brassall, Ipswich · parking out front</div>
+  <div style="margin:18px 22px 0;font:700 18px 'Fira Sans';color:#123b37">Prices</div>
+  <div style="margin:8px 22px 0;display:flex;gap:8px">
+   <div style="flex:1;background:#fff;border-radius:10px;padding:8px 10px;box-shadow:0 0 0 1px #e8e1d5;font:400 12px 'Fira Sans';color:#4f6461">Small<div style="font:700 18px 'Fira Sans';color:var(--teal)">$65</div></div>
+   <div style="flex:1;background:#fff;border-radius:10px;padding:8px 10px;box-shadow:0 0 0 1px #e8e1d5;font:400 12px 'Fira Sans';color:#4f6461">Medium<div style="font:700 18px 'Fira Sans';color:var(--teal)">$80</div></div>
+   <div style="flex:1;background:#fff;border-radius:10px;padding:8px 10px;box-shadow:0 0 0 1px #e8e1d5;font:400 12px 'Fira Sans';color:#4f6461">Large<div style="font:700 18px 'Fira Sans';color:var(--teal)">$95</div></div>
+  </div>
+  <div class="safari"><i>wattlebrookgrooming.com.au</i></div>
+ </div></div>
+ <div style="position:absolute;left:72px;right:72px;top:1268px;font:500 24px Inter;color:#5f5a78;text-align:left;display:none"></div>
+ <div class="ft"><span>Made-up business, real tips. Swipe →</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 HEADLINE -->
+<div class="s" id="s2">
+ <div class="tag"><b>CHANGE 01 / 05</b>The headline</div>
+ <div class="h">Say what you do <em>and where</em></div>
+ <div class="pill b" style="top:290px">BEFORE</div>
+ <div class="br old" style="top:322px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div class="nav"><div class="logo">Wattlebrook</div><div class="l"><span>Home</span><span>About</span><span>Gallery</span><span>Contact</span></div></div>
+  <div style="position:relative;height:210px"><div class="photo" style="inset:0"><img src="img/puppies.jpg" style="object-position:50% 55%"></div>
+   <div style="position:absolute;inset:0;background:rgba(255,235,245,.42)"></div>
+   <div style="position:absolute;left:0;right:0;top:48px;text-align:center;font:italic 700 42px Georgia,serif;color:#fff;text-shadow:0 2px 10px rgba(120,40,80,.6)"><span data-c>Welcome to Wattlebrook</span></div>
+   <div style="position:absolute;left:0;right:0;top:118px;text-align:center;font:italic 400 20px Georgia,serif;color:#fff;text-shadow:0 1px 6px rgba(120,40,80,.7)">Where every pet is family</div>
+  </div>
+ </div>
+ <div class="note" style="left:700px;top:600px">so what do you do?</div>
+ <div class="pill a" style="top:672px">AFTER</div>
+ <div class="br new" style="top:704px;transform:rotate(.6deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div class="nav"><div class="logo">Wattlebrook <span>Dog Grooming</span></div><div class="l"><span>Prices</span><span>Hours</span><span>Book</span></div></div>
+  <div style="position:relative;height:210px;background:var(--cream)">
+   <div class="photo" style="right:0;top:0;bottom:0;width:330px"><img src="img/groom.jpg" style="object-position:62% 40%"></div>
+   <div style="position:absolute;left:30px;top:40px;width:540px;font:700 40px/1.12 'Fira Sans';color:#123b37">Dog grooming in Ipswich.</div>
+   <div style="position:absolute;left:30px;top:100px;width:520px;font:400 19px/1.5 'Fira Sans';color:#4f6461">Wash, clip and nails for every size of dog.</div>
+  </div>
+ </div>
+ <div class="why"><b>Why it matters:</b> people land on your homepage from Google and decide fast if they're in the right place. "Welcome" tells them nothing, so they hit back. Say what you do and where.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 PHOTO -->
+<div class="s" id="s3">
+ <div class="tag"><b>CHANGE 02 / 05</b>The photo</div>
+ <div class="h">Show <em>your</em> work, not stock</div>
+ <div class="pill b" style="top:290px">BEFORE</div>
+ <div class="br old" style="top:322px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div style="position:relative;height:264px"><div class="photo" style="inset:0"><img src="img/puppies.jpg" style="object-position:55% 60%"></div>
+   <div style="position:absolute;left:300px;top:44px;width:340px;height:190px" data-c></div></div>
+ </div>
+ <div class="note" style="left:640px;top:590px">a vet? a pet shop?</div>
+ <div class="pill a" style="top:672px">AFTER</div>
+ <div class="br new" style="top:704px;transform:rotate(.6deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div style="position:relative;height:264px"><div class="photo" style="inset:0"><img src="img/groom.jpg" style="object-position:60% 38%"></div>
+   <div style="position:absolute;left:22px;bottom:20px;background:rgba(255,255,255,.94);border-radius:10px;padding:9px 14px;font:600 17px 'Fira Sans';color:#123b37">Fresh clip on our table this morning</div></div>
+ </div>
+ <div class="why"><b>Why it matters:</b> puppies in a flower field could be any pet business. A real photo of your table and a freshly groomed dog shows you're real and what they'll get.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 PRICE -->
+<div class="s" id="s4">
+ <div class="tag"><b>CHANGE 03 / 05</b>The price</div>
+ <div class="h">Give a <em>"from"</em> price</div>
+ <div class="pill b" style="top:290px">BEFORE</div>
+ <div class="br old" style="top:322px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au/services</i></div></div>
+  <div style="height:264px;background:#fff7fb;padding:30px 40px">
+   <div style="font:italic 700 32px Georgia,serif;color:#c0567f">Our Services</div>
+   <div style="margin-top:14px;font:400 21px/1.65 Georgia,serif;color:#8a7a82">Wash &amp; Dry &nbsp;·&nbsp; Full Groom &nbsp;·&nbsp; Nail Trim &nbsp;·&nbsp; Puppy Groom</div>
+   <div style="margin-top:22px;font:italic 400 24px Georgia,serif;color:#c0567f"><span data-c>Contact us for a quote</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:680px;top:592px">just roughly?</div>
+ <div class="pill a" style="top:672px">AFTER</div>
+ <div class="br new" style="top:704px;transform:rotate(.6deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au/prices</i></div></div>
+  <div style="height:264px;background:var(--cream);padding:26px 30px">
+   <div style="font:700 27px 'Fira Sans';color:#123b37">Full groom: wash, clip, nails, ears</div>
+   <div style="display:flex;gap:16px;margin-top:20px">
+    <div style="flex:1;background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 0 0 1px #e8e1d5;font:400 18px 'Fira Sans';color:#4f6461">Small dogs<div style="font:700 34px 'Fira Sans';color:var(--teal);margin-top:6px">from $65</div></div>
+    <div style="flex:1;background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 0 0 1px #e8e1d5;font:400 18px 'Fira Sans';color:#4f6461">Medium dogs<div style="font:700 34px 'Fira Sans';color:var(--teal);margin-top:6px">from $80</div></div>
+    <div style="flex:1;background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 0 0 1px #e8e1d5;font:400 18px 'Fira Sans';color:#4f6461">Large dogs<div style="font:700 34px 'Fira Sans';color:var(--teal);margin-top:6px">from $95</div></div>
+   </div>
+   <div style="margin-top:14px;font:400 16px 'Fira Sans';color:#7a8b88">Matted or extra fluffy coats may cost a little more.</div>
+  </div>
+ </div>
+ <div class="why"><b>Why it matters:</b> price is one of the first things people want to know. If they have to ask, plenty won't. They'll book the groomer who shows one. A "from" price is enough.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 BUTTON -->
+<div class="s" id="s5">
+ <div class="tag"><b>CHANGE 04 / 05</b>The button</div>
+ <div class="h">Name the <em>next step</em></div>
+ <div class="pill b" style="top:290px">BEFORE</div>
+ <div class="br old" style="top:322px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div style="position:relative;height:264px"><div class="photo" style="inset:0"><img src="img/puppies.jpg" style="object-position:50% 55%"></div>
+   <div style="position:absolute;inset:0;background:rgba(255,235,245,.42)"></div>
+   <div style="position:absolute;left:0;right:0;top:46px;text-align:center;font:italic 700 40px Georgia,serif;color:#fff;text-shadow:0 2px 10px rgba(120,40,80,.6)">Welcome to Wattlebrook</div>
+   <div style="position:absolute;left:0;right:0;top:132px;text-align:center"><span class="btn" style="background:#e58fb0;color:#fff;font-family:Georgia,serif;font-size:19px" data-c>Learn more</span></div>
+   <div style="position:absolute;left:0;right:0;bottom:0;height:36px;background:rgba(80,40,60,.75);display:flex;align-items:center;justify-content:center;font:400 13px Georgia,serif;color:#f3dbe5">© Wattlebrook &nbsp;·&nbsp; Ph: see contact page</div>
+  </div>
+ </div>
+ <div class="note" style="left:640px;top:592px">learn more... what?</div>
+ <div class="pill a" style="top:672px">AFTER</div>
+ <div class="br new" style="top:704px;transform:rotate(.6deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div style="position:relative;height:264px;background:var(--cream)">
+   <div class="photo" style="right:0;top:0;bottom:0;width:300px"><img src="img/groom.jpg" style="object-position:62% 40%"></div>
+   <div style="position:absolute;left:30px;top:30px;font:700 36px 'Fira Sans';color:#123b37">Dog grooming in Ipswich.</div>
+   <div style="position:absolute;left:30px;top:104px;display:flex;gap:14px"><span class="btn" style="background:var(--teal);color:#fff;font-size:21px;padding:14px 24px">Book a groom</span><span class="btn" style="background:#fff;color:var(--teal);font-size:21px;padding:12px 20px;box-shadow:inset 0 0 0 2px var(--teal)">✆ 0491 570 156</span></div>
+   <div style="position:absolute;left:30px;top:186px;font:400 17px 'Fira Sans';color:#7a8b88">Pick a time online, or tap the number to call.</div>
+  </div>
+ </div>
+ <div class="why"><b>Why it matters:</b> "Learn more" doesn't say what happens next, and a number hidden on another page loses the people ready to book now. Say the action, and make the number tap to call.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 HOURS -->
+<div class="s" id="s6">
+ <div class="tag"><b>CHANGE 05 / 05</b>Hours and location</div>
+ <div class="h">Answer <em>"are you open?"</em></div>
+ <div class="pill b" style="top:290px">BEFORE</div>
+ <div class="br old" style="top:322px;transform:rotate(-1deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au/contact</i></div></div>
+  <div style="height:264px;background:#fff7fb;padding:30px 40px">
+   <div style="font:italic 700 32px Georgia,serif;color:#c0567f">Contact</div>
+   <div style="margin-top:14px;font:400 21px/1.7 Georgia,serif;color:#8a7a82">Ipswich area<br><span style="color:#c0567f" data-c>Hours: please see our Facebook page</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:660px;top:592px">I'm not on Facebook</div>
+ <div class="pill a" style="top:672px">AFTER</div>
+ <div class="br new" style="top:704px;transform:rotate(.6deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>wattlebrookgrooming.com.au</i></div></div>
+  <div style="position:relative;height:264px;background:var(--cream);padding:26px 30px">
+   <div style="display:flex;gap:18px">
+    <div style="flex:1.25;background:#fff;border-radius:14px;padding:20px 22px;box-shadow:0 0 0 1px #e8e1d5;font:400 19px/1.55 'Fira Sans';color:#4f6461"><div style="font:700 24px 'Fira Sans';color:#123b37"><span style="color:#1a8a4a">●</span> Open today 8am to 4pm</div>Mon to Sat. Closed Sundays.<br>Brassall, Ipswich<br>Free parking out front</div>
+    <div style="flex:1;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #e8e1d5">
+     <svg width="100%" height="212" viewBox="0 0 300 212"><rect width="300" height="212" fill="#E8EFE6"/><path d="M0 60 L300 90 M0 150 L300 130 M80 0 L110 212 M210 0 L190 212" stroke="#fff" stroke-width="14"/><path d="M0 60 L300 90 M0 150 L300 130 M80 0 L110 212 M210 0 L190 212" stroke="#d9d4c8" stroke-width="1"/><rect x="225" y="150" width="60" height="50" rx="6" fill="#cfe3c9"/><circle cx="150" cy="108" r="16" fill="#E5484D"/><circle cx="150" cy="108" r="6" fill="#fff"/></svg>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="why"><b>Why it matters:</b> "Are they open today? Where do I park?" If people have to dig for it, or leave your site for Facebook, many won't come back. Put it right on the homepage.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 RECAP + CTA -->
+<div class="s" id="s7">
+ <div class="photo" style="left:40px;right:40px;top:40px;height:330px;border-radius:30px"><img src="img/groom.jpg" style="object-position:58% 38%"></div>
+ <div class="h" style="top:410px;font-size:64px">Check <em>your</em> homepage</div>
+ <div style="position:absolute;left:72px;right:72px;top:510px;display:flex;flex-direction:column;gap:13px">
+  <div class="row"><b>1</b><div><strong>Headline</strong> says what you do and where</div></div>
+  <div class="row"><b>2</b><div><strong>A real photo</strong> of your work, not stock</div></div>
+  <div class="row"><b>3</b><div><strong>A "from" price</strong> people can see</div></div>
+  <div class="row"><b>4</b><div><strong>A clear button</strong> and a tap to call number</div></div>
+  <div class="row"><b>5</b><div><strong>Hours and location</strong> on the homepage</div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:1080px;font:400 30px/1.45 Inter;color:#2a2540">How many did yours pass? Save this for your next website update, and follow <b style="color:var(--ind)">@nexaweb_dev</b> for more makeovers.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>

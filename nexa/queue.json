@@ -954,5 +954,28 @@
     ],
     "note": "8:17 am carousel slot. Tips/opinion only, no stats. Made-up businesses. CC0 photos (src/img/CREDITS.md). Warm white style with search bar vs website mockup. No dashes. | approved by Jayden and posted 2026-12-01 09:55 AEDT",
     "media_id": "18653094526029163"
+  },
+  {
+    "slug": "homepage-makeover-groomer",
+    "format": "carousel",
+    "topic": "Homepage makeover, before/after, 5 changes (made-up Wattlebrook Dog Grooming, Ipswich): headline 'Welcome to Wattlebrook' -> 'Dog grooming in Ipswich.'; stock puppies-in-flowers photo -> real grooming-table photo; 'Contact us for a quote' -> from prices; 'Learn more' + number on contact page -> 'Book a groom' + tap to call; hours 'see our Facebook page' -> open today/hours/location/parking on homepage. Why it matters per slide. Last slide checklist + save/follow CTA.",
+    "hook": "Same business. 5 changes. Which one would you book?",
+    "style": "new pale lavender #EEEBF9 look: BEFORE/AFTER pills, stacked browser mockups (old pink Georgia site vs teal Fira Sans site), red marker circles + notes on BEFORE, white 'Why it matters' card; cover = two iPhone mockups side by side.",
+    "media": [
+      "nexa/images/homepage-makeover-groomer/01.jpg",
+      "nexa/images/homepage-makeover-groomer/02.jpg",
+      "nexa/images/homepage-makeover-groomer/03.jpg",
+      "nexa/images/homepage-makeover-groomer/04.jpg",
+      "nexa/images/homepage-makeover-groomer/05.jpg",
+      "nexa/images/homepage-makeover-groomer/06.jpg",
+      "nexa/images/homepage-makeover-groomer/07.jpg"
+    ],
+    "caption": "Same business. 5 changes. Which homepage would you book? 👇\n\nA made-up dog groomer, before and after: the headline, the photo, the price, the button, the hours. How many does your homepage pass? Tell me your score in the comments, and save this for your next website update.\n\nFollow @nexaweb_dev for more website makeovers from Nexa Web Development.\n\n#webdesign #websitetips #smallbusinessaustralia #smallbusinesstips #websitedesign #homepage #beforeandafter #conversionrate",
+    "created": "2026-12-01 13:40 AEDT",
+    "post_on": "2026-12-01",
+    "approved": false,
+    "posted": false,
+    "status": "awaiting approval",
+    "note": "1:17 pm carousel slot. Tips/opinion only, no stats. Made-up business; prices illustrative; ACMA fictional number 0491 570 156. CC0 photos (src/img/CREDITS.md). No dashes."
   }
 ]
