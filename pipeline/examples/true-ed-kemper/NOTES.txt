@@ -1,0 +1,5 @@
+Ed Kemper ("Big Ed"): drank with off-duty Santa Cruz police while they hunted the Co-ed Killer; April 1973 phoned police from a Pueblo, Colorado payphone to confess, wasn't believed at first, kept calling, waited to be arrested.
+kemper.js inserted into scene.html before window.render. ksfx.py makes ring/siren/hum (add "ring","siren" to mix.py FX/GAIN). MUSIC=0.2.
+VOICE: ElevenLabs quota was exhausted on 2026-12-02 (0 credits) -> preview voiced with Kokoro am_onyx speed 1.12 (vo.py), pending Jayden's OK. tagged.json + gen.py/join.py ready to re-voice with eleven_v3 Jack.
+Sources: biography.com (Edmund Kemper); aetv.com (Ed Kemper); grunge.com (The surprising way Ed Kemper confessed); crimeandinvestigation.co.uk (Edmund Kemper); crimelibrary.org (Kemper ch.6); oxygen.com (Horrifying true story of Ed Kemper); oddstops.com (Jury Room; arrest site); lookout.co (2024 parole denial).
+Left out (single source / disagreement): exact call date (Apr 23 vs 24), number of calls (3), 'Jury Room' bar name, his exact quoted words, 8 life sentences, victims' names and ages.
