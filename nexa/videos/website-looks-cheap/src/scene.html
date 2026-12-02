@@ -1,0 +1,125 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+@font-face{font-family:'Special Elite';src:url('../../../../pipeline/fonts/SpecialElite-Regular.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#F3EEE7}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A7F72}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+.site{position:relative;width:100%;background:#FFFDF9;text-align:left;overflow:hidden}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:'Special Elite'">b</span><span style="font-family:Gelasio">c</span><span style="font-family:'Comic Relief'">d</span></div><div id="cap"></div><div id="tag">WEBSITE TIP · WHY IT LOOKS CHEAP</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative">${inner}<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',TEAL='#1F5E57',GREY='#6A6480';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+
+// ---- the made-up cafe website. st = {f: fonts clean?, s: 0..1 spacing, b: buttons clean?, hi: highlight key}
+const MESSY={logo:"'Caveat'",head:"'Comic Relief'",body:"'Courier 10 Pitch',Courier,monospace",btn:"'Special Elite'",spec:"'Crimson Text'"};
+const CLEAN={logo:"'Gelasio'",head:"'Gelasio'",body:"'Inter'",btn:"'Inter'",spec:"'Gelasio'"};
+function site(st){
+ const F=st.f?CLEAN:MESSY,s=st.s,g=v=>mix(v[0],v[1],s); // g([crammed,airy])
+ const lbl=(n)=>st.labels?`<span style="position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:${RED};color:#fff;font:800 28px 'DM Sans';display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,.25);opacity:${clamp((st.lp-(n-1)*.09)*6)}">${n}</span>`:'';
+ const box=(on)=>on?`outline:4px dashed ${RED};outline-offset:2px;`:'';
+ const bt=[['Order now','#E5484D','#fff',10],['See menu','#2BB24C','#fff',30],['Book a table','#F5C400','#222',0],['Gift cards','#7A3FD1','#fff',18]];
+ const buttons=st.b
+  ?`<div style="display:flex;align-items:center;gap:${g([12,26])}px;flex-wrap:wrap;margin-top:${g([8,30])}px"><div style="background:${TEAL};color:#fff;font:700 30px ${F.btn};padding:22px 38px;border-radius:14px;${st.tap?`box-shadow:0 0 0 ${8*st.tap}px rgba(31,94,87,.25);`:''}">Order now</div><div style="font:600 28px ${F.btn};color:${NAVY};text-decoration:underline;text-underline-offset:6px">See menu</div></div>`
+  :`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:${g([6,24])}px">${bt.map(([t,bg,fg,r],k)=>`<div style="background:${bg};color:${fg};font:26px ${F.btn};padding:${g([8,16])}px 16px;border-radius:${r}px;${k==2?'border:3px solid #222;':''}transform:rotate(${st.wob?Math.sin(st.t*14+k*1.7)*3:0}deg);${box(st.hiB)}">${t}</div>`).join('')}</div>`;
+ return `<div class="site">
+ <div style="height:${g([100,118])}px;padding:${g([52,60])}px ${g([16,30])}px 0;display:flex;align-items:center;border-bottom:2px solid #EFE8DE">
+  <div style="position:relative;font:700 ${st.f?32:40}px ${F.logo};color:${TEAL};letter-spacing:${st.f?'-.01em':'0'};padding-right:${st.labels?50:0}px">Harbourlight${st.f?'<span style="font:600 14px Inter;letter-spacing:3px;color:#8A7F72;display:block;margin-top:2px">CAFE · PORT MACQUARIE</span>':' Cafe'}${lbl(1)}</div>
+  <div style="flex:1"></div><div style="font-size:32px;color:${NAVY}">☰</div></div>
+ <div style="height:${g([250,330])}px;background:url(img/window.jpg) center 60%/cover;position:relative"></div>
+ <div style="padding:${g([10,40])}px ${g([16,34])}px ${g([6,30])}px">
+  <div style="position:relative;font:700 ${st.f?58:54}px ${F.head};line-height:${g([.98,1.08])};color:${NAVY};letter-spacing:${st.f?'-.02em':'0'};padding-right:${st.labels?50:0}px;${box(st.hiS)}">Good coffee by the water${lbl(2)}</div>
+  <div style="position:relative;font:400 ${st.f?28:26}px ${F.body};line-height:${g([1.12,1.45])};color:#4A4458;margin-top:${g([4,20])}px;padding-right:${st.labels?50:0}px;${box(st.hiS)}">Open 7 days, 6:30am to 2pm. Breakfast, lunch and the best flat white in town.${lbl(3)}</div>
+  <div style="position:relative;padding-right:${st.labels?50:0}px">${buttons}${lbl(4)}</div>
+ </div>
+ <div style="margin:${g([4,24])}px ${g([16,34])}px;display:flex;gap:${g([8,22])}px;align-items:center;border-top:${st.f?2:0}px solid #EFE8DE;padding-top:${g([6,30])}px;${box(st.hiS)}">
+  <div style="width:${g([130,150])}px;height:${g([110,130])}px;border-radius:${st.f?16:0}px;background:url(img/cup.jpg) center/cover;flex:none"></div>
+  <div style="position:relative;padding-right:${st.labels?50:0}px"><div style="font:italic 700 34px ${F.spec};color:${NAVY}">Today's special</div><div style="font:400 25px ${F.body};color:#4A4458;margin-top:${g([2,10])}px;line-height:1.3">Banana bread + flat white $12</div>${lbl(5)}</div>
+ </div>
+ <div style="margin:${g([4,30])}px ${g([16,34])}px 0;padding-top:${g([4,26])}px;border-top:${st.f?2:0}px solid #EFE8DE">
+  <div style="font:700 ${st.f?36:34}px ${F.head};color:${NAVY}">Breakfast</div>
+  ${[['Smashed avo on sourdough','$19'],['Big breakfast','$24'],['Bircher muesli','$15']].map(([n,pr])=>`<div style="display:flex;font:400 25px ${F.body};color:#4A4458;margin-top:${g([2,16])}px"><div style="flex:1">${n}</div><div style="font-weight:600">${pr}</div></div>`).join('')}
+ </div>
+</div>`}
+const PW=580,PH=1030;
+const PHONE=(st,x=540,y=290,p=1,d=0)=>at(p,d,phone(site(st),PW,PH),x,y);
+const BAD={f:0,s:0,b:0},MID1={f:1,s:0,b:0},MID2={f:1,s:1,b:0},GOOD={f:1,s:1,b:1};
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+const SC=[
+ // 0 hook: the messy site, "looks cheap" stamp
+ (p,t)=>PHONE({...BAD,wob:1,t},540,290,p)
+  +(p>.45?slam(p,.45,stamp('LOOKS CHEAP?',RED,62),540,1230,-6):''),
+ // 1 three small things
+ (p,t)=>at(p,0,`<div class="h" style="font-size:92px;text-align:center;width:940px;line-height:1.05">3 <span class="hl">small</span> things</div>`,540,300)
+  +[['Fonts','Aa'],['Space','↔'],['Buttons','●']].map(([n,ic],k)=>at(p,.1+k*.1,`<div class="card" style="width:780px;padding:28px 36px;display:flex;align-items:center;gap:30px"><div class="h" style="font-size:80px;color:${IND};width:70px">${k+1}</div><div class="h" style="font-size:64px;flex:1">${n}</div><div style="font:700 56px Gelasio;color:#B8AFA3">${ic}</div></div>`,540,480+k*190,{r:k%2?1.5:-1.5})).join('')
+  +(p>.55?at(p,.55,`<div class="lab" style="text-align:center;white-space:nowrap">MADE-UP CAFE · LET'S FIX IT</div>`,540,1110):''),
+ // 2 too many fonts, numbered 1..5
+ (p,t)=>PHONE({...BAD,labels:1,lp:clamp((p-.25)*2.2)},540,290)
+  +(p>.7?slam(p,.7,note('5 fonts 😬',RED,52),540,1250,-4):''),
+ // 3 two fonts
+ (p,t)=>{const sw=p>.22;return PHONE(sw?MID1:BAD,540,290)
+  +(sw?FXflash(p,.22):'')
+  +(p>.4?slam(p,.4,`<div class="card" style="padding:22px 34px;border-radius:24px;text-align:left"><div style="font:700 44px Gelasio;color:${NAVY};white-space:nowrap">Headings: Gelasio</div><div style="font:500 36px Inter;color:#4A4458;margin-top:8px;white-space:nowrap">Everything else: Inter</div></div>`,540,1240,-2):'')},
+ // 4 crammed, dashed boxes
+ (p,t)=>PHONE({...MID1,hiS:p>.35&&Math.floor(t*3)%2==0||p>.6},540,290)
+  +(p>.55?slam(p,.55,note('Where do I look?',RED,48),540,1250,-4):''),
+ // 5 add space (animated)
+ (p,t)=>PHONE({...MID1,s:eio((p-.12)/.5)},540,290)
+  +(p>.6?slam(p,.6,note('Space = expensive',TEAL,50),540,1250,-3):''),
+ // 6 rainbow buttons
+ (p,t)=>PHONE({...MID2,wob:1,t,hiB:p>.3},540,290)
+  +(p>.55?slam(p,.55,note('4 colours, 0 focus',RED,48),540,1250,-4):''),
+ // 7 one colour
+ (p,t)=>{const sw=p>.2;return PHONE({...MID2,b:sw?1:0,tap:p>.75?Math.abs(Math.sin((p-.75)*14)):0},540,290)+(sw?FXflash(p,.2):'')
+  +(p>.4?slam(p,.4,`<div class="card" style="padding:20px 32px;border-radius:24px;display:flex;align-items:center;gap:20px"><div style="width:56px;height:56px;border-radius:14px;background:${TEAL}"></div><div class="h" style="font-size:44px;white-space:nowrap">1 colour = the main action</div></div>`,540,1250,-2):'')},
+ // 8 before / after
+ (p,t)=>{const sc=.64,ph=(st)=>`<div style="transform:scale(${sc});transform-origin:top left;width:${PW}px;height:${PH}px">${phone(site(st),PW,PH)}</div>`;
+  const wrap=(st,l,c)=>`<div style="width:${PW*sc}px;height:${PH*sc+80}px"><div class="lab" style="text-align:center;margin-bottom:18px;color:${c}">${l}</div>${ph(st)}</div>`;
+  return at(p,0,wrap(BAD,'BEFORE',RED),342,300,{r:-2})+at(p,.18,wrap(GOOD,'AFTER',GRN),738,300,{r:2})
+  +(p>.55?slam(p,.55,note('Same cafe. Same words.',NAVY,50),540,1150,-2):'')},
+ // 9 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:86px;text-align:center;width:960px;line-height:1.05">Check <span class="hl">your</span> site</div>`,540,290)
+  +at(p,.12,`<div class="card" style="width:820px;padding:30px 40px">${['2 fonts, max','Space between sections','1 colour for the main button'].map((s,k)=>`<div style="display:flex;align-items:center;gap:22px;margin:12px 0">${tick(p>.22+k*.1)}<div class="h" style="font-size:44px;white-space:nowrap">${s}</div></div>`).join('')}</div>`,540,450,{r:-1})
+  +at(p,.45,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,960),
+];
+function FXflash(p,d){const q=clamp((p-d)/.06);return q<1?`<div style="position:absolute;inset:0;background:rgba(255,255,255,${.5*(1-q)})"></div>`:''}
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.8),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(31,94,87,.10),transparent 70%),#F3EEE7`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>

@@ -1,0 +1,652 @@
+[
+ [
+  {
+   "w": "Your",
+   "start": 0.3,
+   "end": 0.57
+  },
+  {
+   "w": "website",
+   "start": 0.57,
+   "end": 0.93
+  },
+  {
+   "w": "might",
+   "start": 0.93,
+   "end": 1.23
+  },
+  {
+   "w": "look",
+   "start": 1.23,
+   "end": 1.5
+  },
+  {
+   "w": "cheap.",
+   "start": 1.5,
+   "end": 1.8
+  },
+  {
+   "w": "And",
+   "start": 1.92,
+   "end": 2.16
+  },
+  {
+   "w": "it's",
+   "start": 2.16,
+   "end": 2.43
+  },
+  {
+   "w": "probably",
+   "start": 2.43,
+   "end": 2.82
+  },
+  {
+   "w": "not",
+   "start": 2.82,
+   "end": 3.06
+  },
+  {
+   "w": "the",
+   "start": 3.06,
+   "end": 3.3
+  },
+  {
+   "w": "colours.",
+   "start": 3.3,
+   "end": 3.66
+  }
+ ],
+ [
+  {
+   "w": "It's",
+   "start": 4.08,
+   "end": 4.35
+  },
+  {
+   "w": "usually",
+   "start": 4.35,
+   "end": 4.71
+  },
+  {
+   "w": "three",
+   "start": 4.71,
+   "end": 5.01
+  },
+  {
+   "w": "small",
+   "start": 5.01,
+   "end": 5.31
+  },
+  {
+   "w": "things.",
+   "start": 5.31,
+   "end": 5.64
+  },
+  {
+   "w": "Here's",
+   "start": 5.76,
+   "end": 6.09
+  },
+  {
+   "w": "a",
+   "start": 6.09,
+   "end": 6.27
+  },
+  {
+   "w": "made-up",
+   "start": 6.27,
+   "end": 6.63
+  },
+  {
+   "w": "cafe",
+   "start": 6.63,
+   "end": 6.9
+  },
+  {
+   "w": "site.",
+   "start": 6.9,
+   "end": 7.17
+  },
+  {
+   "w": "Let's",
+   "start": 7.29,
+   "end": 7.59
+  },
+  {
+   "w": "fix",
+   "start": 7.59,
+   "end": 7.83
+  },
+  {
+   "w": "it.",
+   "start": 7.83,
+   "end": 8.04
+  }
+ ],
+ [
+  {
+   "w": "One.",
+   "start": 8.46,
+   "end": 8.7
+  },
+  {
+   "w": "Too",
+   "start": 8.82,
+   "end": 9.06
+  },
+  {
+   "w": "many",
+   "start": 9.06,
+   "end": 9.33
+  },
+  {
+   "w": "fonts.",
+   "start": 9.33,
+   "end": 9.63
+  },
+  {
+   "w": "This",
+   "start": 9.75,
+   "end": 10.02
+  },
+  {
+   "w": "page",
+   "start": 10.02,
+   "end": 10.29
+  },
+  {
+   "w": "uses",
+   "start": 10.29,
+   "end": 10.56
+  },
+  {
+   "w": "five.",
+   "start": 10.56,
+   "end": 10.83
+  },
+  {
+   "w": "It",
+   "start": 10.95,
+   "end": 11.16
+  },
+  {
+   "w": "looks",
+   "start": 11.16,
+   "end": 11.46
+  },
+  {
+   "w": "like",
+   "start": 11.46,
+   "end": 11.73
+  },
+  {
+   "w": "a",
+   "start": 11.73,
+   "end": 11.91
+  },
+  {
+   "w": "garage",
+   "start": 11.91,
+   "end": 12.24
+  },
+  {
+   "w": "sale",
+   "start": 12.24,
+   "end": 12.51
+  },
+  {
+   "w": "sign.",
+   "start": 12.51,
+   "end": 12.78
+  }
+ ],
+ [
+  {
+   "w": "Pick",
+   "start": 13.2,
+   "end": 13.47
+  },
+  {
+   "w": "one",
+   "start": 13.47,
+   "end": 13.71
+  },
+  {
+   "w": "font",
+   "start": 13.71,
+   "end": 13.98
+  },
+  {
+   "w": "for",
+   "start": 13.98,
+   "end": 14.22
+  },
+  {
+   "w": "headings",
+   "start": 14.22,
+   "end": 14.61
+  },
+  {
+   "w": "and",
+   "start": 14.61,
+   "end": 14.85
+  },
+  {
+   "w": "one",
+   "start": 14.85,
+   "end": 15.09
+  },
+  {
+   "w": "for",
+   "start": 15.09,
+   "end": 15.33
+  },
+  {
+   "w": "everything",
+   "start": 15.33,
+   "end": 15.78
+  },
+  {
+   "w": "else.",
+   "start": 15.78,
+   "end": 16.05
+  },
+  {
+   "w": "Done.",
+   "start": 16.17,
+   "end": 16.44
+  }
+ ],
+ [
+  {
+   "w": "Two.",
+   "start": 16.86,
+   "end": 17.1
+  },
+  {
+   "w": "Everything",
+   "start": 17.22,
+   "end": 17.67
+  },
+  {
+   "w": "is",
+   "start": 17.67,
+   "end": 17.88
+  },
+  {
+   "w": "crammed",
+   "start": 17.88,
+   "end": 18.24
+  },
+  {
+   "w": "together,",
+   "start": 18.24,
+   "end": 18.63
+  },
+  {
+   "w": "so",
+   "start": 18.75,
+   "end": 18.96
+  },
+  {
+   "w": "your",
+   "start": 18.96,
+   "end": 19.23
+  },
+  {
+   "w": "eyes",
+   "start": 19.23,
+   "end": 19.5
+  },
+  {
+   "w": "don't",
+   "start": 19.5,
+   "end": 19.8
+  },
+  {
+   "w": "know",
+   "start": 19.8,
+   "end": 20.07
+  },
+  {
+   "w": "where",
+   "start": 20.07,
+   "end": 20.37
+  },
+  {
+   "w": "to",
+   "start": 20.37,
+   "end": 20.58
+  },
+  {
+   "w": "start.",
+   "start": 20.58,
+   "end": 20.88
+  }
+ ],
+ [
+  {
+   "w": "Add",
+   "start": 21.3,
+   "end": 21.54
+  },
+  {
+   "w": "space",
+   "start": 21.54,
+   "end": 21.84
+  },
+  {
+   "w": "around",
+   "start": 21.84,
+   "end": 22.17
+  },
+  {
+   "w": "every",
+   "start": 22.17,
+   "end": 22.47
+  },
+  {
+   "w": "section.",
+   "start": 22.47,
+   "end": 22.83
+  },
+  {
+   "w": "Space",
+   "start": 22.95,
+   "end": 23.25
+  },
+  {
+   "w": "is",
+   "start": 23.25,
+   "end": 23.46
+  },
+  {
+   "w": "what",
+   "start": 23.46,
+   "end": 23.73
+  },
+  {
+   "w": "makes",
+   "start": 23.73,
+   "end": 24.03
+  },
+  {
+   "w": "a",
+   "start": 24.03,
+   "end": 24.21
+  },
+  {
+   "w": "site",
+   "start": 24.21,
+   "end": 24.48
+  },
+  {
+   "w": "look",
+   "start": 24.48,
+   "end": 24.75
+  },
+  {
+   "w": "expensive.",
+   "start": 24.75,
+   "end": 25.17
+  }
+ ],
+ [
+  {
+   "w": "Three.",
+   "start": 25.59,
+   "end": 25.89
+  },
+  {
+   "w": "Every",
+   "start": 26.01,
+   "end": 26.31
+  },
+  {
+   "w": "button",
+   "start": 26.31,
+   "end": 26.64
+  },
+  {
+   "w": "is",
+   "start": 26.64,
+   "end": 26.85
+  },
+  {
+   "w": "a",
+   "start": 26.85,
+   "end": 27.03
+  },
+  {
+   "w": "different",
+   "start": 27.03,
+   "end": 27.45
+  },
+  {
+   "w": "colour,",
+   "start": 27.45,
+   "end": 27.78
+  },
+  {
+   "w": "so",
+   "start": 27.9,
+   "end": 28.11
+  },
+  {
+   "w": "nothing",
+   "start": 28.11,
+   "end": 28.47
+  },
+  {
+   "w": "stands",
+   "start": 28.47,
+   "end": 28.8
+  },
+  {
+   "w": "out.",
+   "start": 28.8,
+   "end": 29.04
+  }
+ ],
+ [
+  {
+   "w": "Give",
+   "start": 29.46,
+   "end": 29.73
+  },
+  {
+   "w": "your",
+   "start": 29.73,
+   "end": 30.0
+  },
+  {
+   "w": "main",
+   "start": 30.0,
+   "end": 30.27
+  },
+  {
+   "w": "action",
+   "start": 30.27,
+   "end": 30.6
+  },
+  {
+   "w": "one",
+   "start": 30.6,
+   "end": 30.84
+  },
+  {
+   "w": "colour,",
+   "start": 30.84,
+   "end": 31.17
+  },
+  {
+   "w": "and",
+   "start": 31.29,
+   "end": 31.53
+  },
+  {
+   "w": "use",
+   "start": 31.53,
+   "end": 31.77
+  },
+  {
+   "w": "it",
+   "start": 31.77,
+   "end": 31.98
+  },
+  {
+   "w": "only",
+   "start": 31.98,
+   "end": 32.25
+  },
+  {
+   "w": "for",
+   "start": 32.25,
+   "end": 32.49
+  },
+  {
+   "w": "that.",
+   "start": 32.49,
+   "end": 32.76
+  },
+  {
+   "w": "Order",
+   "start": 32.88,
+   "end": 33.18
+  },
+  {
+   "w": "now.",
+   "start": 33.18,
+   "end": 33.42
+  }
+ ],
+ [
+  {
+   "w": "Same",
+   "start": 33.84,
+   "end": 34.11
+  },
+  {
+   "w": "cafe.",
+   "start": 34.11,
+   "end": 34.38
+  },
+  {
+   "w": "Same",
+   "start": 34.5,
+   "end": 34.77
+  },
+  {
+   "w": "photos.",
+   "start": 34.77,
+   "end": 35.1
+  },
+  {
+   "w": "Same",
+   "start": 35.22,
+   "end": 35.49
+  },
+  {
+   "w": "words.",
+   "start": 35.49,
+   "end": 35.79
+  },
+  {
+   "w": "It",
+   "start": 35.91,
+   "end": 36.12
+  },
+  {
+   "w": "just",
+   "start": 36.12,
+   "end": 36.39
+  },
+  {
+   "w": "looks",
+   "start": 36.39,
+   "end": 36.69
+  },
+  {
+   "w": "like",
+   "start": 36.69,
+   "end": 36.96
+  },
+  {
+   "w": "a",
+   "start": 36.96,
+   "end": 37.14
+  },
+  {
+   "w": "business",
+   "start": 37.14,
+   "end": 37.53
+  },
+  {
+   "w": "you'd",
+   "start": 37.53,
+   "end": 37.83
+  },
+  {
+   "w": "trust.",
+   "start": 37.83,
+   "end": 38.13
+  }
+ ],
+ [
+  {
+   "w": "Which",
+   "start": 38.55,
+   "end": 38.85
+  },
+  {
+   "w": "one",
+   "start": 38.85,
+   "end": 39.09
+  },
+  {
+   "w": "is",
+   "start": 39.09,
+   "end": 39.3
+  },
+  {
+   "w": "your",
+   "start": 39.3,
+   "end": 39.57
+  },
+  {
+   "w": "site",
+   "start": 39.57,
+   "end": 39.84
+  },
+  {
+   "w": "doing?",
+   "start": 39.84,
+   "end": 40.14
+  },
+  {
+   "w": "Follow",
+   "start": 40.26,
+   "end": 40.59
+  },
+  {
+   "w": "for",
+   "start": 40.59,
+   "end": 40.83
+  },
+  {
+   "w": "more",
+   "start": 40.83,
+   "end": 41.1
+  },
+  {
+   "w": "website",
+   "start": 41.1,
+   "end": 41.46
+  },
+  {
+   "w": "tips.",
+   "start": 41.46,
+   "end": 41.73
+  }
+ ]
+]
