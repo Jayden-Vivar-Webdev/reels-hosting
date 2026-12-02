@@ -1033,5 +1033,23 @@
   "posted": false,
   "status": "awaiting approval",
   "note": "8:17 am carousel slot. Tips/opinion only, no stats or factual claims. Made-up business; licence number and ABN blurred. CC0 photos (src/img/CREDITS.md). No dashes."
+ },
+ {
+  "slug": "thank-you-page",
+  "format": "reel",
+  "post_on": "2026-12-02",
+  "approved": false,
+  "posted": false,
+  "topic": "Website tip: the thank-you page after a contact form. A bare 'Thanks' / 'Message sent' leaves people wondering if it worked, who's calling and when, so they fill in the next business's form too and whoever calls back first often gets the job. Better page (made-up Blackbutt Plumbing, Bendigo): confirm it arrived, say what happens next (call within 1 business day), show the number you'll call from (ACMA fictional 0491 570 157), urgent fast lane with tap-to-call button, copy emailed to their inbox; then call when you said you would. CTA: test your own form tonight. Opinion/tips only, no stats.",
+  "hook": "Someone just filled in your contact form. And all your website said back was, thanks.",
+  "style": "light modern reel (details-mismatch template), cooler blue-grey background for variety",
+  "voice": "ElevenLabs Brian v3 (NOT YET VOICED)",
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems.",
+  "media": [
+   "nexa/videos/thank-you-page/thank-you-page_preview_silent.mp4"
+  ],
+  "caption": "Someone just filled in your contact form. What does your website say back? 📨\n\nIf it's just \"Thanks\", they're left wondering if it worked, and they'll probably fill in the next business's form too. Tell them what happens next, when you'll call, and from which number.\n\nWhen did you last test your own contact form? Save this and try it tonight.\n\nNexa Web Development builds websites for Aussie small businesses that turn visits into enquiries. Follow @nexaweb_dev for more.\n\n#websitetips #smallbusinessaustralia #webdesign #contactform #leadgeneration #smallbusinesstips #tradiebusiness #websitedesign",
+  "created": "2026-12-02 11:17 slot",
+  "note": "11:17 am reel slot. When voiced: vo_el.py, join2.py, align.py, build.py, render.mjs, mix.py, capcheck + synccheck + transcript of final mp4."
  }
 ]
