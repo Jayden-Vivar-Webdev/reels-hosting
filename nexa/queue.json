@@ -1103,5 +1103,28 @@
   "posted": false,
   "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems.",
   "note": "8:17 pm reel slot. Sources: en.wikipedia.org/wiki/Flickr, en.wikipedia.org/wiki/Slack_Technologies, techcrunch.com/2019/05/30/the-slack-origin-story"
+ },
+ {
+  "slug": "booking-dropoff-5",
+  "format": "carousel",
+  "topic": "Why people quit your online booking halfway: 5 reasons + fix each (made-up Ridgeline Barbers): 'request a booking' form with call back in 1 to 2 business days (use real online booking with open times, confirm on the spot); no price or duration on services (show price/'from' price + how long); 24 confusing options (group into a few plain options, mark most popular, 'Not sure? Pick this one'); tapping day after day 'No times available' (show next free times first); vague 'booking received' page with no time/address and no reminder (instant confirmation with time, address, add to calendar + reminder text the day before). CTA: book yourself in tonight on your phone, 2 minute test. No stats.",
+  "hook": "Why people quit your online booking",
+  "style": "new warm white #FAF9F7 look: big iPhone mockup on the left showing a made-up barber booking flow (Anton logo, gold buttons), Why it hurts (white) + Fix (navy) cards stacked on the right, navy number pills, lavender highlighter on headline, red marker circles + notes. Cover = CC0 barber photo + search bar.",
+  "media": [
+   "nexa/images/booking-dropoff-5/01.jpg",
+   "nexa/images/booking-dropoff-5/02.jpg",
+   "nexa/images/booking-dropoff-5/03.jpg",
+   "nexa/images/booking-dropoff-5/04.jpg",
+   "nexa/images/booking-dropoff-5/05.jpg",
+   "nexa/images/booking-dropoff-5/06.jpg",
+   "nexa/images/booking-dropoff-5/07.jpg"
+  ],
+  "caption": "People try to book online. Then they quit halfway. 👀\n\n5 reasons it happens, with a made-up barber as the example, and the fix for each. Number 4 is the sneaky one.\n\nWhen did you last book yourself in on your own website? Save this and try it tonight, then send it to someone who takes bookings.\n\nWebsite help from Nexa Web Development. Follow @nexaweb_dev for more fixes like this.\n\n#smallbusinessaustralia #onlinebooking #websitetips #webdesign #smallbusinesstips #barbershop #customerexperience #australianbusiness",
+  "created": "2026-12-03 08:25 AEDT",
+  "post_on": "2026-12-03",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "8:17 am carousel slot. Tips/opinion only, no stats. Made-up business, prices illustrative. CC0 photos (src/img/CREDITS.md). No dashes."
  }
 ]

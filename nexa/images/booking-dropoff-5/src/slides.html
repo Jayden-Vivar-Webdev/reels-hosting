@@ -1,0 +1,219 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#FAF9F7;--red:#E5484D;--ink:#1E1E1C;--gold:#C8963E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#6b6578}
+.tag b{background:var(--navy);color:#fff;font-weight:700;padding:7px 16px;border-radius:999px;font-size:22px}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 64px/1.06 'DM Sans';letter-spacing:-.03em}
+.h em{font-style:normal;background:linear-gradient(transparent 62%,var(--lav) 62%,var(--lav) 92%,transparent 92%)}
+/* phone */
+.ph{position:absolute;left:72px;top:300px;width:420px;height:900px;border-radius:62px;background:#111;padding:12px;box-shadow:0 30px 70px rgba(21,12,43,.22)}
+.scr{position:relative;width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;font-family:Roboto,Inter,sans-serif;color:#2b2b29}
+.isl{position:absolute;left:50%;top:12px;width:110px;height:32px;margin-left:-55px;border-radius:20px;background:#111;z-index:5}
+.sb{height:56px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 34px 6px;font:600 17px Inter;color:#111}
+.ub{position:absolute;left:0;right:0;bottom:0;height:86px;background:#f4f4f2;border-top:1px solid #e4e4e0;display:flex;justify-content:center;padding-top:14px}
+.ub span{width:300px;height:40px;border-radius:12px;background:#e6e6e2;display:flex;align-items:center;justify-content:center;font:500 15px Inter;color:#777}
+.ub i{filter:blur(3.5px);font-style:normal}
+.bn{display:flex;align-items:center;justify-content:space-between;padding:12px 22px;background:var(--ink);color:#fff}
+.lg{font:400 26px Anton;letter-spacing:.04em}.lg small{display:block;font:600 10px Inter;letter-spacing:.3em;color:var(--gold);margin-top:-2px}
+.burg{width:24px;height:16px;border-top:3px solid #fff;border-bottom:3px solid #fff;position:relative}.burg:after{content:'';position:absolute;left:0;right:0;top:3.5px;border-top:3px solid #fff}
+.pg{padding:20px 18px;zoom:1.22}
+.bn{zoom:1.15}
+.pt{font:400 30px Anton;letter-spacing:.02em;color:var(--ink)}
+.lb{font:600 12px Inter;letter-spacing:.12em;text-transform:uppercase;color:#8a8a84;margin:18px 0 7px}
+.in{height:46px;border:1.5px solid #d6d6d0;border-radius:6px}
+.btn{background:var(--gold);color:#1e1e1c;border-radius:6px;text-align:center;padding:14px 0;font:700 17px Inter;letter-spacing:.04em;text-transform:uppercase}
+.sv{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ecece8;padding:16px 0;font:500 18px Roboto}
+.sv span.sel{font:600 13px Inter;border:1.5px solid var(--ink);border-radius:5px;padding:6px 12px}
+.sv small{display:block;font:400 14px Roboto;color:#8a8a84;margin-top:3px}
+/* right column */
+.col{position:absolute;left:532px;right:72px;top:300px;height:900px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.box{border-radius:24px;padding:28px 30px;font:400 28px/1.42 Inter}
+.box small{display:block;font:700 18px Inter;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.why{background:#fff;color:#2a2540;box-shadow:0 0 0 1px rgba(21,12,43,.07)}
+.why small{color:#8a84a0}
+.fix{background:var(--navy);color:#fff}
+.fix small{color:var(--lav)}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.ft{position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;align-items:center;font:500 22px Inter;color:#8a84a0}
+.dots{display:flex;gap:8px}.dots span{width:9px;height:9px;border-radius:5px;background:#d8d3e6}.dots span.on{width:30px;background:var(--navy)}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:8}
+.ck{display:flex;align-items:center;gap:22px;background:#fff;border-radius:18px;padding:19px 26px;font:400 26px/1.35 Inter;color:#2a2540;box-shadow:0 0 0 1px rgba(21,12,43,.07)}
+.ck b{font-weight:700;color:var(--navy)}
+.ck i{flex:none;width:34px;height:34px;border-radius:9px;border:3px solid var(--navy)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div style="position:absolute;left:0;right:0;top:0;height:690px;overflow:hidden"><img src="img/cover.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div>
+ <div style="position:absolute;left:72px;top:560px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:18px 30px;font:500 30px Inter;color:#2a2540;box-shadow:0 14px 40px rgba(0,0,0,.25)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>barber near me open saturday<span style="display:inline-block;width:3px;height:32px;background:var(--ind);margin-left:-8px"></span></div>
+ <div class="h" style="top:760px;font-size:86px;line-height:1.02">Why people <em>quit</em> your online booking</div>
+ <div style="position:absolute;left:72px;right:110px;top:1000px;font:400 32px/1.45 Inter;color:#4a4362">5 reasons they leave halfway, and the fix for each. Made-up barber, real tips. Swipe &rarr;</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 REQUEST FORM -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>Booking it</div>
+ <div class="h">"Request a booking" <em>isn't a booking</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>10:42</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div class="bn"><div class="lg">RIDGELINE<small>BARBERS</small></div><div class="burg"></div></div>
+  <div style="height:120px;overflow:hidden"><img src="img/chair.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
+  <div class="pg">
+   <div class="pt" style="font-size:24px">REQUEST AN APPOINTMENT</div>
+   <div class="lb" style="margin-top:12px">Name</div><div class="in"></div>
+   <div class="lb">Phone</div><div class="in"></div>
+   <div class="lb">Preferred day and time</div><div class="in"></div>
+   <div style="font:400 15px/1.45 Roboto;color:#55554f;margin:16px 0 16px"><span data-c="#E5484D">We'll call you to confirm within 1 to 2 business days.</span></div>
+   <div class="btn">Send request</div>
+  </div>
+  <div class="ub"><span><i>ridgelinebarbers.com.au</i></span></div>
+ </div></div>
+ <div class="note" style="left:330px;top:1150px;transform:rotate(-3deg)">but I wanted Saturday...</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>People book when they think of it, often late at night. If they have to wait for a call back, they book with whoever shows a time right now.</div>
+  <div class="box fix"><small>Fix</small>Use a real online booking tool that shows open times and confirms on the spot.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 NO PRICE / TIME -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>Picking a service</div>
+ <div class="h">No price. No time. <em>No booking.</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>10:43</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div class="bn"><div class="lg">RIDGELINE<small>BARBERS</small></div><div class="burg"></div></div>
+  <div class="pg">
+   <div style="font:600 13px Inter;color:#8a8a84;letter-spacing:.1em">STEP 1 OF 4</div>
+   <div class="pt" style="margin-top:6px">CHOOSE A SERVICE</div>
+   <div style="margin-top:12px">
+    <div class="sv" data-c="#E5484D"><div>Haircut</div><span class="sel">Select</span></div>
+    <div class="sv"><div>Skin fade</div><span class="sel">Select</span></div>
+    <div class="sv"><div>Beard trim</div><span class="sel">Select</span></div>
+    <div class="sv"><div>Hot towel shave</div><span class="sel">Select</span></div>
+    <div class="sv" style="border:0"><div>Cut and beard</div><span class="sel">Select</span></div>
+   </div>
+   <div class="btn" style="margin-top:22px;opacity:.45">Next</div>
+  </div>
+  <div class="ub"><span><i>ridgelinebarbers.com.au/book</i></span></div>
+ </div></div>
+ <div class="note" style="left:300px;top:1150px;transform:rotate(-3deg)">how much? how long?</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>Nobody wants a surprise at the counter, or to book 30 minutes when the job takes an hour. If they can't see it, they leave to find out.</div>
+  <div class="box fix"><small>Fix</small>Show the price (or a "from" price) and how long it takes next to every service.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 TOO MANY OPTIONS -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>Choosing</div>
+ <div class="h">24 options. <em>Which one am I?</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>10:45</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div class="bn"><div class="lg">RIDGELINE<small>BARBERS</small></div><div class="burg"></div></div>
+  <div class="pg" style="padding-top:16px">
+   <div class="pt" style="font-size:26px">CHOOSE A SERVICE</div>
+   <div style="font:400 16px/1.25 Roboto;margin-top:6px">
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Skin fade #1<small>$45 &middot; 40 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Skin fade #2 (w/ design)<small>$55 &middot; 50 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Taper (low)<small>$42 &middot; 35 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Taper (mid)<small>$42 &middot; 35 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Scissor cut (short)<small>$40 &middot; 35 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px"><div>Scissor cut (long)<small>$48 &middot; 45 min</small></div><span class="sel">Select</span></div>
+    <div class="sv" style="padding:11px 0;font-size:16px;border:0"><div>Clipper cut, all over<small>$30 &middot; 20 min</small></div><span class="sel">Select</span></div>
+   </div>
+   <div style="font:600 15px Inter;color:#8a8a84;margin-top:8px"><span data-c="#E5484D">+ 17 more services</span></div>
+  </div>
+  <div class="ub"><span><i>ridgelinebarbers.com.au/book</i></span></div>
+ </div></div>
+ <div class="note" style="left:320px;top:1150px;transform:rotate(-3deg)">I just want a haircut</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>If people can't tell which option is theirs, they worry about picking the wrong one and close the page.</div>
+  <div class="box fix"><small>Fix</small>Group them into a few plain options, mark the most popular, and add "Not sure? Pick this one."</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 HUNTING FOR A TIME -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>Finding a time</div>
+ <div class="h">Fully booked. Fully booked. <em>Fully booked.</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>10:47</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div class="bn"><div class="lg">RIDGELINE<small>BARBERS</small></div><div class="burg"></div></div>
+  <div class="pg">
+   <div style="font:600 13px Inter;color:#8a8a84;letter-spacing:.1em">STEP 3 OF 4</div>
+   <div class="pt" style="margin-top:6px">PICK A DAY</div>
+   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;font:600 16px Inter"><span>&lsaquo;</span><span>December</span><span>&rsaquo;</span></div>
+   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;text-align:center;font:500 15px Roboto">
+    <div style="border:1.5px solid #ddd;border-radius:8px;padding:10px 0;color:#aaa">Mon<br><b style="font-size:20px">7</b></div>
+    <div style="border:1.5px solid #ddd;border-radius:8px;padding:10px 0;color:#aaa">Tue<br><b style="font-size:20px">8</b></div>
+    <div style="border:1.5px solid #ddd;border-radius:8px;padding:10px 0;color:#aaa">Wed<br><b style="font-size:20px">9</b></div>
+    <div style="border:2px solid var(--ink);border-radius:8px;padding:10px 0;background:#f4f2ec">Thu<br><b style="font-size:20px">10</b></div>
+   </div>
+   <div style="margin-top:28px;border-radius:10px;background:#f4f4f2;padding:30px 20px;text-align:center">
+    <div style="font:600 19px Inter;color:#2b2b29"><span data-c="#E5484D">No times available</span></div>
+    <div style="font:400 15px/1.45 Roboto;color:#8a8a84;margin-top:12px">Please select another day.</div>
+   </div>
+   <div style="font:400 15px Roboto;color:#8a8a84;margin-top:22px;text-align:center">Tap a day to see times.</div>
+  </div>
+  <div class="ub"><span><i>ridgelinebarbers.com.au/book</i></span></div>
+ </div></div>
+ <div class="note" style="left:340px;top:1150px;transform:rotate(-3deg)">tap... tap... tap... gone</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>Every day they tap with no times feels like a "no". After a few, most people give up, even if Friday had plenty of spots.</div>
+  <div class="box fix"><small>Fix</small>Show the next free times first, so people can grab one without hunting day by day.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 NO CONFIRMATION -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>After booking</div>
+ <div class="h">Booked it. <em>Then forgot it.</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>10:49</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div class="bn"><div class="lg">RIDGELINE<small>BARBERS</small></div><div class="burg"></div></div>
+  <div style="height:200px;overflow:hidden"><img src="img/shop.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div>
+  <div class="pg" style="text-align:center;padding-top:40px">
+   <div style="width:64px;height:64px;border-radius:50%;background:#e9f3ea;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2f7d3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+   <div class="pt" style="margin-top:20px">THANKS!</div>
+   <div style="font:400 18px/1.5 Roboto;color:#55554f;margin-top:12px"><span data-c="#E5484D">Your booking has been received.</span></div>
+   <div class="btn" style="margin-top:34px;background:#ecece8;color:#55554f">Back to home</div>
+  </div>
+  <div class="ub"><span><i>ridgelinebarbers.com.au/thanks</i></span></div>
+ </div></div>
+ <div class="note" style="left:340px;top:1150px;transform:rotate(-3deg)">wait, what time was it?</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>With no time, date or address to look back at, and no reminder, people forget. You're left with an empty chair.</div>
+  <div class="box fix"><small>Fix</small>Send an instant confirmation with the time, address and an "add to calendar" link, plus a reminder text the day before.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div style="position:absolute;left:72px;right:72px;top:64px;height:300px;border-radius:26px;overflow:hidden"><img src="img/brush.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 55%"></div>
+ <div class="h" style="top:410px">Tonight, <em>book yourself</em> in</div>
+ <div style="position:absolute;left:72px;right:72px;top:500px;font:400 27px/1.4 Inter;color:#4a4362">On your phone, like a customer would. Can you do it in 2 minutes?</div>
+ <div style="position:absolute;left:72px;right:72px;top:570px;display:flex;flex-direction:column;gap:14px">
+  <div class="ck"><i></i><div><b>Instant.</b> Real open times, confirmed on the spot.</div></div>
+  <div class="ck"><i></i><div><b>Clear.</b> Price and length on every service.</div></div>
+  <div class="ck"><i></i><div><b>Simple.</b> A few plain options, most popular marked.</div></div>
+  <div class="ck"><i></i><div><b>Quick.</b> Next free times shown first.</div></div>
+  <div class="ck"><i></i><div><b>Remembered.</b> Confirmation now, reminder the day before.</div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:1080px;font:400 30px/1.45 Inter;color:#2a2540">Save this, and send it to someone who takes bookings. Follow <b style="color:var(--ind)">@nexaweb_dev</b> for more website fixes.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>
