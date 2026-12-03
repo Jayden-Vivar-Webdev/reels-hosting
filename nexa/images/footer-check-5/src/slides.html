@@ -1,0 +1,187 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--red:#E5484D;--site:#1d4f55;--siteacc:#2f8f8a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--navy);color:#fff;margin-bottom:20px}
+.tag{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#b3abd0}
+.tag b{background:var(--lav);color:var(--navy);font-weight:800;padding:7px 16px;border-radius:999px;font-size:22px}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 66px/1.06 'DM Sans';letter-spacing:-.03em;color:#fff}
+.h em{font-style:normal;color:var(--lav)}
+.win{position:absolute;left:72px;right:72px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#26313a}
+.bar{height:50px;display:flex;align-items:center;gap:12px;padding:0 22px;background:#f6f5f9;border-bottom:1px solid #e9e7ef}
+.bar .d{width:11px;height:11px;border-radius:50%;background:#ff5f57;box-shadow:18px 0 0 #febc2e,36px 0 0 #28c840;margin-right:40px}
+.bar .url{flex:1;height:30px;border-radius:15px;background:#eceaf2;display:flex;align-items:center;padding:0 16px;font:500 16px Inter;color:#8a8794}
+.bar .url i{filter:blur(4px);font-style:normal}
+.strip{position:relative;height:220px;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip .cta{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,35,38,.85),rgba(15,35,38,.2));display:flex;flex-direction:column;justify-content:center;padding:0 40px}
+.strip .cta div{font:800 34px 'Archivo Black';letter-spacing:-.01em;color:#fff}
+.strip .cta span{font:500 19px Inter;color:#d6e6e4;margin-top:8px}
+.foot{background:#f2f1ec;padding:40px 40px 0;font:400 23px/1.5 Inter;color:#4b5660}
+.brand{font:400 34px 'Archivo Black';color:var(--site);letter-spacing:.01em}
+.brand small{display:block;font:600 15px Inter;letter-spacing:.24em;color:#7a8a8c;margin-top:2px}
+.cols{display:flex;gap:46px}
+.col h6{font:700 16px Inter;letter-spacing:.16em;text-transform:uppercase;color:#8b969c;margin-bottom:10px}
+.base{margin:34px -40px 0;padding:20px 40px;border-top:1px solid #dedbd2;display:flex;justify-content:space-between;font:400 19px Inter;color:#8b969c}
+.blur{filter:blur(4px)}
+.box{position:absolute;top:960px;height:290px;border-radius:24px;padding:28px 30px;font:400 27px/1.42 Inter}
+.box small{display:block;font:700 18px Inter;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.why{left:72px;width:458px;background:rgba(255,255,255,.07);color:#ebe7f7;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.why small{color:#9d95bd}
+.fix{left:550px;width:458px;background:var(--lav);color:var(--navy)}
+.fix small{color:#4b3d8f}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.ft{position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;align-items:center;font:500 22px Inter;color:#8f87ad}
+.dots{display:flex;gap:8px}.dots span{width:9px;height:9px;border-radius:5px;background:#3e3460}.dots span.on{width:30px;background:var(--lav)}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:8}
+.ic{display:inline-flex;width:50px;height:50px;border-radius:50%;background:var(--site);align-items:center;justify-content:center;color:#fff;font:700 21px Inter;margin-right:10px}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div style="position:absolute;left:0;right:0;top:0;height:700px;overflow:hidden"><img src="img/cover.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,12,43,0) 45%,var(--navy) 100%)"></div></div>
+ <div style="position:absolute;left:72px;top:520px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:16px 28px;font:600 28px Inter;color:var(--navy);box-shadow:0 14px 40px rgba(0,0,0,.35)">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6557E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>scrolling to the bottom...</div>
+ <div class="h" style="top:680px;font-size:86px;line-height:1.02">Your customers <em>scroll to the bottom.</em> What's there?</div>
+ <div style="position:absolute;left:72px;right:110px;top:1010px;font:400 32px/1.45 Inter;color:#c9c2e2">5 things your website footer needs, and why each one matters. Made-up roofer, real tips. Swipe &rarr;</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 CONTACT -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>Contact</div>
+ <div class="h">They scrolled down <em>for your number</em></div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au</i></div></div>
+  <div class="strip"><img src="img/crew.jpg" style="object-position:50% 40%"><div class="cta"><div>Roof restorations done right.</div><span>Repairs, re-roofing and gutters across the Darling Downs.</span></div></div>
+  <div class="foot" style="height:350px">
+   <div class="cols"><div style="flex:1.3"><div class="brand">BROLGAN<small>ROOFING</small></div><div style="margin-top:14px;max-width:300px">Quality roofing you can trust.</div></div>
+    <div class="col"><h6>Services</h6>Restorations<br>Repairs<br>Gutters</div>
+    <div class="col"><h6>Contact</h6><span data-c="#E5484D">Use our<br>contact form</span></div></div>
+   <div class="base"><span>&copy; 2026 Brolgan Roofing</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+ </div>
+  <div class="note" style="left:600px;top:840px;transform:rotate(-3deg)">where's the phone number?</div>
+ <div class="box why"><small>Why it hurts</small>Lots of people skip the menu and scroll straight to the bottom for your number. If it isn't there, they try the next roofer.</div>
+ <div class="box fix"><small>Fix</small>Phone, email and a "Get a quote" button in the footer of every page. Make the number tap to call.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 HOURS -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>Hours</div>
+ <div class="h">"Can I ring them <em>at 7am?</em>"</div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au/contact</i></div></div>
+  <div class="strip"><img src="img/metal.jpg" style="object-position:50% 50%"><div class="cta"><div>Leaking roof? We can help.</div><span>Free quotes on all roof repairs.</span></div></div>
+  <div class="foot" style="height:350px">
+   <div class="cols"><div style="flex:1.2"><div class="brand">BROLGAN<small>ROOFING</small></div></div>
+    <div class="col"><h6>Services</h6>Repairs<br>Gutters</div>
+    <div class="col" style="margin-right:20px"><h6>Call us</h6><span data-c="#E5484D"><b style="color:#26313a">07 46<span class="blur">12 3456</span></b><br><span class="blur">info@brolgan.com</span></span></div></div>
+   <div class="base"><span>&copy; 2026 Brolgan Roofing</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:560px;top:850px;transform:rotate(3deg)">open on Saturday?</div>
+ <div class="box why"><small>Why it hurts</small>Nobody likes calling and getting voicemail. Without hours, people wait for "a better time" to ring, and then forget.</div>
+ <div class="box fix"><small>Fix</small>List your hours, and say if you take after hours or emergency calls. Update it for public holidays.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 AREA -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>Service area</div>
+ <div class="h">"Do they even come <em>to my suburb?</em>"</div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au/about</i></div></div>
+  <div class="strip"><img src="img/house.jpg" style="object-position:50% 50%"><div class="cta"><div>Re-roofing, start to finish.</div><span>Old tiles out, new roof on, site cleaned up.</span></div></div>
+  <div class="foot" style="height:350px">
+   <div class="cols"><div style="flex:1.2"><div class="brand">BROLGAN<small>ROOFING</small></div></div>
+    <div class="col"><h6>Call</h6><b style="color:#26313a">07 46<span class="blur">12 3456</span></b><br>Mon to Fri 7am to 4pm</div>
+    <div class="col"><h6>Find us</h6><span data-c="#E5484D">PO Box 412<br>Toowoomba QLD 4350</span></div></div>
+   <div class="base"><span>&copy; 2026 Brolgan Roofing</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:440px;top:850px;transform:rotate(-3deg)">I'm out in Highfields...</div>
+ <div class="box why"><small>Why it hurts</small>People won't ring just to find out you don't cover their area. A PO box doesn't tell them, or Google, where you work.</div>
+ <div class="box fix"><small>Fix</small>Add a line like "Servicing Toowoomba, Highfields, Westbrook and Pittsworth", linked to a service area page.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 LICENCE -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>Licence</div>
+ <div class="h">No licence number? <em>Red flag.</em></div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au/services</i></div></div>
+  <div class="strip"><img src="img/crew.jpg" style="object-position:50% 75%"><div class="cta"><div>Fully insured. 20 years' experience.</div><span>Book a free roof inspection.</span></div></div>
+  <div class="foot" style="height:350px">
+   <div class="cols"><div style="flex:1.2"><div class="brand">BROLGAN<small>ROOFING</small></div></div>
+    <div class="col"><h6>Call</h6><b style="color:#26313a">07 46<span class="blur">12 3456</span></b><br>Mon to Fri 7am to 4pm</div>
+    <div class="col"><h6>Areas</h6>Toowoomba, Highfields,<br>Westbrook, Pittsworth</div></div>
+   <div class="base"><span data-c="#E5484D">&copy; 2026 Brolgan Roofing. All rights reserved.</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+ </div>
+ <div class="note" style="left:150px;top:850px;transform:rotate(-2deg)">are they even licensed?</div>
+ <div class="box why"><small>Why it hurts</small>Careful customers check you're licensed first. In QLD and NSW, licensed trades must show their licence number in ads, websites included.</div>
+ <div class="box fix"><small>Fix</small>Add your licence number and ABN to the footer. Customers can check both for free online.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 SOCIAL -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>Social links</div>
+ <div class="h">Social icons that <em>go nowhere</em></div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au</i></div></div>
+  <div class="strip"><img src="img/metal.jpg" style="object-position:50% 80%"><div class="cta"><div>See our latest jobs.</div><span>Follow along for before and afters.</span></div></div>
+  <div class="foot" style="height:350px;position:relative">
+   <div class="cols"><div style="flex:1.2"><div class="brand">BROLGAN<small>ROOFING</small></div><div style="margin-top:22px"><span class="ic">f</span><span class="ic" data-c="#E5484D">in</span><span class="ic">ig</span></div></div>
+    <div class="col"><h6>Call</h6><b style="color:#26313a">07 46<span class="blur">12 3456</span></b><br>Mon to Fri 7am to 4pm</div>
+    <div class="col"><h6>Licence</h6>QBCC <span class="blur">1234567</span><br>ABN <span class="blur">12 345 678 901</span></div></div>
+   <div class="base" style="margin-top:40px"><span>&copy; 2026 Brolgan Roofing</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+  <div style="position:absolute;left:0;bottom:0;z-index:5;background:#e9e8ee;border-top-right-radius:8px;padding:8px 16px;font:500 20px Inter;color:#4a4a55">https://www.linkedin.com/</div>
+ </div>
+ <div class="note" style="left:480px;top:530px;transform:rotate(-3deg)">that's just LinkedIn's homepage</div>
+ <div class="box why"><small>Why it hurts</small>Website templates come with sample icons. If yours open a homepage, or a page last used in 2021, the site looks unfinished.</div>
+ <div class="box fix"><small>Fix</small>Tap every icon yourself. Link to your real pages, and delete the ones you don't use.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div class="h" style="top:72px">What a <em>good footer</em> looks like</div>
+ <div class="win" style="top:230px;height:590px">
+  <div class="bar"><span class="d"></span><div class="url"><i>brolganroofing.com.au</i></div></div>
+  <div class="foot" style="height:540px;padding-top:44px">
+   <div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">BROLGAN<small>ROOFING</small></div><div style="background:var(--site);color:#fff;font:700 20px Inter;padding:16px 26px;border-radius:8px">Get a free quote</div></div>
+   <div class="cols" style="margin-top:34px;gap:36px">
+    <div class="col" style="flex:1"><h6><i class="n">1</i>Contact</h6><b style="color:#26313a">07 46<span class="blur">12 3456</span></b><br><span class="blur">info@brolgan.com</span></div>
+    <div class="col" style="flex:1"><h6><i class="n">2</i>Hours</h6>Mon to Fri 7am to 4pm<br>Sat by appointment</div>
+    <div class="col" style="flex:1"><h6><i class="n">3</i>Areas</h6>Toowoomba, Highfields, Westbrook, Pittsworth</div></div>
+   <div class="cols" style="margin-top:26px;gap:36px">
+    <div class="col" style="flex:2"><h6><i class="n">4</i>Licensed</h6>QBCC licence <span class="blur">1234567</span> &nbsp;&middot;&nbsp; ABN <span class="blur">12 345 678 901</span></div>
+    <div class="col" style="flex:1"><h6><i class="n">5</i>Follow</h6><span class="ic">f</span><span class="ic">ig</span></div></div>
+   <div class="base" style="margin-top:30px"><span>&copy; 2026 Brolgan Roofing</span><span>Privacy &nbsp; Terms</span></div>
+  </div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:900px;font:500 34px/1.4 Inter;color:#fff">Tonight, scroll to the bottom of your own site and check all 5.</div>
+ <div style="position:absolute;left:72px;right:72px;top:1060px;font:400 30px/1.45 Inter;color:#c9c2e2">Save this, send it to a tradie mate, and follow <b style="color:var(--lav)">@nexaweb_dev</b> for more website fixes.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+<style>
+.n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--ind);color:#fff;font:700 15px Inter;font-style:normal;align-items:center;justify-content:center;margin-right:8px;letter-spacing:0;vertical-align:middle}
+</style>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>
