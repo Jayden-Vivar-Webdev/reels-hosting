@@ -1184,5 +1184,23 @@
    "https://developers.google.com/search/docs/appearance/ai-features",
    "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq"
   ]
+ },
+ {
+  "slug": "internet-stories-ep17-spacejam",
+  "format": "reel",
+  "topic": "Internet Stories ep.17: the Space Jam website (1996) that stayed online for 25 years. Dead simple: starry black background, cartoon planets as a clickable menu, built for dial-up. Most sites of the era got rebuilt or switched off; spacejam.com stayed almost the same and kept getting shared like a time capsule. Not luck: someone kept paying for the hosting and quietly fixed things for new browsers (Internet Archive blog, 3 Apr 2021). In 2021 the sequel took over the domain and the original moved to spacejam.com/1996 (still online, checked 2026-12-03). Lesson: a simple, fast site with someone looking after it lasts.",
+  "hook": "In 1996, a movie got a website. Then that website refused to die for 25 years.",
+  "style": "light modern Internet Stories style (ep16 template); generic 90s starry page with made-up planets, no film logos, characters or likenesses",
+  "voice": "ElevenLabs Brian, eleven_v3 (NOT voiced yet)",
+  "media": [
+   "nexa/videos/internet-stories-ep17-spacejam/ep17_preview_silent.mp4"
+  ],
+  "caption": "This website refused to die for 25 years 👾\n\nThe 1996 Space Jam site stayed online looking almost exactly the same. The reason it lasted is the bit most people miss.\n\nDid you know this one? Tell me in the comments.\n\nFollow @nexaweb_dev for more Internet Stories from Nexa Web Development.\n\n#internethistory #webdesign #websitedesign #90s #spacejam #webdevelopment #smallbusinessaustralia #techstories",
+  "created": "2026-12-03 20:30 AEDT",
+  "post_on": "2026-12-03",
+  "approved": false,
+  "posted": false,
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems.",
+  "note": "8:17 pm reel slot. Sources: blog.archive.org/2021/04/03/welcome-to-the-webspace-jam/, vice.com/en/article/dy8aea/rip-spacejamcom-1996-2021. When voiced: vo_el.py, join2.py, align.py, build_modern.py, render.mjs, mix.py (copy sfx/ from page-not-found/src and rewrite cue list for 12 lines), capcheck + synccheck + transcript of final mp4."
  }
 ]
