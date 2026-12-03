@@ -1,0 +1,125 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+@font-face{font-family:'Special Elite';src:url('../../../../pipeline/fonts/SpecialElite-Regular.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#FAF9F7}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A7F72}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+.site{position:relative;width:100%;background:#FFFDF9;text-align:left;overflow:hidden}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:'Special Elite'">b</span><span style="font-family:Gelasio">c</span><span style="font-family:'Comic Relief'">d</span></div><div id="cap"></div><div id="tag">AI SEARCH · WILL IT FIND YOU?</div>
+<script>
+const DATA={"lines": [{"start": 0.3}, {"start": 4.53}, {"start": 9.3}, {"start": 12.93}, {"start": 18.36}, {"start": 22.14}, {"start": 26.4}, {"start": 30.0}, {"start": 34.8}, {"start": 39.66}], "chunks": [{"start": 0.25, "words": [{"w": "Ask", "start": 0.3, "end": 0.51, "k": false}, {"w": "ChatGPT", "start": 0.54, "end": 0.87, "k": true}, {"w": "for", "start": 0.9, "end": 1.1099999999999999, "k": false}, {"w": "a", "start": 1.14, "end": 1.29, "k": false}], "end": 1.02}, {"start": 1.27, "words": [{"w": "good", "start": 1.32, "end": 1.56, "k": false}, {"w": "electrician", "start": 1.59, "end": 2.04, "k": false}, {"w": "near", "start": 2.07, "end": 2.31, "k": false}, {"w": "you.", "start": 2.34, "end": 2.58, "k": false}], "end": 2.4000000000000004}, {"start": 2.6500000000000004, "words": [{"w": "Does", "start": 2.7, "end": 2.9400000000000004, "k": false}, {"w": "your", "start": 2.97, "end": 3.2100000000000004, "k": false}, {"w": "business", "start": 3.24, "end": 3.6, "k": false}, {"w": "show", "start": 3.63, "end": 3.87, "k": false}], "end": 3.6}, {"start": 3.85, "words": [{"w": "up?", "start": 3.9, "end": 4.11, "k": false}], "end": 4.23}, {"start": 4.48, "words": [{"w": "People", "start": 4.53, "end": 4.83, "k": false}, {"w": "now", "start": 4.86, "end": 5.069999999999999, "k": false}, {"w": "ask", "start": 5.1, "end": 5.31, "k": false}, {"w": "AI", "start": 5.34, "end": 5.52, "k": true}, {"w": "tools,", "start": 5.55, "end": 5.85, "k": false}], "end": 5.67}, {"start": 5.92, "words": [{"w": "not", "start": 5.97, "end": 6.18, "k": false}, {"w": "just", "start": 6.21, "end": 6.45, "k": false}, {"w": "Google.", "start": 6.48, "end": 6.81, "k": true}], "end": 6.63}, {"start": 6.88, "words": [{"w": "Here's", "start": 6.93, "end": 7.2299999999999995, "k": false}, {"w": "what", "start": 7.26, "end": 7.5, "k": true}, {"w": "decides", "start": 7.53, "end": 7.859999999999999, "k": false}, {"w": "if", "start": 7.89, "end": 8.07, "k": false}], "end": 7.799999999999999}, {"start": 8.049999999999999, "words": [{"w": "they", "start": 8.1, "end": 8.34, "k": false}, {"w": "find", "start": 8.37, "end": 8.610000000000001, "k": false}, {"w": "you.", "start": 8.64, "end": 8.88, "k": false}], "end": 9.0}, {"start": 9.25, "words": [{"w": "One.", "start": 9.3, "end": 9.54, "k": true}, {"w": "Google", "start": 9.66, "end": 9.96, "k": true}, {"w": "says", "start": 9.99, "end": 10.23, "k": false}, {"w": "there's", "start": 10.26, "end": 10.59, "k": false}, {"w": "no", "start": 10.62, "end": 10.8, "k": false}], "end": 10.53}, {"start": 10.78, "words": [{"w": "secret", "start": 10.83, "end": 11.13, "k": false}, {"w": "trick", "start": 11.16, "end": 11.430000000000001, "k": true}, {"w": "for", "start": 11.46, "end": 11.67, "k": false}, {"w": "its", "start": 11.7, "end": 11.91, "k": false}], "end": 11.639999999999999}, {"start": 11.889999999999999, "words": [{"w": "AI", "start": 11.94, "end": 12.120000000000001, "k": true}, {"w": "answers.", "start": 12.15, "end": 12.51, "k": false}], "end": 12.629999999999999}, {"start": 12.879999999999999, "words": [{"w": "Your", "start": 12.93, "end": 13.17, "k": false}, {"w": "page", "start": 13.2, "end": 13.440000000000001, "k": false}, {"w": "just", "start": 13.47, "end": 13.71, "k": false}, {"w": "needs", "start": 13.74, "end": 14.01, "k": false}], "end": 13.739999999999998}, {"start": 13.989999999999998, "words": [{"w": "to", "start": 14.04, "end": 14.22, "k": false}, {"w": "be", "start": 14.25, "end": 14.430000000000001, "k": false}, {"w": "on", "start": 14.46, "end": 14.64, "k": false}, {"w": "Google,", "start": 14.67, "end": 15.0, "k": true}], "end": 14.819999999999999}, {"start": 15.069999999999999, "words": [{"w": "and", "start": 15.12, "end": 15.33, "k": false}, {"w": "allowed", "start": 15.36, "end": 15.690000000000001, "k": false}, {"w": "to", "start": 15.72, "end": 15.9, "k": false}, {"w": "show", "start": 15.93, "end": 16.169999999999998, "k": false}], "end": 15.899999999999999}, {"start": 16.15, "words": [{"w": "a", "start": 16.2, "end": 16.349999999999998, "k": false}, {"w": "snippet.", "start": 16.38, "end": 16.74, "k": true}], "end": 16.56}, {"start": 16.81, "words": [{"w": "No", "start": 16.86, "end": 17.04, "k": false}, {"w": "special", "start": 17.07, "end": 17.4, "k": false}, {"w": "AI", "start": 17.43, "end": 17.61, "k": true}, {"w": "files.", "start": 17.64, "end": 17.94, "k": true}], "end": 18.06}, {"start": 18.31, "words": [{"w": "Two.", "start": 18.36, "end": 18.6, "k": true}, {"w": "OpenAI", "start": 18.72, "end": 19.02, "k": true}, {"w": "says", "start": 19.05, "end": 19.29, "k": false}, {"w": "any", "start": 19.32, "end": 19.529999999999998, "k": false}, {"w": "public", "start": 19.56, "end": 19.86, "k": true}], "end": 19.59}, {"start": 19.84, "words": [{"w": "website", "start": 19.89, "end": 20.22, "k": false}, {"w": "can", "start": 20.25, "end": 20.459999999999997, "k": false}, {"w": "appear", "start": 20.49, "end": 20.79, "k": false}, {"w": "in", "start": 20.82, "end": 21.0, "k": false}], "end": 20.73}, {"start": 20.98, "words": [{"w": "ChatGPT", "start": 21.03, "end": 21.36, "k": true}, {"w": "search.", "start": 21.39, "end": 21.72, "k": false}], "end": 21.84}, {"start": 22.09, "words": [{"w": "But", "start": 22.14, "end": 22.349999999999998, "k": false}, {"w": "check", "start": 22.38, "end": 22.65, "k": false}, {"w": "your", "start": 22.68, "end": 22.919999999999998, "k": false}, {"w": "site", "start": 22.95, "end": 23.189999999999998, "k": false}], "end": 22.919999999999998}, {"start": 23.169999999999998, "words": [{"w": "isn't", "start": 23.22, "end": 23.49, "k": false}, {"w": "blocking", "start": 23.52, "end": 23.88, "k": true}, {"w": "its", "start": 23.91, "end": 24.119999999999997, "k": false}, {"w": "search", "start": 24.15, "end": 24.45, "k": false}], "end": 24.18}, {"start": 24.43, "words": [{"w": "bot.", "start": 24.48, "end": 24.72, "k": false}, {"w": "It's", "start": 24.84, "end": 25.08, "k": false}, {"w": "called", "start": 25.11, "end": 25.41, "k": false}, {"w": "OAI-SearchBot.", "start": 25.44, "end": 25.98, "k": false}], "end": 26.099999999999998}, {"start": 26.349999999999998, "words": [{"w": "Three.", "start": 26.4, "end": 26.7, "k": true}, {"w": "Say", "start": 26.82, "end": 27.029999999999998, "k": false}, {"w": "it", "start": 27.06, "end": 27.24, "k": false}, {"w": "in", "start": 27.27, "end": 27.45, "k": false}, {"w": "plain", "start": 27.48, "end": 27.75, "k": true}], "end": 27.48}, {"start": 27.73, "words": [{"w": "words.", "start": 27.78, "end": 28.08, "k": false}, {"w": "What", "start": 28.2, "end": 28.439999999999998, "k": true}, {"w": "you", "start": 28.47, "end": 28.68, "k": false}, {"w": "do,", "start": 28.71, "end": 28.92, "k": false}], "end": 28.74}, {"start": 28.99, "words": [{"w": "and", "start": 29.04, "end": 29.25, "k": false}, {"w": "where.", "start": 29.28, "end": 29.58, "k": true}], "end": 29.7}, {"start": 29.95, "words": [{"w": "If", "start": 30.0, "end": 30.18, "k": false}, {"w": "your", "start": 30.21, "end": 30.45, "k": false}, {"w": "homepage", "start": 30.48, "end": 30.84, "k": false}, {"w": "just", "start": 30.87, "end": 31.11, "k": false}], "end": 30.84}, {"start": 31.09, "words": [{"w": "says", "start": 31.14, "end": 31.38, "k": false}, {"w": "welcome", "start": 31.41, "end": 31.74, "k": true}, {"w": "to", "start": 31.77, "end": 31.95, "k": false}, {"w": "our", "start": 31.98, "end": 32.19, "k": false}], "end": 31.92}, {"start": 32.17, "words": [{"w": "website,", "start": 32.22, "end": 32.58, "k": false}, {"w": "there's", "start": 32.7, "end": 33.03, "k": false}, {"w": "nothing", "start": 33.06, "end": 33.39, "k": false}, {"w": "for", "start": 33.42, "end": 33.629999999999995, "k": false}, {"w": "AI", "start": 33.66, "end": 33.839999999999996, "k": true}], "end": 33.57}, {"start": 33.82, "words": [{"w": "to", "start": 33.87, "end": 34.05, "k": false}, {"w": "quote.", "start": 34.08, "end": 34.38, "k": false}], "end": 34.5}, {"start": 34.75, "words": [{"w": "So", "start": 34.8, "end": 34.98, "k": false}, {"w": "the", "start": 35.01, "end": 35.22, "k": false}, {"w": "same", "start": 35.25, "end": 35.49, "k": false}, {"w": "basics", "start": 35.52, "end": 35.82, "k": true}, {"w": "win.", "start": 35.85, "end": 36.09, "k": false}], "end": 35.910000000000004}, {"start": 36.160000000000004, "words": [{"w": "Clear", "start": 36.21, "end": 36.48, "k": false}, {"w": "words,", "start": 36.51, "end": 36.81, "k": false}], "end": 36.63}, {"start": 36.88, "words": [{"w": "real", "start": 36.93, "end": 37.17, "k": false}, {"w": "pages,", "start": 37.2, "end": 37.5, "k": false}], "end": 37.32}, {"start": 37.57, "words": [{"w": "and", "start": 37.62, "end": 37.83, "k": false}, {"w": "details", "start": 37.86, "end": 38.19, "k": false}, {"w": "that", "start": 38.22, "end": 38.46, "k": false}, {"w": "match", "start": 38.49, "end": 38.76, "k": true}], "end": 38.49}, {"start": 38.74, "words": [{"w": "everywhere.", "start": 38.79, "end": 39.24, "k": false}], "end": 39.36}, {"start": 39.61, "words": [{"w": "Follow", "start": 39.66, "end": 39.96, "k": true}, {"w": "for", "start": 39.99, "end": 40.199999999999996, "k": false}, {"w": "more,", "start": 40.23, "end": 40.5, "k": false}], "end": 40.32}, {"start": 40.57, "words": [{"w": "and", "start": 40.62, "end": 40.83, "k": false}, {"w": "send", "start": 40.86, "end": 41.1, "k": false}, {"w": "this", "start": 41.13, "end": 41.37, "k": false}, {"w": "to", "start": 41.4, "end": 41.58, "k": false}], "end": 41.31}, {"start": 41.56, "words": [{"w": "a", "start": 41.61, "end": 41.76, "k": false}, {"w": "business", "start": 41.79, "end": 42.15, "k": false}, {"w": "owner", "start": 42.18, "end": 42.449999999999996, "k": false}, {"w": "who", "start": 42.48, "end": 42.69, "k": false}], "end": 42.42}, {"start": 42.67, "words": [{"w": "needs", "start": 42.72, "end": 42.99, "k": false}, {"w": "to", "start": 43.02, "end": 43.199999999999996, "k": false}, {"w": "see", "start": 43.23, "end": 43.44, "k": false}, {"w": "it.", "start": 43.47, "end": 43.68, "k": false}], "end": 44.7}], "total": 44.7};
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative">${inner}<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',TEAL='#1F5E57',GREY='#6A6480';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+
+
+
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+const title=h=>`<div class="h" style="font-size:88px;text-align:center;width:900px;line-height:1.05">${h}</div>`;
+const quote=(t,src,fs=48)=>`<div class="card" style="width:780px;padding:44px 46px;border-radius:28px;border-left:14px solid ${IND}"><div class="h" style="font-size:120px;color:${IND};line-height:.6;height:56px">“</div><div style="font:700 ${fs}px 'DM Sans';letter-spacing:-.02em;line-height:1.2">${t}</div><div class="lab" style="margin-top:22px;color:${IND}">${src}</div></div>`;
+// AI chat mock (generic, no logos)
+function chat(p,showAns,typed,bizO,intro){
+ const q='Who’s a good electrician near me in Mackay?';
+ const n=Math.floor(q.length*clamp(typed));
+ const biz=bizO||[['Bright Spark Electrical','4.8 ★ · North Mackay'],['Coral Coast Power','4.7 ★ · Andergrove'],['Pioneer Electric Co.','4.9 ★ · Mackay CBD']];
+ return `<div class="card" style="width:800px;padding:34px 34px 40px;border-radius:34px">
+ <div style="display:flex;align-items:center;gap:14px"><div style="width:46px;height:46px;border-radius:14px;background:${NAVY};color:#fff;font:800 26px 'DM Sans';display:flex;align-items:center;justify-content:center">AI</div><div style="font:600 26px Inter;color:#8A8597">AI chat</div></div>
+ <div style="margin:26px 0 0 auto;width:fit-content;max-width:620px;background:#F1EEFF;color:${NAVY};font:500 38px Inter;padding:24px 30px;border-radius:28px 28px 8px 28px;min-height:60px">${q.slice(0,n)}${typed<1?'<span style="color:'+IND+'">|</span>':''}</div>
+ ${showAns>0?`<div style="margin-top:30px;font:500 32px Inter;color:#4A4458">${intro||'Here are a few options:'}</div>`+biz.map((b,k)=>`<div style="display:flex;align-items:center;gap:20px;margin-top:20px;opacity:${clamp((showAns-k*.15)*4)}"><div style="width:58px;height:58px;flex:none;border-radius:16px;background:#EEE9E2;font:800 30px 'DM Sans';display:flex;align-items:center;justify-content:center;color:${NAVY}">${k+1}</div><div><div style="font:700 36px Inter;color:${NAVY}">${b[0]}</div><div style="font:400 26px Inter;color:#8A8597">${b[1]}</div></div></div>`).join(''):''}
+ </div>`}
+function serp(p){return `<div class="card" style="width:800px;padding:30px 34px;border-radius:30px">
+ <div style="background:#F1F0F5;border-radius:999px;padding:22px 30px;font:500 36px Inter;color:${NAVY}">🔍 emergency electrician mackay</div>
+ <div style="margin-top:26px;border-radius:22px;background:#F4F1FF;padding:26px 28px">
+  <div style="font:700 26px Inter;color:${IND};letter-spacing:1px">✦ AI Overview</div>
+  ${[1,.92,.7].map(w=>`<div style="height:28px;border-radius:14px;background:#DCD5FA;margin-top:22px;width:${w*100}%"></div>`).join('')}
+  <div style="display:flex;gap:14px;margin-top:24px">${['saltmarshelectrical.com.au','…'].map((s,k)=>`<div style="font:600 24px Inter;padding:10px 18px;border-radius:12px;background:#fff;color:${NAVY};${k==0&&p>.4?`outline:5px solid ${GRN};outline-offset:4px`:''}">${s}</div>`).join('')}</div>
+ </div>
+ <div style="margin-top:26px;font:500 24px Inter;color:#55506A">saltmarshelectrical.com.au</div>
+ <div style="font:700 38px Inter;color:#1A0DAB;margin-top:4px">Electrician in Mackay | Saltmarsh Electrical</div>
+ <div style="font:400 30px Inter;color:#55506A;margin-top:8px;line-height:1.4;${p>.25?'background:#FFF3C4;':''}">24/7 emergency electrician in Mackay and Sarina. Switchboards, lighting, aircon installs…</div>
+ </div>`}
+function robots(fixed){const red=!fixed;return `<div class="card" style="width:780px;padding:34px 40px;border-radius:28px">
+ <div style="font:600 26px Inter;color:#8A8597">yoursite.com.au/robots.txt</div>
+ <div style="margin-top:22px;background:${NAVY};border-radius:18px;padding:30px 34px;font:600 38px 'Courier New',monospace;white-space:nowrap;color:#E9E4FF;line-height:1.55">User-agent: OAI-SearchBot<br><span style="color:${red?'#FF8A8E':'#7BE3A6'};${red?'text-decoration:line-through;text-decoration-thickness:4px':''}">${red?'Disallow: /':'Allow: /'}</span></div>
+ </div>`}
+function homepage(after){return `<div class="card" style="width:800px;padding:0;overflow:hidden;border-radius:28px">
+ <div style="background:#F1F0F5;padding:16px 24px;display:flex;gap:10px;align-items:center">${['#FF5F57','#FEBC2E','#28C840'].map(c=>`<div style="width:16px;height:16px;border-radius:50%;background:${c}"></div>`).join('')}<div style="margin-left:14px;flex:1;background:#fff;border-radius:10px;padding:8px 16px;font:500 22px Inter;color:#8A8597;filter:blur(2px)">saltmarshelectrical.com.au</div></div>
+ <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 34px;border-bottom:2px solid #F0EDE8"><div style="font:800 32px 'DM Sans';color:#0E5E6F;letter-spacing:-.02em">⚡ Saltmarsh Electrical</div><div style="font:500 22px Inter;color:#55506A">Services · About · Contact</div></div>
+ <div style="height:440px;background:linear-gradient(160deg,#0E5E6F,#1B8A8F);padding:70px 44px;color:#fff">
+ ${after?`<div style="font:800 72px 'DM Sans';letter-spacing:-.03em;line-height:1.05">Electrician in Mackay<br>and Sarina.</div><div style="font:500 30px Inter;margin-top:20px;color:#D8F1EF">Switchboards · Lighting · Aircon installs · 24/7</div>`
+ :`<div style="font:800 76px 'DM Sans';letter-spacing:-.03em;line-height:1.05">Welcome to our<br>website!</div><div style="font:500 30px Inter;margin-top:20px;color:#D8F1EF">Passionate about excellence.</div>`}
+ </div>
+ <div style="padding:34px 40px;font:600 36px Inter;color:${NAVY}">${after?'📞 Call 07 0000 0000':'Learn more →'}</div>
+ </div>`}
+const check=(items,p,d)=>`<div class="card" style="width:820px;padding:44px 40px">${items.map((s,k)=>`<div style="display:flex;align-items:center;gap:22px;margin:30px 0">${tick(p>d+k*.14)}<div class="h" style="font-size:50px;white-space:nowrap">${s}</div></div>`).join('')}</div>`;
+const SC=[
+ (p,t)=>at(p,0,chat(p,clamp((p-.45)*2.5),clamp(p/.4)),540,320,{r:-1})
+  +(p>.72?slam(p,.72,note('Where’s yours? 🤔',RED,54),540,1250,-4):''),
+ (p,t)=>at(p,0,title(`Asking <span class="hl">AI</span>, not just Google`),540,290)
+  +at(p,.12,`<div style="display:flex;gap:26px">${[['🔍','Search'],['✦','AI answers'],['💬','AI chat']].map((x,k)=>`<div class="card" style="width:262px;padding:56px 16px;text-align:center;opacity:${clamp((p-.12-k*.1)*5)}"><div style="font-size:96px">${x[0]}</div><div class="h" style="font-size:40px;margin-top:20px;white-space:nowrap">${x[1]}</div></div>`).join('')}</div>`,540,560)
+  +(p>.55?slam(p,.55,note('What decides if they find you?',NAVY,48),540,1120,-2):''),
+ (p,t)=>at(p,0,title(`<span style="color:${IND}">1.</span> Google: <span class="hl">no secret trick</span>`),540,290)
+  +at(p,.15,quote('There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary.','GOOGLE SEARCH CENTRAL',52),540,520,{r:-1}),
+ (p,t)=>at(p,0,serp(p),540,280,{r:1})
+  +(p>.35&&p<.7?slam(p,.35,stamp('NO AI FILES NEEDED',IND,52),540,1150,-5):'')
+  +(p>.7?slam(p,.7,`<div class="card" style="padding:24px 32px;border-radius:24px;display:flex;align-items:center;gap:20px">${tick(1)}<div class="h" style="font-size:44px;white-space:nowrap">On Google + snippet = eligible</div></div>`,540,1180,-2):''),
+ (p,t)=>at(p,0,title(`<span style="color:${IND}">2.</span> ChatGPT <span class="hl">search</span>`),540,290)
+  +at(p,.15,quote('Any public website can appear in ChatGPT search.','OPENAI HELP CENTER',64),540,500,{r:1})
+  +(p>.5?at(p,.5,`<div class="card" style="padding:26px 34px;border-radius:24px;display:flex;align-items:center;gap:18px"><div style="font:600 30px Inter;color:#8A8597">Sources</div><div style="font:700 32px Inter;padding:12px 20px;border-radius:14px;background:#F1EEFF;color:${NAVY}">saltmarshelectrical.com.au</div></div>`,540,1060):''),
+ (p,t)=>at(p,0,title(`Don’t <span class="hl">block</span> the bot`),540,290)
+  +at(p,.1,robots(p>.6),540,500,{r:-1})
+  +(p<.6&&p>.3?slam(p,.3,stamp('BLOCKED',RED,72),540,1000,-7):'')
+  +(p>.6?slam(p,.6,stamp('ALLOWED',GRN,72),540,1000,-7):'')
+  +(p>.75?slam(p,.75,note('Ask your web person to check',NAVY,44),540,1230,-2):''),
+ (p,t)=>at(p,0,title(`<span style="color:${IND}">3.</span> Say it <span class="hl">plainly</span>`),540,290)
+  +at(p,.12,`<div style="display:flex;gap:28px">${[['What you do','⚡'],['Where you do it','📍']].map((x,k)=>`<div class="card" style="width:396px;padding:70px 20px;text-align:center;opacity:${clamp((p-.2-k*.3)*5)}"><div style="font-size:110px">${x[1]}</div><div class="h" style="font-size:46px;margin-top:22px;white-space:nowrap">${x[0]}</div></div>`).join('')}</div>`,540,520)
+  +(p>.7?slam(p,.7,note('“Electrician in Mackay and Sarina.”',IND,46),540,1180,-2):''),
+ (p,t)=>at(p,0,homepage(p>.62),540,280,{r:-1})
+  +(p<.62&&p>.25?slam(p,.25,stamp('NOTHING TO QUOTE',RED,58),540,1200,-5):'')
+  +(p>.62?slam(p,.62,note('Now it answers “electrician in Mackay?”',GRN,40),540,1200,-2):''),
+ (p,t)=>at(p,0,title(`Same <span class="hl">basics</span> win`),540,290)
+  +at(p,.1,check(['Clear words','Real pages, one per job','Same details everywhere'],p,.2),540,540,{r:-1}),
+ (p,t)=>at(p,0,title(`Will AI <span class="hl">find you?</span>`),540,295)
+  +at(p,.1,chat(1,1,1,[['Saltmarsh Electrical','4.9 ★ · Mackay and Sarina']],'Saltmarsh Electrical does 24/7 jobs in Mackay:'),540,470,{r:-1})
+  +at(p,.45,`<div style="border-radius:999px;padding:28px 60px;font-size:54px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1180),
+];
+function FXflash(p,d){const q=clamp((p-d)/.06);return q<1?`<div style="position:absolute;inset:0;background:rgba(255,255,255,${.5*(1-q)})"></div>`:''}
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.8),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(101,87,232,.10),transparent 70%),#FAF9F7`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>
