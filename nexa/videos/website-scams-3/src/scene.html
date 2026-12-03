@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+@font-face{font-family:'Special Elite';src:url('../../../../pipeline/fonts/SpecialElite-Regular.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#EDF2EE}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.pill{display:inline-block;border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px;white-space:nowrap;background:#ECE8FF;color:#3B2FA8}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A7F72}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#150C2B;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+.site{position:relative;width:100%;background:#FFFDF9;text-align:left;overflow:hidden}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:'Special Elite'">b</span><span style="font-family:Gelasio">c</span><span style="font-family:'Comic Relief'">d</span></div><div id="cap"></div><div id="tag">WEBSITE TIP · 3 SCAMS TO IGNORE</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+function phone(inner,w,h){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:#150C2B;padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;position:relative">${inner}<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#150C2B"></div></div></div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',TEAL='#1F5E57',GREY='#6A6480';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+
+
+const DOM='corellaplumbing.com.au',FAKE='corelaplumbing.com.au';
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+const ico=(bg,ch)=>`<div style="width:74px;height:74px;flex:none;border-radius:20px;background:${bg};color:#fff;font:800 40px 'DM Sans';display:flex;align-items:center;justify-content:center">${ch}</div>`;
+const notif=(bg,ch,app,title,body,w=820)=>`<div class="card" style="width:${w}px;padding:26px 30px;border-radius:30px;display:flex;gap:24px;align-items:center"><div>${ico(bg,ch)}</div><div style="flex:1;min-width:0"><div style="font:600 24px Inter;color:#8A8597;letter-spacing:1px">${app}</div><div style="font:700 34px Inter;color:${NAVY};margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${title}</div><div style="font:400 28px Inter;color:#55506A;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${body}</div></div></div>`;
+const N1=w=>notif('#E5484D','$','MAIL · NOW','DOMAIN RENEWAL NOTICE','Final notice: pay today to keep your…',w);
+const N2=w=>notif('#12A150','✆','PHONE · INCOMING','Google Listings Dept','02 7010 4417',w);
+const N3=w=>notif('#6557E8','@','MAIL · 2 MIN AGO','27 errors found on your site','I can get you to #1 on Google 🚀',w);
+function invoice(dom,hiName,hiFine){return `<div class="card" style="width:760px;padding:46px 46px;border-radius:26px">
+ <div style="display:flex;align-items:center"><div class="h" style="font-size:30px;letter-spacing:4px;color:#8A8597">TAX INVOICE</div><div style="flex:1"></div><div style="font:700 26px Inter;color:#fff;background:${RED};padding:8px 18px;border-radius:10px">FINAL NOTICE</div></div>
+ <div class="h" style="font-size:58px;margin-top:26px">Domain Renewal Notice</div>
+ <div style="font:400 28px Inter;color:#55506A;margin-top:26px">Domain name</div>
+ <div style="font:700 44px Inter;color:${NAVY};margin-top:8px;display:inline-block;${hiName?`outline:5px solid ${RED};outline-offset:8px;border-radius:6px;`:''}">${dom}</div>
+ <div style="display:flex;margin-top:40px;border-top:2px solid #EEE;padding-top:28px;font:500 34px Inter;color:#55506A"><div style="flex:1">Renewal, 1 year</div><div style="font-weight:700;color:${NAVY}">$249.00</div></div>
+ <div style="margin-top:40px;background:${NAVY};color:#fff;text-align:center;font:700 38px Inter;padding:28px;border-radius:14px">PAY NOW</div>
+ <div style="font:400 21px Inter;color:#9A95A8;margin-top:26px;line-height:1.4;${hiFine?`background:#FFE3E4;color:${NAVY};font-size:28px;padding:12px 14px;border-radius:8px;`:''}">By paying this notice you agree to move your domain to our service and to our yearly fees.</div>
+</div>`}
+function urlbar(dom){return `<div class="card" style="width:760px;padding:22px 26px;border-radius:24px"><div style="display:flex;gap:10px;margin-bottom:16px">${['#FF5F57','#FEBC2E','#28C840'].map(c=>`<div style="width:18px;height:18px;border-radius:50%;background:${c}"></div>`).join('')}</div><div style="background:#F1F0F5;border-radius:14px;padding:16px 22px;font:500 34px Inter;color:${NAVY}">🔒 ${dom}</div><div style="height:170px;margin-top:18px;border-radius:14px;background:linear-gradient(135deg,#1F4E79,#3A7CA5);position:relative;overflow:hidden"><div style="position:absolute;left:30px;top:34px;font:800 44px 'DM Sans';color:#fff;letter-spacing:-.02em">Corella Plumbing</div><div style="position:absolute;left:30px;top:94px;font:500 26px Inter;color:#D6E6F2">Blocked drains · Hot water · Wagga Wagga</div></div></div>`}
+function callscreen(p,hang){const r=hang?`<div style="position:absolute;inset:0;background:rgba(21,12,43,.55);display:flex;align-items:center;justify-content:center;font:800 56px 'DM Sans';color:#fff">Call ended</div>`:'';
+ const pulse=1+.06*Math.sin(p*40);
+ return `<div style="width:560px;height:960px;border-radius:64px;background:${NAVY};padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:linear-gradient(180deg,#2A3B4F,#121A24);position:relative;text-align:center;color:#fff">
+ <div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#000"></div>
+ <div style="margin-top:130px;font:500 26px Inter;color:#AFC0D0">incoming call</div>
+ <div style="margin-top:14px;font:700 50px Inter">Google Listings</div><div style="font:700 50px Inter">Dept</div>
+ <div style="margin-top:12px;font:400 30px Inter;color:#AFC0D0">02 7010 4417</div>
+ <div style="margin:60px auto 0;width:150px;height:150px;border-radius:50%;background:#3D5266;font:800 70px 'DM Sans';display:flex;align-items:center;justify-content:center">G?</div>
+ <div style="position:absolute;bottom:90px;left:0;right:0;display:flex;justify-content:space-around">
+  <div><div style="width:120px;height:120px;border-radius:50%;background:${RED};display:flex;align-items:center;justify-content:center;font-size:56px;transform:scale(${hang?1.15:1});box-shadow:${hang?'0 0 0 18px rgba(229,72,77,.3)':'none'}">✆</div><div style="font:500 24px Inter;margin-top:12px">Decline</div></div>
+  <div><div style="width:120px;height:120px;border-radius:50%;background:${GRN};display:flex;align-items:center;justify-content:center;font-size:56px;transform:scale(${hang?1:pulse})">✆</div><div style="font:500 24px Inter;margin-top:12px">Accept</div></div>
+ </div>${r}</div></div>`}
+function emailview(hi){return `<div class="card" style="width:760px;padding:40px 40px;border-radius:26px">
+ <div style="display:flex;align-items:center;gap:20px">${ico('#9A95A8','J')}<div><div style="font:700 32px Inter">Jake | SEO Expert</div><div style="font:400 24px Inter;color:#8A8597">seo.growth.expert1@gmail.com</div></div></div>
+ <div style="font:700 42px Inter;margin-top:30px;line-height:1.2">27 errors found on corellaplumbing.com.au</div>
+ <div style="font:400 36px Inter;color:#4A4458;margin-top:26px;line-height:1.45">Hi, I was checking your website and found <b style="${hi>0?`background:#FFE3E4;`:''}">27 errors</b> stopping customers finding you.<br><br><span style="${hi>1?`background:#FFE3E4;`:''}">I can get you to <b>#1 on Google</b> 🚀 guaranteed.</span><br><br>Can I send the report?</div></div>`}
+const quote=(t,src,fs=48)=>`<div class="card" style="width:760px;padding:44px 46px;border-radius:28px;border-left:14px solid ${IND}"><div class="h" style="font-size:120px;color:${IND};line-height:.6;height:56px">“</div><div style="font:700 ${fs}px 'DM Sans';letter-spacing:-.02em;line-height:1.2">${t}</div><div class="lab" style="margin-top:22px;color:${IND}">${src}</div></div>`;
+const SC=[
+ // 0 hook: 3 notifications drop in
+ (p,t)=>at(p,.02,N1(760),540,330,{r:-2})+at(p,.14,N2(760),540,600,{r:1.5})+at(p,.26,N3(760),540,870,{r:-1})
+  +(p>.62?slam(p,.62,stamp('ALL 3 = SCAMS',RED,66),540,1220,-6):''),
+ // 1 domain = address
+ (p,t)=>at(p,0,`<div class="h" style="font-size:84px;text-align:center;width:960px;line-height:1.05"><span style="color:${RED}">1.</span> The fake <span class="hl">renewal bill</span></div>`,540,300)
+  +at(p,.12,N1(760),540,470,{r:-1})
+  +(p>.5?at(p,.5,urlbar(DOM),540,730):'')
+  +(p>.62?slam(p,.62,note('Domain = your web address',NAVY,44),540,1200,-3):''),
+ // 2 check the name
+ (p,t)=>at(p,0,invoice(FAKE,p>.35,0),540,290,{r:-1})
+  +(p>.55?slam(p,.55,`<div class="card" style="padding:24px 34px;border-radius:24px;text-align:left"><div style="font:500 30px Inter;color:#55506A">Yours</div><div style="font:700 40px Inter;color:${GRN}">corel<u>l</u>aplumbing.com.au</div><div style="font:500 30px Inter;color:#55506A;margin-top:10px">The bill</div><div style="font:700 40px Inter;color:${RED}">corel<span style="background:#FFE3E4">_</span>aplumbing.com.au</div></div>`,540,1170,-2):''),
+ // 3 fine print + only pay your registrar
+ (p,t)=>at(p,0,invoice(FAKE,0,p>.12),540,290,{r:1})
+  +(p>.2&&p<.62?slam(p,.2,note('Read the small print 🔍',RED,46),540,1210,-3):'')
+  +(p>.62?slam(p,.62,`<div class="card" style="padding:24px 36px;border-radius:24px;display:flex;align-items:center;gap:22px">${tick(1)}<div class="h" style="font-size:44px;white-space:nowrap">Only pay who you registered with</div></div>`,540,1210,-2):''),
+ // 4 the call
+ (p,t)=>at(p,0,`<div class="h" style="font-size:84px;text-align:center;width:960px;line-height:1.05"><span style="color:${RED}">2.</span> The <span class="hl">"Google"</span> call</div>`,540,300)
+  +at(p,.08,callscreen(p,0),540,420)
+  +(p>.5?slam(p,.5,`<div class="card" style="padding:22px 30px;border-radius:24px;max-width:780px"><div style="font:italic 600 40px Inter;color:${NAVY};white-space:nowrap">"Your listing will be removed"</div></div>`,540,1230,-3):''),
+ // 5 free + hang up
+ (p,t)=>at(p,0,callscreen(p,p>.78),540,300)
+  +(p>.08?slam(p,.08,stamp('PROFILE = FREE',GRN,62),540,760,-8):'')
+  +(p>.35&&p<.8?slam(p,.35,note('Never asks for payment by phone',NAVY,40),540,1250,-2):'')
+  +(p>.8?slam(p,.8,stamp('HANG UP',RED,70),540,1250,-5):''),
+ // 6 the email
+ (p,t)=>at(p,0,`<div class="h" style="font-size:84px;text-align:center;width:960px;line-height:1.05"><span style="color:${RED}">3.</span> The <span class="hl">"SEO expert"</span></div>`,540,300)
+  +at(p,.08,emailview(p>.58?2:p>.3?1:0),540,450,{r:-1}),
+ // 7 Google's advice
+ (p,t)=>at(p,0,quote('Be wary of SEO firms… that email you out of the blue.','GOOGLE SEARCH CENTRAL',56),540,330,{r:-1})
+  +(p>.55?at(p,.55,quote('No one can guarantee a #1 ranking on Google.','GOOGLE SEARCH CENTRAL',56),540,820,{r:1}):''),
+ // 8 ask your web person
+ (p,t)=>at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px;line-height:1.05">Not sure? <span class="hl">Ask first.</span></div>`,540,290)
+  +at(p,.12,`<div style="width:760px"><div style="margin-left:auto;width:fit-content;max-width:640px;background:${IND};color:#fff;font:500 44px Inter;padding:28px 34px;border-radius:30px 30px 8px 30px">Got this bill for our domain. Is it real? 🤔</div></div>`,540,500)
+  +(p>.45?at(p,.45,`<div style="width:760px"><div style="width:fit-content;max-width:640px;background:#fff;color:${NAVY};font:500 44px Inter;padding:28px 34px;border-radius:30px 30px 30px 8px;box-shadow:0 10px 30px rgba(21,12,43,.08)">Don't pay it. That's not your domain 🙅</div><div class="lab" style="margin-top:12px">YOUR WEB DEVELOPER</div></div>`,540,800):''),
+ // 9 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:86px;text-align:center;width:960px;line-height:1.05">Ignore these <span class="hl">3</span></div>`,540,290)
+  +at(p,.1,`<div class="card" style="width:760px;padding:34px 36px">${['Look-alike domain bills','"Google" listing calls','Cold "#1 on Google" emails'].map((s,k)=>`<div style="display:flex;align-items:center;gap:22px;margin:20px 0"><div style="width:62px;height:62px;flex:none;border-radius:18px;background:${p>.18+k*.1?RED:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${p>.18+k*.1?'✕':''}</div><div class="h" style="font-size:44px;white-space:nowrap">${s}</div></div>`).join('')}</div>`,540,470,{r:-1})
+  +at(p,.45,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1090),
+];
+function FXflash(p,d){const q=clamp((p-d)/.06);return q<1?`<div style="position:absolute;inset:0;background:rgba(255,255,255,${.5*(1-q)})"></div>`:''}
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.8),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(229,72,77,.07),transparent 70%),#EDF2EE`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>

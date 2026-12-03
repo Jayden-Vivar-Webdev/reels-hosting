@@ -1,0 +1,1 @@
+No photos used. Business "Corella Plumbing" (Wagga Wagga), its domain, the look-alike domain, the $249 bill, the caller and the SEO email are all made up. 02 7010 4417 is in the ACMA range reserved for fiction.

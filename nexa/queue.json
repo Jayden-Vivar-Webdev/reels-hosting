@@ -1126,5 +1126,29 @@
   "posted": false,
   "status": "awaiting approval",
   "note": "8:17 am carousel slot. Tips/opinion only, no stats. Made-up business, prices illustrative. CC0 photos (src/img/CREDITS.md). No dashes."
+ },
+ {
+  "slug": "website-scams-3",
+  "format": "reel",
+  "post_on": "2026-12-03",
+  "approved": false,
+  "posted": false,
+  "topic": "Website tip: 3 scams aimed at business website owners. 1) fake domain renewal bill (domain = web address), often for a name one letter off yours, paying can sign you up with a different company at higher yearly fees; only pay the company you registered with (Consumer Affairs Victoria, auDA). 2) call claiming to be Google, listing has a problem or will be removed; Business Profile is free and Google never asks for payment details over the phone, hang up (Google Business Profile help, Google blog). 3) cold SEO email '27 errors, I'll get you to #1'; Google Search Central: be wary of SEO firms that email you out of the blue, no one can guarantee a #1 ranking. Ask whoever built your website before paying. Made-up Corella Plumbing, Wagga Wagga.",
+  "hook": "Own a business website? Three messages are coming for you. All three are after your money.",
+  "style": "light modern reel (website-looks-cheap template), pale mint #EDF2EE background, code-drawn notifications / invoice / call screen / email / quote cards, no photos, no real logos",
+  "voice": "ElevenLabs Brian v3 (NOT YET VOICED: quota_exceeded, 0 credits)",
+  "media": [
+   "nexa/videos/website-scams-3/website-scams-3_preview_silent.mp4"
+  ],
+  "caption": "Own a business website? These 3 messages are coming for you. All 3 want your money 🚩\n\n1. A domain renewal bill for a name one letter off yours\n2. A \"Google\" call saying your listing will be removed\n3. A cold email promising #1 on Google\n\nWhich one have you had? Tell us below 👇 and send this to a business owner who answers every call.\n\nWebsite tips from Nexa Web Development. Follow @nexaweb_dev for more.\n\n#smallbusinessaustralia #scamawareness #websitetips #webdesign #smallbusinesstips #tradies #googlebusinessprofile #seo #australianbusiness",
+  "created": "2026-12-03 11:50 AEDT",
+  "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems.",
+  "sources": [
+   "https://www.consumer.vic.gov.au/consumers-and-businesses/scams/small-business-scams/domain-name-scam",
+   "https://support.google.com/business/answer/6212928",
+   "https://blog.google/technology/safety-security/protecting-small-businesses-from-scammers/",
+   "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+  ],
+  "note": "11:17 am reel slot. When voiced: vo_el.py, join2.py, align.py, build.py, render.mjs, mix.py (copy from website-looks-cheap, adjust sfx cues), capcheck + synccheck + transcript of final mp4."
  }
 ]
