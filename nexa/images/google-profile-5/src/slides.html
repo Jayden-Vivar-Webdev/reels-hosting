@@ -1,0 +1,206 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#F1EEFB;--red:#E5484D;--blue:#2f6fd6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#6b6385}
+.tag b{background:var(--ind);color:#fff;font-weight:700;padding:7px 16px;border-radius:999px;font-size:22px}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 64px/1.06 'DM Sans';letter-spacing:-.03em}
+.h em{font-style:normal;color:var(--ind)}
+/* phone on the right */
+.ph{position:absolute;left:588px;top:300px;width:420px;height:900px;border-radius:62px;background:#111;padding:12px;box-shadow:0 30px 70px rgba(21,12,43,.22)}
+.scr{position:relative;width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff;font-family:Roboto,Inter,sans-serif;color:#202124}
+.isl{position:absolute;left:50%;top:12px;width:110px;height:32px;margin-left:-55px;border-radius:20px;background:#111;z-index:5}
+.sb{height:56px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 34px 6px;font:600 17px Inter;color:#111}
+.srch{zoom:1.1;margin:8px 16px 0;height:46px;border-radius:23px;background:#f1f3f4;display:flex;align-items:center;gap:12px;padding:0 16px;font:400 17px Roboto;color:#3c4043}
+.hero{height:150px;margin-top:12px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover}
+.pp{padding:12px 14px 0;zoom:1.25}
+.nm{font:500 25px Roboto;color:#202124}
+.rt{font:400 15px Roboto;color:#5f6368;margin-top:5px}.rt b{color:#202124;font-weight:500}.rt i{font-style:normal;color:#f4b400;letter-spacing:1px}
+.ct{font:400 15px Roboto;color:#5f6368;margin-top:4px}
+.op{font:400 15px Roboto;margin-top:4px;color:#5f6368}.op b{color:#188038;font-weight:500}
+.acts{display:flex;justify-content:space-between;margin-top:14px}
+.acts div{width:76px;text-align:center;font:500 12.5px Roboto;color:var(--blue)}
+.acts span{display:flex;width:44px;height:44px;border-radius:50%;margin:0 auto 6px;align-items:center;justify-content:center;background:#e8f0fe}
+.acts .pri span{background:var(--blue)}
+.tabs{display:flex;gap:22px;border-bottom:1px solid #e3e3e3;margin:16px -18px 0;padding:0 18px;font:500 15px Roboto;color:#5f6368}
+.tabs div{padding:10px 0}.tabs .on{color:var(--blue);border-bottom:3px solid var(--blue)}
+.tx{font:400 16px/1.5 Roboto;color:#3c4043}
+.rv{border-bottom:1px solid #eee;padding:13px 0}
+.rv .who{display:flex;align-items:center;gap:10px;font:500 15px Roboto}
+.rv .av{width:30px;height:30px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font:500 14px Roboto}
+.rv .st{font:400 13px Roboto;color:#5f6368;margin:5px 0 4px}.rv .st i{font-style:normal;color:#f4b400}
+.rv p{font:400 14.5px/1.42 Roboto;color:#3c4043}
+.rv .ow{margin-top:8px;padding:8px 10px;background:#f1f3f4;border-radius:8px;font:400 13.5px/1.4 Roboto;color:#3c4043}
+/* left column cards */
+.col{position:absolute;left:72px;width:476px;top:300px;height:900px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.box{border-radius:24px;padding:28px 30px;font:400 27px/1.42 Inter}
+.box small{display:block;font:700 18px Inter;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.why{background:#fff;color:#2a2540;box-shadow:0 0 0 1px rgba(21,12,43,.07)}
+.why small{color:#8a84a0}
+.fix{background:var(--ind);color:#fff}
+.fix small{color:#E4DCFF}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.ft{position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;align-items:center;font:500 22px Inter;color:#8a84a0}
+.dots{display:flex;gap:8px}.dots span{width:9px;height:9px;border-radius:5px;background:#d3cdea}.dots span.on{width:30px;background:var(--ind)}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:8}
+.ck{display:flex;align-items:center;gap:22px;background:#fff;border-radius:18px;padding:19px 26px;font:400 26px/1.35 Inter;color:#2a2540;box-shadow:0 0 0 1px rgba(21,12,43,.07)}
+.ck b{font-weight:700;color:var(--navy)}
+.ck i{flex:none;width:34px;height:34px;border-radius:9px;border:3px solid var(--ind)}
+</style></head><body>
+
+<template id="top"><div class="isl"></div><div class="sb"><span>9:41</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+ <div class="srch"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5f6368" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>wren and co hair bendigo</div></template>
+<template id="head"><div class="nm">Wren &amp; Co Hair</div>
+ <div class="rt"><b>4.8</b> <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (37)</div>
+ <div class="ct" data-k="cat">Beauty salon &middot; Bendigo VIC</div>
+ <div class="op"><b>Open</b> &middot; Closes 5:30 pm</div>
+ <div class="acts">
+  <div class="pri"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l8 18-8-4-8 4z"/></svg></span>Directions</div>
+  <div><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6fd6" stroke-width="2.2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></span>Call</div>
+  <div data-k="web"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6fd6" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span>Website</div>
+  <div><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6fd6" stroke-width="2.2" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg></span>Share</div>
+ </div></template>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div style="position:absolute;left:0;right:0;top:0;height:690px;overflow:hidden"><img src="img/drying.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
+ <div style="position:absolute;left:72px;top:560px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:18px 30px;font:500 30px Inter;color:#2a2540;box-shadow:0 14px 40px rgba(0,0,0,.25)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>hairdresser near me<span style="display:inline-block;width:3px;height:32px;background:var(--ind);margin-left:-8px"></span></div>
+ <div class="h" style="top:760px;font-size:86px;line-height:1.02">Your Google profile is <em>half finished</em></div>
+ <div style="position:absolute;left:72px;right:110px;top:1000px;font:400 32px/1.45 Inter;color:#4a4362">5 bits most local businesses skip, and why each one costs you customers. Made-up salon, real tips. Swipe &rarr;</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 CATEGORY -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>Your category</div>
+ <div class="h">Google thinks you're a <em>beauty salon</em></div>
+ <div class="ph"><div class="scr" data-t="top"><div class="hero"><img src="img/seats.jpg" style="object-position:50% 70%"></div>
+  <div class="pp" data-h="cat"><div class="tabs"><div class="on">Overview</div><div>Reviews</div><div>Photos</div><div>About</div></div>
+   <div class="tx" style="margin-top:12px;color:#5f6368">Hair colour, cuts and styling</div></div></div></div>
+ <div class="note" style="left:640px;top:1150px;transform:rotate(-3deg)">but we only do hair...</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>Google says the categories you pick affect where you show up. Too broad, and you can slip down when people search "hair salon".</div>
+  <div class="box fix"><small>Fix</small>Pick the most specific main category (Hair salon, not Beauty salon), then add a few extras for things you really do.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 DESCRIPTION -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>Your description</div>
+ <div class="h">A description that <em>says nothing</em></div>
+ <div class="ph"><div class="scr" data-t="top"><div class="pp" style="padding-top:18px"><div class="nm">Wren &amp; Co Hair</div>
+  <div class="rt"><b>4.8</b> <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (37)</div>
+  <div class="tabs"><div>Overview</div><div>Reviews</div><div>Photos</div><div class="on">About</div></div>
+  <div style="font:500 17px Roboto;margin:20px 0 10px">From the business</div>
+  <div class="tx"><span data-c="#E5484D">Welcome to Wren &amp; Co! We are passionate about excellence and dedicated to making every client feel amazing.</span> Visit www.wrenandco.com.au for more info!!</div>
+  <div style="font:500 17px Roboto;margin:28px 0 10px">Accessibility</div>
+  <div class="tx" style="color:#5f6368">No info yet</div>
+  <div style="font:500 17px Roboto;margin:28px 0 10px">Amenities</div>
+  <div class="tx" style="color:#5f6368">No info yet</div>
+ </div></div></div>
+ <div class="note" style="left:620px;top:1150px;transform:rotate(-3deg)">ok, but what do you do?</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>It's your chance to explain yourself in your own words. Fluff tells people nothing, and Google's rules say no web links in there.</div>
+  <div class="box fix"><small>Fix</small>Use the 750 characters: what you do, where, who it's for, and one real detail (colour specialists, late nights Thursday).</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 WEBSITE BUTTON -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>Your website button</div>
+ <div class="h">Tap "Website" and <em>start hunting</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div><div class="sb"><span>9:42</span><span>&#9679;&#9679;&#9679; 5G</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #eee"><div style="font:italic 600 26px Georgia;color:#4a3b52">Wren &amp; Co</div><div style="width:24px;height:16px;border-top:3px solid #4a3b52;border-bottom:3px solid #4a3b52;position:relative"></div></div>
+  <div style="position:relative;height:330px;overflow:hidden"><img src="img/seats.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(.7)">
+   <div style="position:absolute;left:0;right:0;top:110px;text-align:center;color:#fff;font:italic 500 34px/1.15 Georgia"><span data-c="#E5484D">Welcome to<br>Wren &amp; Co</span></div>
+   <div style="position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:8px"><i style="width:9px;height:9px;border-radius:5px;background:#fff"></i><i style="width:9px;height:9px;border-radius:5px;background:#ffffff88"></i><i style="width:9px;height:9px;border-radius:5px;background:#ffffff88"></i></div></div>
+  <div style="padding:22px 22px;font:400 16px/1.55 Georgia;color:#4a3b52">
+   <div style="font:600 20px Georgia;margin-bottom:10px">Our Story</div>
+   It all started in 2009 with a dream, a pair of scissors and a little shop on the corner. Over the years our family has grown...
+   <div style="margin-top:20px;font:600 20px Georgia">Our Philosophy</div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:86px;background:#f4f4f2;border-top:1px solid #e4e4e0;display:flex;justify-content:center;padding-top:14px"><span style="width:300px;height:40px;border-radius:12px;background:#e6e6e2;display:flex;align-items:center;justify-content:center;font:500 15px Inter;color:#777"><i style="filter:blur(3.5px);font-style:normal">wrenandco.com.au</i></span></div>
+ </div></div>
+ <div class="note" style="left:640px;top:1150px;transform:rotate(-3deg)">where do I book??</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>Someone tapping from Google already wants to come in. A "Welcome" page with no booking button makes them dig, and plenty won't.</div>
+  <div class="box fix"><small>Fix</small>Make sure the page they land on shows how to book straight away. If your business type offers a booking link, add that too.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 PHOTOS -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>Your photos</div>
+ <div class="h">A logo and <em>one blurry photo</em></div>
+ <div class="ph"><div class="scr" data-t="top"><div class="pp" style="padding-top:18px"><div class="nm">Wren &amp; Co Hair</div>
+  <div class="rt"><b>4.8</b> <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (37)</div>
+  <div class="tabs"><div>Overview</div><div>Reviews</div><div class="on">Photos</div><div>About</div></div>
+  <div style="font:500 15px Roboto;color:#5f6368;margin:16px 0 12px">2 photos</div>
+  <div data-c="#E5484D" style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+   <div style="height:160px;background:#4a3b52;display:flex;align-items:center;justify-content:center;font:italic 600 21px Georgia;color:#fff;border-radius:6px 0 0 6px">Wren &amp; Co</div>
+   <div style="height:160px;overflow:hidden;border-radius:0 6px 6px 0;position:relative"><img src="img/seats.jpg" style="width:100%;height:100%;object-fit:cover;filter:blur(7px) brightness(.8) saturate(.6);transform:scale(1.15)"><span style="position:absolute;left:8px;bottom:8px;font:500 12px Roboto;color:#fff;background:#0007;padding:3px 7px;border-radius:4px">4 years ago</span></div>
+  </div>
+  <div style="margin-top:22px;height:200px;border-radius:10px;border:2px dashed #dadce0;display:flex;align-items:center;justify-content:center;font:400 16px Roboto;color:#9aa0a6">No other photos</div>
+ </div></div></div>
+ <div class="note" style="left:640px;top:1150px;transform:rotate(-3deg)">are they even open?</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>People want to see the place and your work before they book. Google says an outside photo helps people recognise you when they arrive.</div>
+  <div class="box fix"><small>Fix</small>Add real photos: outside, inside, your work, the team (with their OK). Pop a few new ones up every month.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 REVIEWS -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>Your reviews</div>
+ <div class="h"><em>Silence</em> under every review</div>
+ <div class="ph"><div class="scr" data-t="top"><div class="pp" style="padding-top:18px"><div class="nm">Wren &amp; Co Hair</div>
+  <div class="rt"><b>4.8</b> <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (37)</div>
+  <div class="tabs"><div>Overview</div><div class="on">Reviews</div><div>Photos</div><div>About</div></div>
+  <div class="rv"><div class="who"><div class="av" style="background:#7b5ea7">J</div>Jess T.</div><div class="st"><i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> &middot; 2 weeks ago</div><p>Best colour I've had in years. Mia is a legend!</p></div>
+  <div class="rv" data-c="#E5484D"><div class="who"><div class="av" style="background:#c0392b">D</div>Dan R.</div><div class="st"><i>&#9733;&#9733;</i><span style="color:#dadce0">&#9733;&#9733;&#9733;</span> &middot; 1 month ago</div><p>Waited 40 minutes past my booking time. Nobody said sorry.</p></div>
+  <div class="rv" style="border:0"><div class="who"><div class="av" style="background:#2e7d6b">P</div>Priya S.</div><div class="st"><i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> &middot; 2 months ago</div><p>Lovely team, great cut, easy parking out the back.</p></div>
+ </div></div></div>
+ <div class="note" style="left:620px;top:1150px;transform:rotate(-3deg)">do they even read these?</div>
+ <div class="col">
+  <div class="box why"><small>Why it hurts</small>Google says replying shows you value feedback. A bad review with no reply reads like nobody cares, and the next customer sees it.</div>
+  <div class="box fix"><small>Fix</small>Reply to every review. Thank the happy ones, answer bad ones calmly with what you've changed. Never share private details.</div>
+ </div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div style="position:absolute;left:72px;right:72px;top:64px;height:300px;border-radius:26px;overflow:hidden"><img src="img/brushes.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div>
+ <div class="h" style="top:410px">Fix it over <em>one coffee</em></div>
+ <div style="position:absolute;left:72px;right:72px;top:500px;font:400 27px/1.4 Inter;color:#4a4362">Search your business on your phone, like a customer would. Then tick these off:</div>
+ <div style="position:absolute;left:72px;right:72px;top:600px;display:flex;flex-direction:column;gap:14px">
+  <div class="ck"><i></i><div><b>Category.</b> The most specific one that fits.</div></div>
+  <div class="ck"><i></i><div><b>Description.</b> What, where, who for. No fluff.</div></div>
+  <div class="ck"><i></i><div><b>Website button.</b> Lands where people can book.</div></div>
+  <div class="ck"><i></i><div><b>Photos.</b> Real, recent, inside and out.</div></div>
+  <div class="ck"><i></i><div><b>Reviews.</b> Every one gets a reply.</div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:1100px;font:400 30px/1.45 Inter;color:#2a2540">Save this, and send it to someone who runs a local business. Follow <b style="color:var(--ind)">@nexaweb_dev</b> for more.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('[data-t]').forEach(el=>{el.insertAdjacentHTML('afterbegin',document.getElementById(el.dataset.t).innerHTML)});
+document.querySelectorAll('[data-h]').forEach(el=>{el.insertAdjacentHTML('afterbegin',document.getElementById('head').innerHTML);
+ const k=el.querySelector('[data-k="'+el.dataset.h+'"]');if(k)k.setAttribute('data-c','#E5484D')});
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>
