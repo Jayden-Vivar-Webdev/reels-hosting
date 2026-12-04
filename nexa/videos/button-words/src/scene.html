@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#F3EEE6}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#8A7F72}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#6557E8;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:Gelasio">c</span><span style="font-family:Inter">d</span></div><div id="cap"></div><div id="tag">WEBSITE TIP · YOUR BUTTONS</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',GREY='#6A6480';
+const FOREST='#24402F',CREAM='#FBF7F0',BRASS='#C08A3E';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+// marker ring (freehand ellipse) drawn over time
+function ring(q,w,h,c=RED){const L=Math.PI*(w+h)*0.55;return `<svg width="${w+40}" height="${h+40}" style="overflow:visible"><path d="M${w*.15+20},${h*.1+22} C${w*.55},${-6} ${w+52},${h*.12} ${w+30},${h*.55+20} S${w*.5},${h+52} ${18},${h*.6+20} S${w*.3},${10} ${w*.62},${16}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${L*1.6}" stroke-dashoffset="${L*1.6*(1-ease(q))}"/></svg>`}
+// a website button
+const btn=(t,o={})=>`<div style="display:inline-block;white-space:nowrap;font:${o.w||700} ${o.fs||40}px Inter;padding:${o.pad||'26px 44px'};border-radius:${o.br||14}px;background:${o.bg||FOREST};color:${o.c||'#fff'};${o.ghost?`background:transparent;color:${o.c||FOREST};border:3px solid ${o.c||FOREST};`:''}${o.sh?'box-shadow:0 12px 28px rgba(36,64,47,.3);':''}">${t}</div>`;
+// phone shell
+function phone(inner,w=560,h=980,top=0,z=1.12){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:${NAVY};padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:${CREAM};position:relative"><div style="position:absolute;left:0;top:${-top}px;width:${(w-32)/z}px;zoom:${z}">${inner}</div><div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:${NAVY}"></div></div></div>`}
+const sitehead=`<div style="height:74px"></div><div style="background:#fff;border-bottom:1px solid #E8E1D5;padding:18px 26px;display:flex;align-items:center;gap:12px"><div style="width:44px;height:44px;border-radius:10px;background:${FOREST};color:${BRASS};font:700 28px Gelasio;display:flex;align-items:center;justify-content:center">I</div><div style="font:700 30px Gelasio;color:${FOREST}">Ironbark Kitchens</div><div style="flex:1"></div><div style="width:34px"><div style="height:4px;background:${FOREST};margin:6px 0"></div><div style="height:4px;background:${FOREST};margin:6px 0"></div><div style="height:4px;background:${FOREST};margin:6px 0"></div></div></div>`;
+const field=(lab,val)=>`<div style="margin:0 30px 20px"><div style="font:600 22px Inter;color:#6B6458;margin-bottom:8px">${lab}</div><div style="background:#fff;border:2px solid #DDD5C8;border-radius:10px;padding:16px 18px;font:400 26px Inter;color:#2E2A24;height:62px">${val}</div></div>`;
+function formsite(label,hi,rq=-1){return sitehead+`<div style="padding:34px 30px 20px"><div style="font:700 44px Gelasio;color:${FOREST};line-height:1.1">Talk to us about your kitchen</div><div style="font:400 24px Inter;color:#6B6458;margin-top:12px">Townsville and surrounds</div></div>`
+ +field('Name','Sam Taylor')+field('Phone','0412 555 019')+field('What are you after?','New kitchen, about 4 m')
+ +`<div style="margin:16px 30px 0;position:relative">${rq>=0?`<div style="position:absolute;left:-36px;top:-30px;z-index:2">${ring(rq,440,100)}</div>`:''}${btn(label,{fs:34,pad:'22px 0',bg:hi?FOREST:'#B9B3A8',sh:hi}).replace('display:inline-block','display:block;text-align:center')}</div>`}
+function heroSite(buttons){return sitehead+`<div style="height:190px;background:linear-gradient(160deg,#3E5A47,#1E3325);position:relative;overflow:hidden"><div style="position:absolute;left:40px;right:40px;bottom:0;height:90px;background:#D9CBB4;border-radius:10px 10px 0 0"></div><div style="position:absolute;left:60px;bottom:96px;width:120px;height:64px;background:#E9E1D2;border-radius:8px"></div><div style="position:absolute;right:70px;bottom:96px;width:150px;height:80px;background:#E9E1D2;border-radius:8px"></div><div style="position:absolute;left:40px;right:40px;bottom:76px;height:22px;background:#8B6B45"></div></div>
+ <div style="padding:30px 30px 0"><div style="font:700 46px Gelasio;color:${FOREST};line-height:1.1">Custom kitchens, built in Townsville.</div><div style="font:400 24px Inter;color:#6B6458;margin-top:12px">Design, build and install. Free measure and quote.</div></div><div style="padding:26px 30px 0">${buttons}</div>`}
+const loud=['BOOK NOW','CALL US','GET A QUOTE','VIEW GALLERY','SHOP'];
+const loudC=['#E5484D','#12A150','#F59E0B','#6557E8','#0EA5E9'];
+const SC=[
+ // 0 hook: form with grey Submit, marker ring
+ (p,t)=>at(p,0,phone(formsite('Submit',0,p>.32?(p-.32)/.25:-1),620,1060),540,300,{r:-1.5})
+  
+  +(p>.6?slam(p,.6,note('1 word. Big problem.',RED,46),540,1250,-3):''),
+ // 1 Submit what? to who?
+ (p,t)=>at(p,0,btn('Submit',{fs:84,pad:'44px 100px',bg:'#B9B3A8',br:24}),540,420,{r:-2})
+  +(p>.12?slam(p,.12,note('Submit what?',NAVY,60),340,800,-6):'')
+  +(p>.3?slam(p,.3,note('To who?',NAVY,60),750,980,5):'')
+  +(p>.52?slam(p,.52,note('Then what? 🤷',NAVY,60),430,1170,-3):''),
+ // 2 says what happens
+ (p,t)=>at(p,0,`<div class="h" style="font-size:86px;text-align:center;width:960px;line-height:1.05">Say what <span class="hl">happens</span></div>`,540,330)
+  +at(p,.12,btn('Get my free quote',{fs:66,pad:'40px 72px',br:22,sh:1}),540,560)
+  +(p>.3?`<div style="position:absolute;left:${640+20*Math.sin(t*5)*0}px;top:${mix(800,690,ease((p-.3)/.15))}px;font-size:110px;opacity:${clamp((p-.3)*8)};transform:scale(${p>.45&&p<.52?.88:1})">👆</div>`:'')
+  +(p>.5?at(p,.5,`<div class="card" style="width:760px;padding:34px 40px;display:flex;gap:24px;align-items:center">${tick(1)}<div><div style="font:700 40px Inter;color:${NAVY}">You'll get a free quote</div><div style="font:400 30px Inter;color:#6B6458;margin-top:6px">No guessing what happens next</div></div></div>`,540,1000,{r:-1}):''),
+ // 3 swaps 1 and 2
+ (p,t)=>{const row=(a,b,d,y)=>{const q=ease((p-d-.12)/.12);return at(p,d,`<div style="width:940px;display:flex;align-items:center;gap:22px;justify-content:center"><div style="position:relative;opacity:${1-.45*q}">${btn(a,{fs:46,bg:'#B9B3A8',pad:'28px 40px'})}<div style="position:absolute;left:-8px;top:50%;height:7px;border-radius:4px;background:${RED};width:${(q)*100+4}%"></div></div><div class="h" style="font-size:60px;color:${IND};opacity:${q}">→</div><div style="opacity:${q};transform:scale(${.8+.2*q})">${btn(b,{fs:46,pad:'28px 40px',sh:1})}</div></div>`,540,y,{r:0})};
+  return at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px">Before → <span class="hl">after</span></div>`,540,330)+row('Submit','Get my free quote',.05,620)+row('Click here','See our prices',.5,960)},
+ // 4 learn more -> see our kitchens, phone
+ (p,t)=>at(p,0,`<div style="width:860px;display:flex;align-items:center;gap:26px;justify-content:center"><div style="position:relative;opacity:${1-.45*ease((p-.12)/.12)}">${btn('Learn more',{fs:40,bg:'#B9B3A8',pad:'24px 36px'})}<div style="position:absolute;left:-8px;top:50%;height:7px;border-radius:4px;background:${RED};width:${ease((p-.12)/.12)*100+4}%"></div></div><div class="h" style="font-size:60px;color:${IND}">→</div>${btn('See our kitchens',{fs:40,pad:'24px 36px',sh:1})}</div>`,540,330)
+  +(p>.4?at(p,.4,phone(heroSite(btn('See our kitchens',{fs:32,pad:'22px 34px',sh:1})),540,900),540,470,{r:1}):''),
+ // 5 one main button
+ (p,t)=>{const fixd=p>.62;const bs=fixd?`${btn('Get my free quote',{fs:32,pad:'22px 34px',sh:1})}<div style="font:600 26px Inter;color:${FOREST};margin-top:22px;text-decoration:underline">or see our kitchens</div>`
+   :`<div style="display:flex;flex-wrap:wrap;gap:12px">${loud.map((s,k)=>`<div style="transform:rotate(${Math.sin(t*9+k)*2}deg)">${btn(s,{fs:22,pad:'14px 16px',bg:loudC[k],br:8,w:800})}</div>`).join('')}</div>`;
+  return at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px;line-height:1.05"><span class="hl">One</span> main button</div>`,540,330)
+  +at(p,.08,phone(heroSite(bs),540,900),540,450,{r:-1})
+  +(p>.3&&!fixd?slam(p,.3,stamp('TOO LOUD',RED,56),760,1310,-6):'')
+  +(fixd?slam(p,.62,stamp('CLEAR',GRN,56),780,1310,-6):'')},
+ // 6 phone scroll: button below the fold -> move it up
+ (p,t)=>{const moved=p>.62;const content=sitehead+`<div style="height:300px;background:linear-gradient(160deg,#3E5A47,#1E3325)"></div><div style="padding:30px"><div style="font:700 46px Gelasio;color:${FOREST};line-height:1.1">Custom kitchens, built in Townsville.</div>${moved?`<div style="margin-top:24px">${btn('Get my free quote',{fs:32,pad:'22px 34px',sh:1})}</div>`:''}<div style="font:400 26px Inter;color:#6B6458;margin-top:22px;line-height:1.5">Family owned since 2009. We design, build and install every kitchen ourselves, from the first measure to the last handle. Stone benchtops, soft close drawers, butler's pantries and more.</div><div style="height:420px;margin-top:24px;background:#E6DDCD;border-radius:12px"></div>${moved?'':`<div style="margin-top:30px">${btn('Get my free quote',{fs:32,pad:'22px 34px',sh:1})}</div>`}<div style="height:300px"></div></div>`;
+  const sc=moved?0:mix(0,760,eio((p-.12)/.3));
+  return at(p,0,phone(content,600,1040,sc),540,300,{r:1})
+   +(p>.42&&!moved?slam(p,.42,note('Had to scroll to find it 😩',RED,42),540,1250,-3):'')
+   +(moved?slam(p,.62,stamp('MOVE IT UP',GRN,60),540,1250,-5):'')},
+ // 7 recap
+ (p,t)=>at(p,0,`<div class="h" style="font-size:86px;text-align:center;width:960px;line-height:1.05">Tiny words. <span class="hl">Big difference.</span></div>`,540,330)
+  +at(p,.1,`<div class="card" style="width:860px;padding:44px 44px">${['Says what happens','One main button','Easy to find on a phone'].map((s,k)=>`<div style="display:flex;align-items:center;gap:22px;margin:20px 0">${tick(p>.2+k*.12)}<div class="h" style="font-size:54px;white-space:nowrap">${s}</div></div>`).join('')}</div>`,540,600,{r:-1}),
+ // 8 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:84px;text-align:center;width:960px;line-height:1.05">Still says <span style="text-decoration:line-through;text-decoration-color:${RED};text-decoration-thickness:10px">Submit</span>?</div>`,540,330)
+  +at(p,.12,btn('Get my free quote',{fs:66,pad:'40px 72px',br:22,sh:1}),540,580,{r:-2})
+  +at(p,.4,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1000),
+];
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(101,87,232,.08),transparent 70%),#F3EEE6`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>

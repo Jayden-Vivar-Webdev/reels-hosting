@@ -1,0 +1,620 @@
+[
+ [
+  {
+   "w": "Your",
+   "start": 0.3,
+   "end": 0.57
+  },
+  {
+   "w": "website",
+   "start": 0.57,
+   "end": 0.93
+  },
+  {
+   "w": "button",
+   "start": 0.93,
+   "end": 1.26
+  },
+  {
+   "w": "says",
+   "start": 1.26,
+   "end": 1.53
+  },
+  {
+   "w": "Submit?",
+   "start": 1.53,
+   "end": 1.86
+  },
+  {
+   "w": "That",
+   "start": 1.98,
+   "end": 2.25
+  },
+  {
+   "w": "one",
+   "start": 2.25,
+   "end": 2.49
+  },
+  {
+   "w": "word",
+   "start": 2.49,
+   "end": 2.76
+  },
+  {
+   "w": "could",
+   "start": 2.76,
+   "end": 3.06
+  },
+  {
+   "w": "be",
+   "start": 3.06,
+   "end": 3.27
+  },
+  {
+   "w": "costing",
+   "start": 3.27,
+   "end": 3.63
+  },
+  {
+   "w": "you",
+   "start": 3.63,
+   "end": 3.87
+  },
+  {
+   "w": "enquiries.",
+   "start": 3.87,
+   "end": 4.29
+  }
+ ],
+ [
+  {
+   "w": "Submit",
+   "start": 4.71,
+   "end": 5.04
+  },
+  {
+   "w": "what?",
+   "start": 5.04,
+   "end": 5.31
+  },
+  {
+   "w": "To",
+   "start": 5.43,
+   "end": 5.64
+  },
+  {
+   "w": "who?",
+   "start": 5.64,
+   "end": 5.88
+  },
+  {
+   "w": "Nobody",
+   "start": 6.0,
+   "end": 6.33
+  },
+  {
+   "w": "wakes",
+   "start": 6.33,
+   "end": 6.63
+  },
+  {
+   "w": "up",
+   "start": 6.63,
+   "end": 6.84
+  },
+  {
+   "w": "wanting",
+   "start": 6.84,
+   "end": 7.2
+  },
+  {
+   "w": "to",
+   "start": 7.2,
+   "end": 7.41
+  },
+  {
+   "w": "submit",
+   "start": 7.41,
+   "end": 7.74
+  },
+  {
+   "w": "anything.",
+   "start": 7.74,
+   "end": 8.13
+  }
+ ],
+ [
+  {
+   "w": "A",
+   "start": 8.55,
+   "end": 8.73
+  },
+  {
+   "w": "good",
+   "start": 8.73,
+   "end": 9.0
+  },
+  {
+   "w": "button",
+   "start": 9.0,
+   "end": 9.33
+  },
+  {
+   "w": "tells",
+   "start": 9.33,
+   "end": 9.63
+  },
+  {
+   "w": "people",
+   "start": 9.63,
+   "end": 9.96
+  },
+  {
+   "w": "what",
+   "start": 9.96,
+   "end": 10.23
+  },
+  {
+   "w": "happens",
+   "start": 10.23,
+   "end": 10.59
+  },
+  {
+   "w": "when",
+   "start": 10.59,
+   "end": 10.86
+  },
+  {
+   "w": "they",
+   "start": 10.86,
+   "end": 11.13
+  },
+  {
+   "w": "tap",
+   "start": 11.13,
+   "end": 11.37
+  },
+  {
+   "w": "it.",
+   "start": 11.37,
+   "end": 11.58
+  }
+ ],
+ [
+  {
+   "w": "So",
+   "start": 12.0,
+   "end": 12.21
+  },
+  {
+   "w": "Submit",
+   "start": 12.21,
+   "end": 12.54
+  },
+  {
+   "w": "becomes",
+   "start": 12.54,
+   "end": 12.9
+  },
+  {
+   "w": "Get",
+   "start": 12.9,
+   "end": 13.14
+  },
+  {
+   "w": "my",
+   "start": 13.14,
+   "end": 13.35
+  },
+  {
+   "w": "free",
+   "start": 13.35,
+   "end": 13.62
+  },
+  {
+   "w": "quote.",
+   "start": 13.62,
+   "end": 13.92
+  },
+  {
+   "w": "Click",
+   "start": 14.04,
+   "end": 14.34
+  },
+  {
+   "w": "here",
+   "start": 14.34,
+   "end": 14.61
+  },
+  {
+   "w": "becomes",
+   "start": 14.61,
+   "end": 14.97
+  },
+  {
+   "w": "See",
+   "start": 14.97,
+   "end": 15.21
+  },
+  {
+   "w": "our",
+   "start": 15.21,
+   "end": 15.45
+  },
+  {
+   "w": "prices.",
+   "start": 15.45,
+   "end": 15.78
+  }
+ ],
+ [
+  {
+   "w": "Learn",
+   "start": 16.2,
+   "end": 16.5
+  },
+  {
+   "w": "more",
+   "start": 16.5,
+   "end": 16.77
+  },
+  {
+   "w": "becomes",
+   "start": 16.77,
+   "end": 17.13
+  },
+  {
+   "w": "See",
+   "start": 17.13,
+   "end": 17.37
+  },
+  {
+   "w": "our",
+   "start": 17.37,
+   "end": 17.61
+  },
+  {
+   "w": "kitchens.",
+   "start": 17.61,
+   "end": 18.0
+  },
+  {
+   "w": "Now",
+   "start": 18.12,
+   "end": 18.36
+  },
+  {
+   "w": "they",
+   "start": 18.36,
+   "end": 18.63
+  },
+  {
+   "w": "know",
+   "start": 18.63,
+   "end": 18.9
+  },
+  {
+   "w": "exactly",
+   "start": 18.9,
+   "end": 19.26
+  },
+  {
+   "w": "where",
+   "start": 19.26,
+   "end": 19.56
+  },
+  {
+   "w": "they're",
+   "start": 19.56,
+   "end": 19.92
+  },
+  {
+   "w": "going.",
+   "start": 19.92,
+   "end": 20.22
+  }
+ ],
+ [
+  {
+   "w": "Next,",
+   "start": 20.64,
+   "end": 20.91
+  },
+  {
+   "w": "one",
+   "start": 21.03,
+   "end": 21.27
+  },
+  {
+   "w": "main",
+   "start": 21.27,
+   "end": 21.54
+  },
+  {
+   "w": "button",
+   "start": 21.54,
+   "end": 21.87
+  },
+  {
+   "w": "per",
+   "start": 21.87,
+   "end": 22.11
+  },
+  {
+   "w": "screen.",
+   "start": 22.11,
+   "end": 22.44
+  },
+  {
+   "w": "If",
+   "start": 22.56,
+   "end": 22.77
+  },
+  {
+   "w": "five",
+   "start": 22.77,
+   "end": 23.04
+  },
+  {
+   "w": "buttons",
+   "start": 23.04,
+   "end": 23.4
+  },
+  {
+   "w": "all",
+   "start": 23.4,
+   "end": 23.64
+  },
+  {
+   "w": "shout,",
+   "start": 23.64,
+   "end": 23.94
+  },
+  {
+   "w": "none",
+   "start": 24.06,
+   "end": 24.33
+  },
+  {
+   "w": "of",
+   "start": 24.33,
+   "end": 24.54
+  },
+  {
+   "w": "them",
+   "start": 24.54,
+   "end": 24.81
+  },
+  {
+   "w": "get",
+   "start": 24.81,
+   "end": 25.05
+  },
+  {
+   "w": "heard.",
+   "start": 25.05,
+   "end": 25.35
+  }
+ ],
+ [
+  {
+   "w": "And",
+   "start": 25.77,
+   "end": 26.01
+  },
+  {
+   "w": "check",
+   "start": 26.01,
+   "end": 26.31
+  },
+  {
+   "w": "it",
+   "start": 26.31,
+   "end": 26.52
+  },
+  {
+   "w": "on",
+   "start": 26.52,
+   "end": 26.73
+  },
+  {
+   "w": "your",
+   "start": 26.73,
+   "end": 27.0
+  },
+  {
+   "w": "phone.",
+   "start": 27.0,
+   "end": 27.3
+  },
+  {
+   "w": "If",
+   "start": 27.42,
+   "end": 27.63
+  },
+  {
+   "w": "you",
+   "start": 27.63,
+   "end": 27.87
+  },
+  {
+   "w": "have",
+   "start": 27.87,
+   "end": 28.14
+  },
+  {
+   "w": "to",
+   "start": 28.14,
+   "end": 28.35
+  },
+  {
+   "w": "scroll",
+   "start": 28.35,
+   "end": 28.68
+  },
+  {
+   "w": "to",
+   "start": 28.68,
+   "end": 28.89
+  },
+  {
+   "w": "find",
+   "start": 28.89,
+   "end": 29.16
+  },
+  {
+   "w": "it,",
+   "start": 29.16,
+   "end": 29.37
+  },
+  {
+   "w": "move",
+   "start": 29.49,
+   "end": 29.76
+  },
+  {
+   "w": "it",
+   "start": 29.76,
+   "end": 29.97
+  },
+  {
+   "w": "up.",
+   "start": 29.97,
+   "end": 30.18
+  }
+ ],
+ [
+  {
+   "w": "Tiny",
+   "start": 30.6,
+   "end": 30.87
+  },
+  {
+   "w": "words.",
+   "start": 30.87,
+   "end": 31.17
+  },
+  {
+   "w": "Big",
+   "start": 31.29,
+   "end": 31.53
+  },
+  {
+   "w": "difference.",
+   "start": 31.53,
+   "end": 31.98
+  },
+  {
+   "w": "Go",
+   "start": 32.1,
+   "end": 32.31
+  },
+  {
+   "w": "and",
+   "start": 32.31,
+   "end": 32.55
+  },
+  {
+   "w": "read",
+   "start": 32.55,
+   "end": 32.82
+  },
+  {
+   "w": "your",
+   "start": 32.82,
+   "end": 33.09
+  },
+  {
+   "w": "buttons",
+   "start": 33.09,
+   "end": 33.45
+  },
+  {
+   "w": "today.",
+   "start": 33.45,
+   "end": 33.75
+  }
+ ],
+ [
+  {
+   "w": "Follow",
+   "start": 34.17,
+   "end": 34.5
+  },
+  {
+   "w": "for",
+   "start": 34.5,
+   "end": 34.74
+  },
+  {
+   "w": "more",
+   "start": 34.74,
+   "end": 35.01
+  },
+  {
+   "w": "website",
+   "start": 35.01,
+   "end": 35.37
+  },
+  {
+   "w": "fixes",
+   "start": 35.37,
+   "end": 35.67
+  },
+  {
+   "w": "like",
+   "start": 35.67,
+   "end": 35.94
+  },
+  {
+   "w": "this,",
+   "start": 35.94,
+   "end": 36.21
+  },
+  {
+   "w": "and",
+   "start": 36.33,
+   "end": 36.57
+  },
+  {
+   "w": "send",
+   "start": 36.57,
+   "end": 36.84
+  },
+  {
+   "w": "it",
+   "start": 36.84,
+   "end": 37.05
+  },
+  {
+   "w": "to",
+   "start": 37.05,
+   "end": 37.26
+  },
+  {
+   "w": "someone",
+   "start": 37.26,
+   "end": 37.62
+  },
+  {
+   "w": "with",
+   "start": 37.62,
+   "end": 37.89
+  },
+  {
+   "w": "a",
+   "start": 37.89,
+   "end": 38.07
+  },
+  {
+   "w": "Submit",
+   "start": 38.07,
+   "end": 38.4
+  },
+  {
+   "w": "button.",
+   "start": 38.4,
+   "end": 38.73
+  }
+ ]
+]

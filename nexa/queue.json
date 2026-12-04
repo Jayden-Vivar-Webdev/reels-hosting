@@ -1231,5 +1231,22 @@
       "nexa/images/google-profile-5/06.jpg",
       "nexa/images/google-profile-5/07.jpg"
     ]
+  },
+  {
+    "slug": "button-words",
+    "format": "reel",
+    "topic": "Website tip: your buttons. 'Submit' tells people nothing (submit what, to who, then what). A button should say what happens when tapped: Submit -> Get my free quote, Click here -> See our prices, Learn more -> See our kitchens. One main button per screen (five loud buttons = none get heard). Check on a phone: if you have to scroll to find it, move it up. Made-up Ironbark Kitchens, Townsville.",
+    "hook": "Your website button says Submit? That one word could be costing you enquiries.",
+    "style": "warm sand #F3EEE6 background, indigo #6557E8 caption keywords, made-up forest-green Ironbark Kitchens site on phone mockups, freehand red marker ring, stamps",
+    "voice": "ElevenLabs Brian, eleven_v3 (NOT yet voiced)",
+    "media": [
+      "nexa/videos/button-words/button-words_preview_silent.mp4"
+    ],
+    "caption": "Your website button says \"Submit\"? Submit what, exactly? 👇\n\nA button should say what happens when you tap it. \"Get my free quote\" beats \"Submit\" every time.\n\nGo check your own buttons, then tell me in the comments what yours say. Save this for your next website update.\n\nMore simple website fixes from Nexa Web Development. Follow @nexaweb_dev\n\n#webdesign #websitetips #smallbusinessaustralia #ux #conversionrate #copywriting #smallbusinesstips #websitedesign",
+    "created": "2026-12-04 11:25 AEDT",
+    "post_on": "2026-12-04",
+    "approved": false,
+    "posted": false,
+    "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems."
   }
 ]
