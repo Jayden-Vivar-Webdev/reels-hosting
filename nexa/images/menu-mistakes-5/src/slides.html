@@ -1,0 +1,174 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--red:#E5484D;--bg:#FAF9F7;--site:#2F4A3A;--brass:#B9853A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#6d6880}
+.tag b{background:var(--navy);color:#fff;font-weight:800;padding:7px 16px;border-radius:999px;font-size:22px}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 66px/1.06 'DM Sans';letter-spacing:-.03em;color:var(--navy)}
+.h em{font-style:normal;color:var(--ind);background:linear-gradient(transparent 68%,rgba(185,166,255,.55) 68%,rgba(185,166,255,.55) 92%,transparent 92%)}
+.win{position:absolute;left:72px;right:72px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 26px 70px rgba(21,12,43,.18),0 0 0 1px rgba(21,12,43,.06);color:#2b2b2b}
+.bar{height:50px;display:flex;align-items:center;gap:12px;padding:0 22px;background:#f4f3f1;border-bottom:1px solid #e7e4df}
+.bar .d{width:11px;height:11px;border-radius:50%;background:#ff5f57;box-shadow:18px 0 0 #febc2e,36px 0 0 #28c840;margin-right:40px}
+.bar .url{flex:1;height:30px;border-radius:15px;background:#e9e7e3;display:flex;align-items:center;padding:0 16px;font:500 16px Inter;color:#8a8794}
+.bar .url i{filter:blur(4px);font-style:normal}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:24px 30px;background:#fff;border-bottom:1px solid #eee}
+.logo{font:600 30px/1 Lora;color:var(--site);letter-spacing:-.01em;white-space:nowrap}
+.logo small{display:block;font:600 12px Inter;letter-spacing:.28em;color:var(--brass);margin-top:5px}
+.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 20px;font:500 18px Inter;color:#3d3d3d}
+.btn{background:var(--site);color:#fff;font:700 18px Inter;padding:12px 20px;border-radius:6px;white-space:nowrap}
+.hero{position:relative;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,32,25,.78),rgba(20,32,25,.05) 75%);display:flex;flex-direction:column;justify-content:center;padding:0 40px}
+.hero .ov div{font:600 40px/1.1 Lora;color:#fff;max-width:520px}
+.hero .ov span{font:500 19px Inter;color:#e3ebe5;margin-top:12px}
+.box{position:absolute;border-radius:24px;padding:28px 30px;font:400 27px/1.42 Inter}
+.box small{display:block;font:700 18px Inter;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.why{background:#fff;color:#2d2840;box-shadow:0 0 0 1.5px #e4e0ea}
+.why small{color:#8a84a0}
+.fix{background:var(--ind);color:#fff}
+.fix small{color:#d9d2ff}
+.pair .why{left:72px;width:458px;top:955px;height:300px}
+.pair .fix{left:550px;width:458px;top:955px;height:300px}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.16)}
+.ft{position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;align-items:center;font:500 22px Inter;color:#8f8a9e}
+.dots{display:flex;gap:8px}.dots span{width:9px;height:9px;border-radius:5px;background:#dcd8e4}.dots span.on{width:30px;background:var(--ind)}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:8}
+.grey{color:#9a9a9a}
+</style></head><body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+ <div class="win" style="top:90px;height:560px;transform:rotate(-2deg)">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au</i></div></div>
+  <div class="hd" style="align-items:flex-start"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="max-width:640px;font-size:17px;gap:6px 16px"><span>Home</span><span>About</span><span>Our Story</span><span>Services</span><span>Solutions</span><span>Gallery</span><span>Blog</span><span>News</span><span>FAQ</span><span>Testimonials</span><span>Careers</span><span>Partners</span><span>Connect</span></div></div>
+  <div class="hero" style="height:420px"><img src="img/kitchen1.jpg" style="object-position:50% 55%"><div class="ov"><div>Kitchens built to last.</div><span>Coffs Harbour and the Mid North Coast.</span></div></div>
+ </div>
+ <div class="note" style="left:640px;top:250px;transform:rotate(-6deg)">umm... where's kitchens?</div>
+ <div class="h" style="top:740px;font-size:92px;line-height:1">Your website menu is <em>losing you jobs.</em></div>
+ <div style="position:absolute;left:72px;right:110px;top:1000px;font:400 32px/1.45 Inter;color:#4e4862">5 menu mistakes, why each one costs you, and the fix. Made-up kitchen company, real tips. Swipe &rarr;</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 2 TOO MANY -->
+<div class="s pair" id="s2">
+ <div class="tag"><b>01 / 05</b>Too many links</div>
+ <div class="h">13 links. <em>Nobody reads them.</em></div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au</i></div></div>
+  <div class="hd" style="align-items:flex-start"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="max-width:540px;font-size:17px;gap:8px 16px;margin-right:2px;margin-top:-4px;padding:8px 16px;border:4px solid #E5484D;border-radius:30px 22px 34px 26px;transform:rotate(-1.2deg)"><span>Home</span><span>About</span><span>Our Story</span><span>Services</span><span>Kitchens</span><span>Laundries</span><span>Gallery</span><span>Blog</span><span>News</span><span>FAQ</span><span>Testimonials</span><span>Careers</span><span>Contact</span></div></div>
+  <div class="hero" style="height:440px"><img src="img/kitchen1.jpg" style="object-position:50% 60%"><div class="ov"><div>Kitchens built to last.</div><span>Designed, made and installed by one local team.</span></div></div>
+ </div>
+ <div class="note" style="left:470px;top:820px;transform:rotate(-3deg)">where do I even click?</div>
+ <div class="box why"><small>Why it hurts</small>People don't read a menu, they scan it for one word. With 13 links, the one they want gets lost, and some just leave.</div>
+ <div class="box fix"><small>Fix</small>Keep the top menu to about 5 or 6 links. Move Careers, Blog and News down to the footer.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 VAGUE -->
+<div class="s pair" id="s3">
+ <div class="tag"><b>02 / 05</b>Vague labels</div>
+ <div class="h">"Solutions"? <em>Solutions to what?</em></div>
+ <div class="win" style="top:300px;height:600px">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au</i></div></div>
+  <div class="hd"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="font-size:20px;gap:30px"><span data-c="#E5484D">Solutions</span><span>Discover</span><span>Our World</span><span>Connect</span></div></div>
+  <div class="hero" style="height:460px"><img src="img/kitchen6.jpg" style="object-position:50% 45%"><div class="ov"><div>Your dream space awaits.</div><span>Crafting spaces that inspire.</span></div></div>
+ </div>
+ <div class="note" style="left:560px;top:520px;transform:rotate(4deg)">which one has kitchens?</div>
+ <div class="box why"><small>Why it hurts</small>Nobody knows what "Solutions" or "Our World" hides. So they guess, or they don't click at all.</div>
+ <div class="box fix"><small>Fix</small>Use the words your customers use. Kitchens, Laundries, Our work, Prices, Contact.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 NO BUTTON -->
+<div class="s pair" id="s4">
+ <div class="tag"><b>03 / 05</b>No quote button</div>
+ <div class="h">The most important link <em>looks like the rest</em></div>
+ <div class="win" style="top:330px;height:570px">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au/kitchens</i></div></div>
+  <div class="hd"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="font-size:20px;gap:28px"><span>Kitchens</span><span>Laundries</span><span>Our work</span><span>About</span><span class="grey" data-c="#E5484D">Contact</span></div></div>
+  <div class="hero" style="height:430px"><img src="img/kitchen4.jpg" style="object-position:50% 50%"><div class="ov"><div>Kitchen renovations, start to finish.</div><span>Design, cabinets, benchtops and install.</span></div></div>
+ </div>
+ <div class="note" style="left:600px;top:540px;transform:rotate(-4deg)">ok but how do I get a quote?</div>
+ <div class="box why"><small>Why it hurts</small>Getting a quote is why they came. If that link is small and grey like every other link, it gets missed.</div>
+ <div class="box fix"><small>Fix</small>Make the last item a coloured "Get a quote" button. On phones, add a tap to call number too.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 PHONE -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>On a phone</div>
+ <div class="h">Works with a mouse. <em>Breaks on a phone.</em></div>
+ <div style="position:absolute;left:72px;top:330px;width:420px;height:860px;border-radius:62px;background:#1b1a1f;padding:16px;box-shadow:0 30px 70px rgba(21,12,43,.25)">
+  <div style="position:relative;width:100%;height:100%;border-radius:48px;overflow:hidden;background:#fff">
+   <div style="position:absolute;left:50%;top:14px;transform:translateX(-50%);width:118px;height:34px;border-radius:20px;background:#1b1a1f;z-index:3"></div>
+   <div style="display:flex;justify-content:space-between;padding:18px 30px 0;font:600 17px Inter;color:#111"><span>9:41</span><span>&#9679;&#9679;&#9679;</span></div>
+   <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 26px 18px;border-bottom:1px solid #eee"><div class="logo" style="font-size:24px">Tallowood<small style="font-size:10px">KITCHENS</small></div>
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2F4A3A" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+   <div style="font:500 24px Inter;color:#2b2b2b">
+    <div style="padding:22px 26px;border-bottom:1px solid #f0f0f0">Home</div>
+    <div style="padding:22px 26px;border-bottom:1px solid #f0f0f0;display:flex;justify-content:space-between"><span data-c="#E5484D">Services</span><span class="grey">&#9662;</span></div>
+    <div style="padding:22px 26px;border-bottom:1px solid #f0f0f0">Gallery</div>
+    <div style="padding:22px 26px;border-bottom:1px solid #f0f0f0">About</div>
+    <div style="padding:22px 26px;border-bottom:1px solid #f0f0f0">Contact</div>
+   </div>
+   <div style="margin:26px;height:150px;border-radius:14px;overflow:hidden"><img src="img/kitchen5.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  </div>
+ </div>
+ <div class="note" style="left:120px;top:1110px;transform:rotate(-5deg);font-size:27px">tapped it. nothing opened.</div>
+ <div class="box why" style="left:530px;width:478px;top:330px;height:400px"><small>Why it hurts</small>Some dropdown menus only open when a mouse hovers over them. On a phone there's no hover, so tapping can do nothing, or skip straight past your Kitchens and Laundries pages.</div>
+ <div class="box fix" style="left:530px;width:478px;top:756px;height:330px"><small>Fix</small>Open your site on your own phone and tap every menu item. Each one should open, or take you somewhere useful.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 BURIED -->
+<div class="s pair" id="s6">
+ <div class="tag"><b>05 / 05</b>Buried pages</div>
+ <div class="h">Your main job is <em>3 clicks deep</em></div>
+ <div class="win" style="top:250px;height:650px">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au/services/renovations/interiors/kitchens</i></div></div>
+  <div class="hd"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="font-size:20px;gap:28px"><span>Home</span><span style="color:var(--site);font-weight:700">Services &#9662;</span><span>About</span><span>Contact</span></div></div>
+  <div style="display:flex;gap:0;padding:22px 30px 0;font:500 19px Inter;color:#3d3d3d">
+   <div style="width:220px;background:#fff;border:1px solid #e3e3e3;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.08)"><div style="padding:13px 16px;border-bottom:1px solid #eee">Consultations</div><div style="padding:13px 16px;background:#f2f5f3;font-weight:700">Renovations &rsaquo;</div><div style="padding:13px 16px">Maintenance</div></div>
+   <div style="width:200px;margin-top:52px;background:#fff;border:1px solid #e3e3e3;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.08)"><div style="padding:13px 16px;border-bottom:1px solid #eee">Exteriors</div><div style="padding:13px 16px;background:#f2f5f3;font-weight:700">Interiors &rsaquo;</div></div>
+   <div style="width:190px;margin-top:104px;background:#fff;border:1px solid #e3e3e3;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.08)"><div style="padding:13px 16px;border-bottom:1px solid #eee">Bathrooms</div><div style="padding:13px 16px"><span data-c="#E5484D">Kitchens</span></div><div style="padding:13px 16px;border-top:1px solid #eee">Laundries</div></div>
+  </div>
+  <div class="hero" style="position:absolute;left:0;right:0;bottom:0;height:200px"><img src="img/kitchen6.jpg" style="object-position:50% 80%;opacity:.35"></div>
+ </div>
+ <div class="note" style="left:640px;top:600px;transform:rotate(-4deg)">found it. finally.</div>
+ <div class="box why"><small>Why it hurts</small>Kitchens are what most visitors came for. Every extra hover or click is a chance for them to give up and try the next business.</div>
+ <div class="box fix"><small>Fix</small>Put your main services right in the top menu, so they're one tap away from every page.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div class="h" style="top:72px">What a <em>good menu</em> looks like</div>
+ <div class="win" style="top:230px;height:520px">
+  <div class="bar"><span class="d"></span><div class="url"><i>tallowoodkitchens.com.au</i></div></div>
+  <div class="hd"><div class="logo">Tallowood<small>KITCHENS</small></div>
+   <div class="nav" style="font-size:20px;gap:26px;align-items:center"><span>Kitchens</span><span>Laundries</span><span>Our work</span><span>Prices</span><span class="btn">Get a quote</span></div></div>
+  <div class="hero" style="height:390px"><img src="img/kitchen1.jpg" style="object-position:50% 55%"><div class="ov"><div>Kitchen renovations in Coffs Harbour.</div><span>Free measure and quote. Call 02 55<span style="filter:blur(4px)">50 4412</span></span></div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:810px;font:800 40px/1.2 'DM Sans';letter-spacing:-.02em">The 10 second menu test</div>
+ <div style="position:absolute;left:72px;right:72px;top:875px;font:400 31px/1.45 Inter;color:#3c3650">Hand your phone to a friend. Ask them to find your prices and how to get a quote. If it takes longer than 10 seconds, your menu needs work.</div>
+ <div style="position:absolute;left:72px;right:72px;top:1090px;font:400 30px/1.45 Inter;color:#4e4862">Save this for your next website update, and follow <b style="color:var(--ind)">@nexaweb_dev</b> for more fixes like this.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);});
+</script></body></html>

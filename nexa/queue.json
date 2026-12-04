@@ -1248,5 +1248,27 @@
     "approved": false,
     "posted": false,
     "status": "script+visuals ready; NOT voiced: ElevenLabs quota_exceeded (0 credits). Silent preview with estimated caption timing. capcheck 0 problems."
+  },
+  {
+    "slug": "menu-mistakes-5",
+    "format": "carousel",
+    "topic": "Your website menu is losing you jobs: 5 navigation mistakes (made-up Tallowood Kitchens, Coffs Harbour): 13 links in the top menu (keep 5 or 6, move rest to footer), vague labels like Solutions/Discover/Our World (use customers' words), quote link looks like every other link (coloured 'Get a quote' button + tap to call), hover-only dropdowns that fail on phones (test every item on your own phone), main service buried 3 clicks deep (put it in the top menu). Why it hurts + Fix per slide. CTA: 10 second menu test.",
+    "style": "new warm white #FAF9F7 look: navy DM Sans headlines with indigo key words on lavender highlighter, large realistic browser mockups of the made-up site (Lora serif logo, forest green), red marker circles + red handwritten-style notes, white 'Why it hurts' + indigo 'Fix' cards; slide 5 phone mockup with stacked cards. Varies from this morning's lavender google-profile-5 and yesterday's navy footer-check-5.",
+    "media": [
+      "nexa/images/menu-mistakes-5/01.jpg",
+      "nexa/images/menu-mistakes-5/02.jpg",
+      "nexa/images/menu-mistakes-5/03.jpg",
+      "nexa/images/menu-mistakes-5/04.jpg",
+      "nexa/images/menu-mistakes-5/05.jpg",
+      "nexa/images/menu-mistakes-5/06.jpg",
+      "nexa/images/menu-mistakes-5/07.jpg"
+    ],
+    "caption": "Your website menu might be the reason people leave before they call. 👇\n\n5 menu mistakes we see all the time, with a made-up kitchen company as the example. Number 4 only shows up on a phone.\n\nTry the 10 second test on the last slide and tell me how your site did. Save this for your next website update, and follow @nexaweb_dev for more fixes from Nexa Web Development.\n\n#webdesign #websitetips #smallbusinessaustralia #ux #websitedesign #smallbusinesstips #tradies #australianbusiness",
+    "created": "2026-12-04 13:40 AEDT",
+    "post_on": "2026-12-04",
+    "approved": false,
+    "posted": false,
+    "status": "awaiting approval",
+    "note": "1:17 pm carousel slot. Tips/opinion only, no stats or factual claims. Made-up business, ACMA fictional phone range. CC0 photos (src/img/CREDITS.md). No dashes."
   }
 ]
