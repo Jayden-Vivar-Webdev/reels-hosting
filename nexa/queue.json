@@ -1281,5 +1281,18 @@
   "approved": false,
   "posted": false,
   "note": "silent preview; ElevenLabs quota_exceeded (0 credits) 2026-12-04 5:17 pm run, needs voicing (vo_el.py, join2.py, align.py, build.py, render) before posting"
+ },
+ {
+  "slug": "internet-stories-ep18-geocities",
+  "format": "reel",
+  "post_on": "2026-12-04",
+  "posted": false,
+  "approved": false,
+  "topic": "Internet Stories ep.18: GeoCities. Free home pages (hosting explained) in themed neighbourhoods (Hollywood, SiliconValley); one of the web's most visited sites by 1999; Yahoo bought it for about $3.6B in stock (announced Jan 1999); US version closed 26 Oct 2009 with at least 38 million pages set for deletion; Archive Team volunteers copied what they could, much lost. Lesson: own your website and domain, don't only live on someone else's platform. Sources: Wikipedia GeoCities, Computer History Museum 'A Tale of Deleted Cities'.",
+  "hook": "In 1999, Yahoo paid about $3.6 billion for a website. Ten years later, it deleted it.",
+  "style": "light modern (ep17 template), generic 90s home pages drawn in code, no logos",
+  "video": "nexa/videos/internet-stories-ep18-geocities/ep18_preview_silent.mp4",
+  "status": "silent preview: script + visuals done, ElevenLabs 0 credits; needs voice (vo_el.py, join2.py, align.py, build_modern.py, render, mix.py, transcribe + synccheck) then approval",
+  "caption": "Yahoo paid about $3.6 billion for GeoCities in 1999. Ten years later it switched it off, and at least 38 million pages were set to be deleted. 💾\n\nVolunteers saved millions of them. Plenty was lost for good.\n\nIf your business only lives on someone else's platform, they decide when it ends. Own your website and your domain.\n\nDid you ever have a GeoCities page? Tell us what was on it 👇 Follow @nexaweb_dev for more Internet Stories.\n\n#internetstories #internethistory #geocities #webdesign #90sinternet #smallbusinessaustralia #websitedesign #nexawebdevelopment"
  }
 ]
