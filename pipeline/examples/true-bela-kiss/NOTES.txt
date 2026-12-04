@@ -1,0 +1,6 @@
+Béla Kiss: the Cinkota drums (Hungary, 1916). True case. bk.js inserted into scene.html before window.render. build.py tokenizer patched to accept accented letters (À-ÿ).
+SFX: hsfx.py + examples/true-israel-keyes/extra.py; python3 music_tc.py; MUSIC=0.12 python3 mix.py.
+VOICE: ElevenLabs 0 credits on 2026-12-04 3:43 pm slot (quota_exceeded) -> Kokoro am_onyx preview (vo.py, SPEED=1.25 env), pending Jayden's OK. tagged.json + gen.py/join.py ready to re-voice with eleven_v3 Jack (update join.py PA to pauses.json values).
+Sources: en.wikipedia.org/wiki/Béla_Kiss; mentalfloss.com (terrifying-story-bela-kiss-hungarys-most-murderous-bachelor).
+Confirmed in both: tinsmith in Cinkota near Budapest; marriage/newspaper ads, chose women without nearby family, took their money; sealed metal drums he said held fuel (wiki); 1914 conscripted; 1916 landlord/property owner opened 7 drums, each a woman's body preserved in alcohol; 24 bodies found (MF: 24-30); locked room with letters from 74 women; Oct 1916 traced to hospital in Serbia, fled, dead man left in his bed; 1932 NYC detective believed he saw him leaving Times Square subway; never caught.
+Left out: victims' names, strangulation/rope, "vampire" puncture-mark claims, Foreign Legion/Hoffman, janitor rumour, housekeeper.
