@@ -1294,5 +1294,28 @@
   "video": "nexa/videos/internet-stories-ep18-geocities/ep18_preview_silent.mp4",
   "status": "silent preview: script + visuals done, ElevenLabs 0 credits; needs voice (vo_el.py, join2.py, align.py, build_modern.py, render, mix.py, transcribe + synccheck) then approval",
   "caption": "Yahoo paid about $3.6 billion for GeoCities in 1999. Ten years later it switched it off, and at least 38 million pages were set to be deleted. 💾\n\nVolunteers saved millions of them. Plenty was lost for good.\n\nIf your business only lives on someone else's platform, they decide when it ends. Own your website and your domain.\n\nDid you ever have a GeoCities page? Tell us what was on it 👇 Follow @nexaweb_dev for more Internet Stories.\n\n#internetstories #internethistory #geocities #webdesign #90sinternet #smallbusinessaustralia #websitedesign #nexawebdevelopment"
+ },
+ {
+  "slug": "project-pages-5",
+  "format": "carousel",
+  "topic": "Turn finished jobs into project pages: 5 fixes (made-up Tarrawood Decks, Jan Juc). 1) photo gallery with no words -> own page per notable job with plain title ('Merbau deck with stairs in Jan Juc'); 2) 'Another happy customer!' -> 3 lines: problem, what you did, how long; 3) only the after shot -> before photo on day one from the same spot; 4) 'Price: Contact us' -> rough guide ('decks this size usually start from $15k') + size + time; 5) page just ends with 'Back to all projects' -> 'Get a quote for your deck' button + link from the Decks service page. Why it hurts + Fix per slide. CTA: good project page mockup, 'one a month = 12 pages a year'.",
+  "hook": "That deck you finished last week? It's your best marketing.",
+  "style": "navy #150C2B variant (based on footer-check-5): CC0 deck photo cover fading to navy with white check pill; realistic browser mockups of a made-up deck builder site (Poppins logo, timber brown #7a4b2a, cream page); red marker circles + red notes; translucent 'Why it hurts' + lavender 'Fix' cards. Varies from yesterday's lavender google-profile-5 and warm white menu-mistakes-5.",
+  "media": [
+   "nexa/images/project-pages-5/01.jpg",
+   "nexa/images/project-pages-5/02.jpg",
+   "nexa/images/project-pages-5/03.jpg",
+   "nexa/images/project-pages-5/04.jpg",
+   "nexa/images/project-pages-5/05.jpg",
+   "nexa/images/project-pages-5/06.jpg",
+   "nexa/images/project-pages-5/07.jpg"
+  ],
+  "caption": "That deck you finished last week is your best marketing. Most businesses just bury it in a photo gallery 👇\n\n5 ways to turn one finished job into a website page that wins the next one. Which one is your site missing? Save this for your next finished job.\n\nFollow @nexaweb_dev for more website fixes from Nexa Web Development.\n\n#webdesign #websitetips #smallbusinessaustralia #tradiesofaustralia #localseo #smallbusinesstips #deckbuilder #digitalmarketing",
+  "created": "2026-12-05 08:40 AEDT",
+  "post_on": "2026-12-05",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "8:17 am carousel slot. Tips/opinion only, no stats or factual claims. Made-up business; job details and $15k price guide illustrative. CC0 photos (src/img/CREDITS.md). No dashes."
  }
 ]
