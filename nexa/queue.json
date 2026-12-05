@@ -1385,5 +1385,28 @@
   "created": "2026-12-05 20:40 AEDT",
   "status": "silent preview: script + visuals done, capcheck 0 problems; needs voice (vo_el.py, join2.py, align.py, build_modern.py, render, mix.py with sfx), transcribe + synccheck, then approval",
   "note": "8:17 pm reel slot. Facts: Fortune/Newsweek/Yahoo (Randolph book 'That Will Never Work'), UPI/WashTimes (bankruptcy Sept 23 2010)."
+ },
+ {
+  "slug": "website-annoyances-5",
+  "format": "carousel",
+  "topic": "5 website habits customers secretly hate (made-up Paperbark Physio, Townsville): instant pop-up before they see anything (Google Search Central: avoid intrusive interstitials), chat box that pops open and pings, forced account creation to book (allow guest booking), 'prove you're human' puzzle on the contact form (use background spam protection like a honeypot field), text that slowly fades in on scroll (show key info straight away). CTA: score checklist 0 / 1-2 / 3+ and comment the number.",
+  "hook": "5 website habits customers secretly hate",
+  "style": "new flat lilac #C9BCFF look: navy DM Sans headlines with key words in navy highlight boxes (white text), tilted iPhone mockup on the left showing the made-up physio site (Lora serif logo, teal #1F6F6B), white 'Why it hurts' + navy 'Fix' cards stacked on the right, red marker circles + notes. Cover = navy with CC0 phone-in-hand photo fading to navy, lavender key words.",
+  "media": [
+   "nexa/images/website-annoyances-5/01.jpg",
+   "nexa/images/website-annoyances-5/02.jpg",
+   "nexa/images/website-annoyances-5/03.jpg",
+   "nexa/images/website-annoyances-5/04.jpg",
+   "nexa/images/website-annoyances-5/05.jpg",
+   "nexa/images/website-annoyances-5/06.jpg",
+   "nexa/images/website-annoyances-5/07.jpg"
+  ],
+  "caption": "5 website habits your customers secretly hate. They won't complain, they'll just leave 👇\n\nOpen your site on your phone and count how many yours does. Which one annoys YOU most? Comment the number, and save this for your next website update.\n\nFollow @nexaweb_dev for more no-fluff website tips from Nexa Web Development.\n\n#webdesign #websitetips #smallbusinessaustralia #smallbusinesstips #ux #userexperience #mobiledesign #websitedesign",
+  "created": "2026-12-06 08:40 AEDT",
+  "post_on": "2026-12-06",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "8:17 am carousel slot. Tips/opinion only, no stats. Fact: Google Search Central 'Avoid intrusive interstitials and dialogs'. Made-up business. CC0 photos (src/img/CREDITS.md). No dashes."
  }
 ]

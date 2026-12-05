@@ -1,0 +1,201 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#C9BCFF;--red:#E5484D;--teal:#1F6F6B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:62px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#3b2f73}
+.tag b{background:var(--navy);color:#fff;border-radius:30px;padding:7px 18px;font:800 23px 'DM Sans';letter-spacing:.02em}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 66px/1.04 'DM Sans';letter-spacing:-.035em}
+.h em{font-style:normal;color:#fff;background:var(--navy);padding:0 12px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* phone */
+.ph{position:absolute;left:66px;top:318px;width:440px;height:900px;background:#0d0a16;border-radius:62px;padding:14px;box-shadow:0 30px 60px rgba(21,12,43,.30);transform:rotate(-2deg)}
+.scr{position:relative;width:100%;height:100%;background:#fff;border-radius:50px;overflow:hidden}
+.isl{position:absolute;left:50%;top:12px;width:118px;height:34px;margin-left:-59px;background:#0d0a16;border-radius:20px;z-index:20}
+.sb{height:58px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 34px 6px;font:600 19px Inter;color:#111}
+.url{margin:6px 16px 0;height:40px;border-radius:12px;background:#eef0f3;display:flex;align-items:center;justify-content:center;gap:8px;font:400 17px Inter;color:#555}
+.url span{filter:blur(4px)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px 14px;border-bottom:1px solid #eee}
+.logo{font:700 25px 'Lora',serif;color:var(--teal);display:flex;align-items:center;gap:8px}
+.logo i{display:inline-block;width:26px;height:26px;border-radius:13px 13px 13px 2px;background:var(--teal)}
+.burger{width:28px;height:18px;border-top:3px solid #222;border-bottom:3px solid #222;position:relative}.burger:after{content:'';position:absolute;left:0;right:0;top:4.5px;border-top:3px solid #222}
+.hero{position:relative;height:270px;background:url(img/h.jpg) center/cover}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,40,38,.75),rgba(10,40,38,.1))}
+.hero div{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;color:#fff;font:700 30px/1.12 'Lora',serif}
+.pg{padding:20px 22px;font:400 18px/1.45 Inter;color:#444}
+.btn{display:inline-block;background:var(--teal);color:#fff;font:600 19px Inter;border-radius:10px;padding:13px 22px;margin-top:12px}
+.lines span{display:block;height:12px;border-radius:6px;background:#e7eaec;margin:12px 0}
+.dim{position:absolute;inset:0;background:rgba(10,10,20,.62);z-index:10}
+.modal{position:absolute;z-index:11;background:#fff;border-radius:18px;left:18px;right:18px;padding:26px 22px;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.fld{border:1.5px solid #cfd4d8;border-radius:10px;height:46px;margin-top:10px;display:flex;align-items:center;padding:0 14px;font:400 17px Inter;color:#9aa1a7}
+/* right column */
+.col{position:absolute;left:556px;right:52px;top:340px;display:flex;flex-direction:column;gap:22px}
+.c{border-radius:26px;padding:32px 32px;font:400 31px/1.38 Inter}
+.c .k{display:block;font:700 20px Inter;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.c.w{background:#fff;color:#2a2540}.c.w .k{color:#8a82aa}
+.c.f{background:var(--navy);color:#fff;font-weight:500}.c.f .k{color:var(--lav)}
+.ft{position:absolute;left:72px;right:72px;bottom:30px;display:flex;justify-content:space-between;align-items:center;font:600 23px Inter;color:#3b2f73}
+.dots{display:flex;gap:9px}.dots span{width:10px;height:10px;border-radius:5px;background:rgba(21,12,43,.25)}.dots span.on{width:34px;background:var(--navy)}
+.photo{position:absolute;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:30}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:31;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.row{display:flex;gap:22px;align-items:center;background:#fff;border-radius:20px;padding:18px 24px}
+.row b{flex:none;width:46px;height:46px;border-radius:23px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px 'DM Sans'}
+.row div{font:500 27px/1.3 Inter;color:#2a2540}
+.row div strong{font-weight:700;color:var(--navy)}
+.tick{margin-left:auto;flex:none;width:40px;height:40px;border:3px solid #b9b3cf;border-radius:10px}
+</style></head><body>
+
+<!-- 1 COVER (navy) -->
+<div class="s" id="s1" style="background:var(--navy);color:#fff">
+ <div class="photo" style="left:0;right:0;top:0;height:640px"><img src="img/a.jpg" style="object-position:50% 40%"></div>
+ <div style="position:absolute;left:0;right:0;top:300px;height:342px;background:linear-gradient(180deg,rgba(21,12,43,0),var(--navy))"></div>
+ <div class="h" style="top:600px;font-size:100px;line-height:.96;color:#fff">5 website habits customers <span style="color:var(--lav)">secretly hate</span></div>
+ <div style="position:absolute;left:72px;right:90px;top:960px;font:500 38px/1.3 'DM Sans';color:#fff">They won't complain. They'll just leave.</div>
+ <div style="position:absolute;left:72px;right:120px;top:1040px;font:400 28px/1.45 Inter;color:#cfc6f5">Count how many your site does. Made-up physio clinic, real fixes. Swipe →</div>
+ <div class="ft" style="color:#cfc6f5"><span>@nexaweb_dev</span><div class="dots"><span class="on" style="background:#fff"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span></div></div>
+</div>
+
+<!-- 2 POP-UP -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>The instant pop-up</div>
+ <div class="h">A pop-up before they've <em>seen anything</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div>
+  <div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="url">🔒 <span>paperbarkphysio.com.au</span></div>
+  <div class="nav"><div class="logo"><i></i>Paperbark Physio</div><div class="burger"></div></div>
+  <div class="hero"><div>Physio in Townsville. Back on your feet sooner.</div></div>
+  <div class="pg">Sports injuries, back pain and rehab. Same week appointments.<br><span class="btn">Book online</span></div>
+  <div class="dim"></div>
+  <div class="modal" style="top:250px"><div style="position:absolute;right:14px;top:8px;font:400 15px Inter;color:#bbb" data-c>✕</div>
+   <div style="font:700 30px/1.15 'Lora',serif;color:var(--teal)">Wait! Don't go yet!</div>
+   <div style="font:400 18px/1.45 Inter;color:#555;margin-top:10px">Join our newsletter for wellness tips and 10% off your first visit.</div>
+   <div class="fld">Your email address</div>
+   <div class="btn" style="display:block;text-align:center">Sign me up</div></div>
+ </div></div>
+ <div class="note" style="left:150px;top:1010px">I just got here</div>
+ <div class="col"><div class="c w"><span class="k">Why it hurts</span>On a phone it covers the whole screen. They came for your hours or a booking, not a newsletter. Plenty just tap back and try the next clinic.</div><div class="c f"><span class="k">Fix</span>Let them see the page first. Put offers in a small bar, or show them after a scroll. Google's own guide says to avoid pop-ups that block the page.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 CHAT -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>The chat that jumps out</div>
+ <div class="h">A chat box that <em>pings</em> in 2 seconds</div>
+ <div class="ph"><div class="scr"><div class="isl"></div>
+  <div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="url">🔒 <span>paperbarkphysio.com.au</span></div>
+  <div class="nav"><div class="logo"><i></i>Paperbark Physio</div><div class="burger"></div></div>
+  <div class="hero"><div>Physio in Townsville. Back on your feet sooner.</div></div>
+  <div class="pg">Sports injuries, back pain and rehab. Same week appointments.<br><span class="btn">Book online</span></div>
+  <div style="position:absolute;z-index:11;left:14px;right:14px;bottom:14px;height:470px;background:#fff;border-radius:22px;box-shadow:0 -10px 40px rgba(0,0,0,.28);overflow:hidden">
+   <div style="background:var(--teal);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:12px;font:600 20px Inter"><span style="width:40px;height:40px;border-radius:20px;background:#fff;color:var(--teal);display:flex;align-items:center;justify-content:center;font:700 18px Inter">P</span>Paperbark Assistant<span style="margin-left:auto;font-size:22px">✕</span></div>
+   <div style="padding:18px">
+    <div style="background:#eef3f2;border-radius:16px 16px 16px 4px;padding:14px 16px;font:400 18px/1.4 Inter;color:#333;width:85%">Hi there! 👋 I'm Penny, your virtual assistant.</div>
+    <div style="background:#eef3f2;border-radius:16px 16px 16px 4px;padding:14px 16px;font:400 18px/1.4 Inter;color:#333;width:85%;margin-top:10px">Can I ask you a few quick questions before you go?</div>
+    <div style="font:italic 400 16px Inter;color:#999;margin-top:14px">Penny is typing...</div>
+    <div class="fld" style="margin-top:22px">Type a message...</div></div></div>
+  <div style="position:absolute;z-index:12;right:24px;top:500px;width:34px;height:34px;border-radius:17px;background:var(--red);color:#fff;font:700 18px Inter;display:flex;align-items:center;justify-content:center" data-c>2</div>
+ </div></div>
+ <div class="note" style="left:110px;top:1230px">*ping* *ping*</div>
+ <div class="col"><div class="c w"><span class="k">Why it hurts</span>It covers the menu and the Book button, and the sound goes off in a quiet waiting room. People don't hunt for the tiny ✕. They close the tab.</div><div class="c f"><span class="k">Fix</span>Keep chat as a small button in the corner and let people open it when they want. No sound, no auto pop open.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 ACCOUNT -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>Forced sign up</div>
+ <div class="h">Making them <em>create an account</em> to book</div>
+ <div class="ph"><div class="scr"><div class="isl"></div>
+  <div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="url">🔒 <span>paperbarkphysio.com.au/book</span></div>
+  <div class="nav"><div class="logo"><i></i>Paperbark Physio</div><div class="burger"></div></div>
+  <div style="padding:22px">
+   <div style="font:700 28px/1.15 'Lora',serif;color:#222">Create your account</div>
+   <div style="font:400 17px/1.4 Inter;color:#777;margin-top:6px">You must have an account to book an appointment.</div>
+   <div class="fld">First name</div><div class="fld">Last name</div><div class="fld">Email</div><div class="fld">Date of birth</div>
+   <div class="fld">Password</div><div class="fld">Confirm password</div>
+   <div style="font:400 14px/1.4 Inter;color:var(--red);margin-top:10px" data-c>Password must be 12+ characters with a capital, a number and a symbol</div>
+   <div class="btn" style="display:block;text-align:center;margin-top:14px">Create account</div>
+   <div style="font:400 15px Inter;color:#888;margin-top:12px;text-align:center">Then verify your email to continue</div></div>
+ </div></div>
+ <div class="note" style="left:150px;top:1220px">I just want Tuesday at 4</div>
+ <div class="col"><div class="c w"><span class="k">Why it hurts</span>Nobody wants another password for a clinic they've never been to. The account screen is where a keen booking turns into "I'll do it later". Later rarely comes.</div><div class="c f"><span class="k">Fix</span>Let people book as a guest with name, phone and email. Offer an account after the booking, not before.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 PUZZLE -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>The "prove you're human" test</div>
+ <div class="h">A puzzle just to <em>ask a question</em></div>
+ <div class="ph"><div class="scr"><div class="isl"></div>
+  <div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="url">🔒 <span>paperbarkphysio.com.au/contact</span></div>
+  <div class="nav"><div class="logo"><i></i>Paperbark Physio</div><div class="burger"></div></div>
+  <div style="padding:22px"><div style="font:700 28px 'Lora',serif;color:#222">Contact us</div><div class="fld">Name</div><div class="fld">Phone</div><div class="fld" style="height:80px;align-items:flex-start;padding-top:12px">Do you treat knee pain?</div></div>
+  <div class="dim"></div>
+  <div class="modal" style="top:200px;padding:0;overflow:hidden">
+   <div style="background:#4a7bd0;color:#fff;padding:16px 18px;font:400 17px/1.35 Inter">Select all squares with<br><b style="font-size:24px">traffic lights</b><br>If there are none, click skip</div>
+   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:3px;background:#fff" id="grid"></div>
+   <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-top:1px solid #eee"><span style="font:400 15px Inter;color:#888">↻ 🎧 ⓘ</span><span style="background:#4a7bd0;color:#fff;font:600 16px Inter;padding:10px 18px;border-radius:4px">SKIP</span></div>
+   <div style="font:400 15px Inter;color:var(--red);padding:0 16px 14px" data-c>Please try again.</div></div>
+ </div></div>
+ <div class="note" style="left:120px;top:1225px">is the pole part of it?</div>
+ <div class="col"><div class="c w"><span class="k">Why it hurts</span>Your customer has to pass a test to ask you something. Fail it twice on a small screen and they ring the clinic down the road instead.</div><div class="c f"><span class="k">Fix</span>Use spam protection that runs in the background, like a hidden honeypot field. Many form plugins have a setting for it. Save puzzles for when spam gets bad.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 ANIMATIONS -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>Fancy scroll effects</div>
+ <div class="h">Text that <em>slowly fades in</em> as they scroll</div>
+ <div class="ph"><div class="scr"><div class="isl"></div>
+  <div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="url">🔒 <span>paperbarkphysio.com.au/prices</span></div>
+  <div class="nav"><div class="logo"><i></i>Paperbark Physio</div><div class="burger"></div></div>
+  <div style="padding:26px 22px">
+   <div style="font:700 30px 'Lora',serif;color:#222;opacity:.55;transform:translateY(8px)">Our prices</div>
+   <div style="font:400 18px/1.4 Inter;color:#444;opacity:.18;margin-top:12px;transform:translateY(20px)">Initial consult (45 min) ........ $105</div>
+   <div style="font:400 18px/1.4 Inter;color:#444;opacity:.07;margin-top:8px;transform:translateY(34px)">Follow up (30 min) ............ $85</div>
+   <div style="height:260px;margin-top:40px;border:2px dashed #e2e4e6;border-radius:14px;display:flex;align-items:center;justify-content:center" data-c><span style="font:400 17px Inter;color:#c4c8cc">&nbsp;</span></div>
+   <div style="height:120px;margin-top:20px;border:2px dashed #eef0f1;border-radius:14px"></div>
+  </div>
+  <div style="position:absolute;right:16px;top:330px;width:6px;height:120px;border-radius:3px;background:#bbb"></div>
+ </div></div>
+ <div class="note" style="left:170px;top:1215px">is it broken?</div>
+ <div class="col"><div class="c w"><span class="k">Why it hurts</span>It looks slick in the design meeting. On a phone, people scroll faster than it appears, so they see blank space and think the page is broken or still loading.</div><div class="c f"><span class="k">Fix</span>Show the important stuff straight away: what you do, prices, the Book button. Keep any animation quick and small, or skip it.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div class="h" style="top:110px;font-size:76px">What's your <em>score?</em></div>
+ <div style="position:absolute;left:72px;right:72px;top:228px;font:500 32px/1.35 'DM Sans';color:#2a2054">Open your website on your phone, like a new customer would. Tick every one it does.</div>
+ <div style="position:absolute;left:72px;right:72px;top:370px;display:flex;flex-direction:column;gap:14px">
+  <div class="row"><b>1</b><div><strong>Pop-up</strong> before the page loads</div><span class="tick"></span></div>
+  <div class="row"><b>2</b><div><strong>Chat box</strong> that opens itself</div><span class="tick"></span></div>
+  <div class="row"><b>3</b><div><strong>Account</strong> needed to book or ask</div><span class="tick"></span></div>
+  <div class="row"><b>4</b><div><strong>Puzzle</strong> on the contact form</div><span class="tick"></span></div>
+  <div class="row"><b>5</b><div><strong>Text</strong> that fades in slowly</div><span class="tick"></span></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:880px;background:var(--navy);color:#fff;border-radius:26px;padding:34px 36px;font:500 32px/1.4 'DM Sans'">0 ticks: nice work.<br>1 or 2: easy fixes this week.<br>3 or more: customers are leaving quietly.</div>
+ <div style="position:absolute;left:72px;right:72px;top:1165px;font:400 29px/1.45 Inter;color:#2a2054">Which one annoys you most? Comment the number. Follow <b style="color:var(--navy)">@nexaweb_dev</b> for more.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+// puzzle grid: simple illustrated tiles (sky, pole, light boxes)
+const g=document.getElementById('grid');
+for(let i=0;i<16;i++){const d=document.createElement('div');const col=i%4,row=Math.floor(i/4);
+ let bg=row<2?'#9fc3e6':(row==2?'#8a9aa6':'#6d7a72');
+ d.style.cssText='height:72px;background:'+bg+';position:relative';
+ if(col==1&&row>=1){d.innerHTML='<div style="position:absolute;left:44%;top:0;bottom:0;width:8px;background:#444"></div>'}
+ if(col==1&&row==0){d.innerHTML='<div style="position:absolute;left:30%;top:18px;width:26px;height:54px;background:#222;border-radius:5px"><div style="width:12px;height:12px;border-radius:6px;background:#e33;margin:6px auto 0"></div><div style="width:12px;height:12px;border-radius:6px;background:#555;margin:4px auto 0"></div><div style="width:12px;height:12px;border-radius:6px;background:#555;margin:4px auto 0"></div></div>'}
+ if(col==2&&row==0){d.innerHTML='<div style="position:absolute;left:0;top:30px;width:20px;height:8px;background:#444"></div>'}
+ if(col==3&&row==2){d.innerHTML='<div style="position:absolute;left:10px;right:6px;top:30px;height:28px;background:#c44;border-radius:8px 8px 3px 3px"></div>'}
+ g.appendChild(d);}
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col='#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+12;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',6);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);
+});
+</script></body></html>
