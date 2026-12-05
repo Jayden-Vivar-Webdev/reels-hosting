@@ -1331,5 +1331,28 @@
   "video": "nexa/videos/faq-from-emails/faq-from-emails_preview_silent.mp4",
   "status": "silent preview: script + visuals done; needs voice (vo_el.py, join2.py, align.py, build.py, render, mix, transcribe + capcheck/synccheck) then approval",
   "caption": "Answering the same 5 questions on the phone every day? Your website should be doing that for you. 📞\n\nThe 10 minute AI fix: copy your last 20 enquiry emails, take out names, numbers and addresses, and ask ChatGPT for the top 10 questions customers keep asking. Then write the answers yourself and put them right next to your booking button.\n\nWhat's the question YOU get asked most? Tell us below 👇 Save this and follow @nexaweb_dev for more website fixes from Nexa Web Development.\n\n#aiforbusiness #smallbusinessaustralia #websitetips #chatgpttips #webdesign #smallbusinesstips #tradiesofaustralia #localbusiness"
+ },
+ {
+  "slug": "google-yourself-5",
+  "format": "carousel",
+  "topic": "Google your own business: 5 searches that show what customers see (made-up Bramblewood Fencing, Port Macquarie): 1) your business name (old directory listing beats your 'Home' titled site), 2) job + town (only competitors show), 3) site:yourdomain (sample page, old 2021 special, lorem ipsum test page), 4) old phone number in quotes (directories copy old details), 5) name + reviews (unanswered Facebook complaint; Google Alerts). Why it hurts + Fix per slide; CTA checklist.",
+  "hook": "Google your own business.",
+  "style": "new white look with indigo #6557E8 cover (photo card + search bar), navy tag pills, navy headlines with indigo key words, search bar + results card mock (no Google branding, other sites blurred), red marker circles + notes, lavender-grey 'Why it hurts' + indigo 'Fix' cards. Varies from this morning's navy project-pages-5.",
+  "media": [
+   "nexa/images/google-yourself-5/01.jpg",
+   "nexa/images/google-yourself-5/02.jpg",
+   "nexa/images/google-yourself-5/03.jpg",
+   "nexa/images/google-yourself-5/04.jpg",
+   "nexa/images/google-yourself-5/05.jpg",
+   "nexa/images/google-yourself-5/06.jpg",
+   "nexa/images/google-yourself-5/07.jpg"
+  ],
+  "caption": "Google your own business tonight. What you find might explain the quiet phone 👀\n\n5 searches that show you what customers see before they call, with a made-up fencing company as the example. Number 3 finds pages you forgot existed.\n\nWhich one surprised you? Save this and run all 5 tonight. Follow @nexaweb_dev for more website fixes from Nexa Web Development.\n\n#websitetips #localseo #smallbusinessaustralia #seotips #googlebusinessprofile #smallbusinesstips #tradies #webdesign",
+  "created": "2026-12-05 13:40 AEDT",
+  "post_on": "2026-12-05",
+  "approved": false,
+  "posted": false,
+  "status": "awaiting approval",
+  "note": "1:17 pm carousel slot. Tips only, no stats. Facts: site: operator shows a sample of indexed pages (Google Search Central); Search Console URL Inspection 'Request indexing'; Google Alerts free. Made-up business; ACMA fictional 02 5550 range. CC0 photos (src/img/CREDITS.md). No dashes."
  }
 ]

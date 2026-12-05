@@ -1,0 +1,148 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ind:#6557E8;--lav:#B9A6FF;--navy:#150C2B;--bg:#FFFFFF;--red:#E5484D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#444}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--navy);margin-bottom:20px}
+.tag{position:absolute;left:72px;top:62px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#6d6880}
+.tag b{background:var(--navy);color:#fff;border-radius:30px;padding:7px 18px;font:800 23px 'DM Sans';letter-spacing:.02em}
+.h{position:absolute;left:72px;right:72px;top:118px;font:800 64px/1.05 'DM Sans';letter-spacing:-.035em}
+.h em{font-style:normal;color:var(--ind)}
+.q{position:absolute;left:72px;right:72px;height:88px;background:#fff;border-radius:44px;box-shadow:0 12px 32px rgba(30,20,70,.10),0 0 0 2px #e4e1ee;display:flex;align-items:center;padding:0 32px;gap:22px;font:500 34px Inter;color:#1d1a28}
+.q svg{flex:none}
+.q .cur{display:inline-block;width:3px;height:38px;background:var(--ind);margin-left:4px;vertical-align:-7px}
+.res{position:absolute;left:72px;right:72px;background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(30,20,70,.10),0 0 0 1px #e8e5f0;padding:8px 34px}
+.r{padding:26px 0;border-bottom:1px solid #efedf4}.r:last-child{border-bottom:none}
+.r .src{display:flex;align-items:center;gap:14px;font:500 22px Inter;color:#3c3850}
+.r .src .fv{width:34px;height:34px;border-radius:17px;background:#eceaf3;display:flex;align-items:center;justify-content:center;font:700 16px Inter;color:#5b5670;flex:none}
+.r .src small{display:block;font:400 18px Inter;color:#7a768a}
+.r .t{font:500 33px/1.25 Inter;color:#2f2aa8;margin-top:8px}
+.r .sn{font:400 24px/1.45 Inter;color:#55516a;margin-top:4px}
+.bl{filter:blur(5px)}
+.cards{position:absolute;left:56px;right:56px;top:930px;display:flex;gap:20px;height:340px}
+.c{flex:1;border-radius:26px;padding:28px 30px;font:400 27px/1.4 Inter}
+.c .k{display:block;font:700 20px Inter;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.c.w{background:#F4F2FA;color:#2a2540}.c.w .k{color:#8a82aa}
+.c.f{background:var(--ind);color:#fff;font-weight:500}.c.f .k{color:#E4DCFF}
+.ft{position:absolute;left:72px;right:72px;bottom:30px;display:flex;justify-content:space-between;align-items:center;font:500 23px Inter;color:#8f8a9e}
+.dots{display:flex;gap:9px}.dots span{width:10px;height:10px;border-radius:5px;background:#d9d4e6}.dots span.on{width:34px;background:var(--ind)}
+.photo{position:absolute;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
+[data-c]{margin:0 14px 0 6px}
+svg.sc{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:9}
+.note{position:absolute;font:800 30px/1.1 'DM Sans';color:var(--red);z-index:9;transform:rotate(-4deg);background:#fff;padding:6px 14px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.row{display:flex;gap:22px;align-items:flex-start;background:#F4F2FA;border-radius:20px;padding:18px 24px}
+.row b{flex:none;width:44px;height:44px;border-radius:22px;background:var(--ind);color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px 'DM Sans'}
+.row div{font:500 25px/1.36 Inter;color:#2a2540;padding-top:5px}
+.row div strong{font-weight:700;color:var(--navy)}
+</style></head><body>
+
+<!-- 1 COVER (indigo) -->
+<div class="s" id="s1" style="background:var(--ind);color:#fff">
+ <div class="photo" style="left:48px;right:48px;top:48px;height:560px;border-radius:32px"><img src="img/a.jpg" style="object-position:30% 50%"></div>
+ <div style="position:absolute;left:48px;right:48px;top:48px;height:560px;border-radius:32px;background:linear-gradient(180deg,rgba(21,12,43,.05),rgba(21,12,43,.45))"></div>
+ <div class="q" style="top:430px;left:110px;right:110px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>your business name<span class="cur"></span></span></div>
+ <div class="h" style="top:668px;font-size:92px;line-height:.98;color:#fff">Google your own business.</div>
+ <div style="position:absolute;left:72px;right:90px;top:890px;font:500 38px/1.3 'DM Sans';color:#fff">5 searches that show you what customers see before they call.</div>
+ <div style="position:absolute;left:72px;right:90px;top:1060px;font:400 28px/1.45 Inter;color:#E4DCFF">Takes 10 minutes. Use a private window so your own history doesn't change what you see. Made-up business, real tips. Swipe →</div>
+ <div class="ft" style="color:#E4DCFF"><span>@nexaweb_dev</span><div class="dots"><span class="on" style="background:#fff"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span><span style="background:rgba(255,255,255,.35)"></span></div></div>
+</div>
+
+<!-- 2 NAME -->
+<div class="s" id="s2">
+ <div class="tag"><b>01 / 05</b>Search your business name</div>
+ <div class="h">Are <em>you</em> the first result for <em>your own name?</em></div>
+ <div class="q" style="top:318px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>bramblewood fencing<span class="cur"></span></span></div>
+ <div class="res" style="top:440px">
+  <div class="r"><div class="src"><span class="fv">T</span><div>Trades directory<small class="bl">tradesdirectory.com.au</small></div></div><div class="t">Bramblewood Fencing, Port Macquarie</div><div class="sn">Ph (02) 5550 4417. 12 Old Mill Rd. Listed 2016.</div></div>
+  <div class="r"><div class="src"><span class="fv">B</span><div>Bramblewood Fencing<small>bramblewoodfencing.com.au</small></div></div><div class="t"><span data-c>Home</span></div><div class="sn">Welcome to our website. We are a family owned business...</div></div>
+ </div>
+ <div class="note" style="left:640px;top:830px">that's us, 2nd?</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Someone a friend referred searches your name. If an old listing with an old number comes first, they ring a dead line, or think you've closed.</div><div class="c f"><span class="k">Fix</span>Make your homepage title say your name, what you do and where. Claim your Google Business Profile so your real details show.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 3 JOB + TOWN -->
+<div class="s" id="s3">
+ <div class="tag"><b>02 / 05</b>Search the job + your town</div>
+ <div class="h">Do you show up for people who <em>don't know you yet?</em></div>
+ <div class="q" style="top:318px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>colorbond fencing port macquarie<span class="cur"></span></span></div>
+ <div class="res" style="top:440px">
+  <div class="r"><div class="src"><span class="fv">A</span><div class="bl">Another fencing company<small>anotherfencing.com.au</small></div></div><div class="t bl">Colorbond Fencing Port Macquarie | Free Quotes</div></div>
+  <div class="r"><div class="src"><span class="fv">F</span><div class="bl">Fence company two<small>fencecompanytwo.com.au</small></div></div><div class="t bl">Colorbond Fences in Port Macquarie and Wauchope</div></div>
+  <div class="r"><div class="src"><span class="fv">Q</span><div class="bl">Quotes website<small>quoteswebsite.com.au</small></div></div><div class="t bl">Top 10 fencing contractors near Port Macquarie</div></div>
+ </div>
+ <div class="note" style="left:560px;top:850px">not us, not us, not us</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>New customers don't know your name. They type the job and the town. If you only show up for your name, you only get people who already knew you.</div><div class="c f"><span class="k">Fix</span>Give each main job its own page, with the town in the heading and page title. "Colorbond fencing in Port Macquarie", not just "Services".</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 4 SITE: -->
+<div class="s" id="s4">
+ <div class="tag"><b>03 / 05</b>The site: search</div>
+ <div class="h">See the pages Google <em>has from your site</em></div>
+ <div class="q" style="top:318px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>site:bramblewoodfencing.com.au<span class="cur"></span></span></div>
+ <div class="res" style="top:440px">
+  <div class="r" style="padding:22px 0"><div class="t" style="margin-top:0"><span data-c>Sample Page</span> | Bramblewood Fencing</div><div class="sn">This is an example page. It's different from a blog post...</div></div>
+  <div class="r" style="padding:22px 0"><div class="t" style="margin-top:0"><span data-c>Winter Special 2021</span> | Bramblewood Fencing</div><div class="sn">15% off all timber fencing until 31 August 2021...</div></div>
+  <div class="r" style="padding:22px 0"><div class="t" style="margin-top:0"><span data-c>test</span> | Bramblewood Fencing</div><div class="sn">Lorem ipsum dolor sit amet, consectetur adipiscing...</div></div>
+ </div>
+ <div class="note" style="left:640px;top:862px">who made these?</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Type site: then your web address. You'll see a sample of what Google has. Old specials and test pages can come up in search and make you look careless.</div><div class="c f"><span class="k">Fix</span>Delete or redirect the junk. Main job pages missing? Check Google Search Console and ask it to index them.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+</div>
+
+<!-- 5 OLD NUMBER -->
+<div class="s" id="s5">
+ <div class="tag"><b>04 / 05</b>Search your old number</div>
+ <div class="h">Your old details are <em>still out there</em></div>
+ <div class="q" style="top:318px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>"02 5550 4417"<span class="cur"></span></span></div>
+ <div class="res" style="top:440px">
+  <div class="r" style="padding:22px 0"><div class="src"><span class="fv">T</span><div class="bl">Trades directory<small>tradesdirectory.com.au</small></div></div><div class="t">Bramblewood Fencing</div><div class="sn"><span data-c>12 Old Mill Rd</span>, Port Macquarie. (02) 5550 4417</div></div>
+  <div class="r" style="padding:22px 0"><div class="src"><span class="fv">L</span><div class="bl">Local listings site<small>locallistings.com.au</small></div></div><div class="t">Bramblewood Fencing | Fencing contractors</div><div class="sn">Open Mon to Sat. <span data-c>(02) 5550 4417</span></div></div>
+ </div>
+ <div class="note" style="left:600px;top:810px">we moved in 2022!</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>Directories copy each other, so an old number or address keeps spreading. People call a dead line, or turn up at the wrong place, and blame you.</div><div class="c f"><span class="k">Fix</span>Put your old number and address in quotes and search. Update or remove every listing you find. Then do the same with any old business name.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+</div>
+
+<!-- 6 REVIEWS -->
+<div class="s" id="s6">
+ <div class="tag"><b>05 / 05</b>Search your name + reviews</div>
+ <div class="h">Reviews live on <em>more than Google</em></div>
+ <div class="q" style="top:318px"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d6880" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span>bramblewood fencing reviews<span class="cur"></span></span></div>
+ <div class="res" style="top:440px">
+  <div class="r"><div class="src"><span class="fv">f</span><div>Facebook<small class="bl">facebook.com/bramblewoodfencing</small></div></div><div class="t">Bramblewood Fencing | Reviews</div><div class="sn"><span style="color:#E8A317">★★☆☆☆</span> "Asked for a quote 3 weeks ago and nobody got back to me..." <span data-c>0 replies</span></div></div>
+  <div class="r"><div class="src"><span class="fv">T</span><div class="bl">Trades directory<small>tradesdirectory.com.au</small></div></div><div class="t">Bramblewood Fencing reviews</div><div class="sn"><span style="color:#E8A317">★★★★★</span> 4.8 from 31 reviews</div></div>
+ </div>
+ <div class="note" style="left:640px;top:850px">nobody replied</div>
+ <div class="cards"><div class="c w"><span class="k">Why it hurts</span>People check reviews before they call, and not just on Google. A complaint with no reply sits there for years, looking like nobody cares.</div><div class="c f"><span class="k">Fix</span>Reply calmly to every review you find, even old ones. Set up a free Google Alert for your business name so new mentions come to you.</div></div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+</div>
+
+<!-- 7 CTA -->
+<div class="s" id="s7">
+ <div class="photo" style="left:40px;right:40px;top:40px;height:330px;border-radius:30px"><img src="img/c.jpg" style="object-position:50% 70%"></div>
+ <div class="h" style="top:410px;font-size:66px">Do all 5 <em>tonight</em></div>
+ <div style="position:absolute;left:72px;right:72px;top:510px;display:flex;flex-direction:column;gap:12px">
+  <div class="row"><b>1</b><div><strong>Your business name.</strong> Are you first?</div></div>
+  <div class="row"><b>2</b><div><strong>Your main job + your town.</strong> Are you on page one?</div></div>
+  <div class="row"><b>3</b><div><strong>site:yourwebsite.com.au</strong> Any junk pages?</div></div>
+  <div class="row"><b>4</b><div><strong>"Your old phone number"</strong> Any old listings?</div></div>
+  <div class="row"><b>5</b><div><strong>Your name + reviews.</strong> Anything unanswered?</div></div>
+ </div>
+ <div style="position:absolute;left:72px;right:72px;top:1040px;font:400 29px/1.45 Inter;color:#2a2540">Save this so you remember. Follow <b style="color:var(--ind)">@nexaweb_dev</b> for more website tips you can do yourself.</div>
+ <div class="ft"><span>@nexaweb_dev</span><div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+</div>
+
+<script>
+document.querySelectorAll('.s').forEach(sl=>{
+ const R=sl.getBoundingClientRect();const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sc');svg.setAttribute('width',1080);svg.setAttribute('height',1350);
+ sl.querySelectorAll('[data-c]').forEach(el=>{
+  const r=el.getBoundingClientRect();const col=el.getAttribute('data-c')||'#E5484D';
+  const cx=(r.left+r.right)/2-R.left,cy=(r.top+r.bottom)/2-R.top,rx=(r.right-r.left)/2+18,ry=(r.bottom-r.top)/2+10;
+  const d=`M${cx-rx*.2} ${cy-ry*1.05} C ${cx+rx*.7} ${cy-ry*1.15}, ${cx+rx*1.02} ${cy-ry*.5}, ${cx+rx} ${cy+ry*.1} C ${cx+rx*.95} ${cy+ry*1.0}, ${cx-rx*.4} ${cy+ry*1.1}, ${cx-rx*.95} ${cy+ry*.5} C ${cx-rx*1.08} ${cy-ry*.2}, ${cx-rx*.7} ${cy-ry*1.0}, ${cx+rx*.05} ${cy-ry*1.1}`;
+  const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',5);p.setAttribute('fill','none');p.setAttribute('stroke-linecap','round');svg.appendChild(p);
+ });sl.appendChild(svg);
+ const res=sl.querySelector('.res'),n=sl.querySelector('.note');if(res&&n){const rb=res.getBoundingClientRect();n.style.top=(rb.bottom-R.top-26)+'px';n.style.left='';n.style.right='90px';}
+});
+</script></body></html>
