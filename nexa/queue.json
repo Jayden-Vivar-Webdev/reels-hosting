@@ -1317,5 +1317,19 @@
   "posted": false,
   "status": "awaiting approval",
   "note": "8:17 am carousel slot. Tips/opinion only, no stats or factual claims. Made-up business; job details and $15k price guide illustrative. CC0 photos (src/img/CREDITS.md). No dashes."
+ },
+ {
+  "slug": "faq-from-emails",
+  "format": "reel",
+  "posted": false,
+  "approved": false,
+  "post_on": "2026-12-05",
+  "hook": "You answer the same five questions on the phone every single day. Your website should be answering them.",
+  "topic": "AI for business tip: turn repeat phone questions into website answers. Made-up Driftwood Carpet Care, Port Stephens (move the furniture? how long to dry? pet stains?). Copy last 20 enquiry emails, remove names/phone numbers/addresses, paste into ChatGPT and ask for the top 10 questions; write the answers yourself (don't let AI invent prices or promises, e.g. 'guaranteed dry in 30 minutes'); put answers next to the booking button, not on a page nobody opens.",
+  "style": "new cool light grey-blue #EDF1F6 background (varies from warm sand button-words), indigo caption keywords, made-up teal Driftwood site on phone mockups, inbox/AI-chat/redaction cards, red + green stamps",
+  "voice": "ElevenLabs Brian, eleven_v3 (NOT yet voiced: ElevenLabs account has 0 credits)",
+  "video": "nexa/videos/faq-from-emails/faq-from-emails_preview_silent.mp4",
+  "status": "silent preview: script + visuals done; needs voice (vo_el.py, join2.py, align.py, build.py, render, mix, transcribe + capcheck/synccheck) then approval",
+  "caption": "Answering the same 5 questions on the phone every day? Your website should be doing that for you. 📞\n\nThe 10 minute AI fix: copy your last 20 enquiry emails, take out names, numbers and addresses, and ask ChatGPT for the top 10 questions customers keep asking. Then write the answers yourself and put them right next to your booking button.\n\nWhat's the question YOU get asked most? Tell us below 👇 Save this and follow @nexaweb_dev for more website fixes from Nexa Web Development.\n\n#aiforbusiness #smallbusinessaustralia #websitetips #chatgpttips #webdesign #smallbusinesstips #tradiesofaustralia #localbusiness"
  }
 ]
