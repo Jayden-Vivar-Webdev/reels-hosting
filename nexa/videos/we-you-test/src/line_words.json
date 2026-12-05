@@ -1,0 +1,744 @@
+[
+ [
+  {
+   "w": "Count",
+   "start": 0.3,
+   "end": 0.6
+  },
+  {
+   "w": "how",
+   "start": 0.6,
+   "end": 0.84
+  },
+  {
+   "w": "many",
+   "start": 0.84,
+   "end": 1.11
+  },
+  {
+   "w": "times",
+   "start": 1.11,
+   "end": 1.41
+  },
+  {
+   "w": "your",
+   "start": 1.41,
+   "end": 1.68
+  },
+  {
+   "w": "homepage",
+   "start": 1.68,
+   "end": 2.07
+  },
+  {
+   "w": "says",
+   "start": 2.07,
+   "end": 2.34
+  },
+  {
+   "w": "we.",
+   "start": 2.34,
+   "end": 2.55
+  },
+  {
+   "w": "Go",
+   "start": 2.67,
+   "end": 2.88
+  },
+  {
+   "w": "on,",
+   "start": 2.88,
+   "end": 3.09
+  },
+  {
+   "w": "I'll",
+   "start": 3.21,
+   "end": 3.48
+  },
+  {
+   "w": "wait.",
+   "start": 3.48,
+   "end": 3.75
+  }
+ ],
+ [
+  {
+   "w": "Here's",
+   "start": 4.17,
+   "end": 4.5
+  },
+  {
+   "w": "Corella",
+   "start": 4.5,
+   "end": 4.86
+  },
+  {
+   "w": "Landscapes,",
+   "start": 4.86,
+   "end": 5.31
+  },
+  {
+   "w": "a",
+   "start": 5.43,
+   "end": 5.61
+  },
+  {
+   "w": "made-up",
+   "start": 5.61,
+   "end": 5.97
+  },
+  {
+   "w": "landscaper",
+   "start": 5.97,
+   "end": 6.42
+  },
+  {
+   "w": "in",
+   "start": 6.42,
+   "end": 6.63
+  },
+  {
+   "w": "Toowoomba.",
+   "start": 6.63,
+   "end": 7.05
+  }
+ ],
+ [
+  {
+   "w": "We",
+   "start": 7.47,
+   "end": 7.68
+  },
+  {
+   "w": "are",
+   "start": 7.68,
+   "end": 7.92
+  },
+  {
+   "w": "passionate",
+   "start": 7.92,
+   "end": 8.37
+  },
+  {
+   "w": "about",
+   "start": 8.37,
+   "end": 8.67
+  },
+  {
+   "w": "gardens.",
+   "start": 8.67,
+   "end": 9.03
+  },
+  {
+   "w": "We",
+   "start": 9.15,
+   "end": 9.36
+  },
+  {
+   "w": "have",
+   "start": 9.36,
+   "end": 9.63
+  },
+  {
+   "w": "twenty",
+   "start": 9.63,
+   "end": 9.96
+  },
+  {
+   "w": "years",
+   "start": 9.96,
+   "end": 10.26
+  },
+  {
+   "w": "of",
+   "start": 10.26,
+   "end": 10.47
+  },
+  {
+   "w": "experience.",
+   "start": 10.47,
+   "end": 10.92
+  },
+  {
+   "w": "Our",
+   "start": 11.04,
+   "end": 11.28
+  },
+  {
+   "w": "team,",
+   "start": 11.28,
+   "end": 11.55
+  },
+  {
+   "w": "our",
+   "start": 11.67,
+   "end": 11.91
+  },
+  {
+   "w": "values,",
+   "start": 11.91,
+   "end": 12.24
+  },
+  {
+   "w": "our",
+   "start": 12.36,
+   "end": 12.6
+  },
+  {
+   "w": "mission.",
+   "start": 12.6,
+   "end": 12.96
+  }
+ ],
+ [
+  {
+   "w": "That's",
+   "start": 13.38,
+   "end": 13.71
+  },
+  {
+   "w": "five",
+   "start": 13.71,
+   "end": 13.98
+  },
+  {
+   "w": "mentions",
+   "start": 13.98,
+   "end": 14.37
+  },
+  {
+   "w": "of",
+   "start": 14.37,
+   "end": 14.58
+  },
+  {
+   "w": "us,",
+   "start": 14.58,
+   "end": 14.79
+  },
+  {
+   "w": "and",
+   "start": 14.91,
+   "end": 15.15
+  },
+  {
+   "w": "not",
+   "start": 15.15,
+   "end": 15.39
+  },
+  {
+   "w": "one",
+   "start": 15.39,
+   "end": 15.63
+  },
+  {
+   "w": "word",
+   "start": 15.63,
+   "end": 15.9
+  },
+  {
+   "w": "about",
+   "start": 15.9,
+   "end": 16.2
+  },
+  {
+   "w": "the",
+   "start": 16.2,
+   "end": 16.44
+  },
+  {
+   "w": "customer.",
+   "start": 16.44,
+   "end": 16.83
+  }
+ ],
+ [
+  {
+   "w": "But",
+   "start": 17.25,
+   "end": 17.49
+  },
+  {
+   "w": "someone",
+   "start": 17.49,
+   "end": 17.85
+  },
+  {
+   "w": "landing",
+   "start": 17.85,
+   "end": 18.21
+  },
+  {
+   "w": "on",
+   "start": 18.21,
+   "end": 18.42
+  },
+  {
+   "w": "your",
+   "start": 18.42,
+   "end": 18.69
+  },
+  {
+   "w": "site",
+   "start": 18.69,
+   "end": 18.96
+  },
+  {
+   "w": "doesn't",
+   "start": 18.96,
+   "end": 19.32
+  },
+  {
+   "w": "care",
+   "start": 19.32,
+   "end": 19.59
+  },
+  {
+   "w": "about",
+   "start": 19.59,
+   "end": 19.89
+  },
+  {
+   "w": "your",
+   "start": 19.89,
+   "end": 20.16
+  },
+  {
+   "w": "mission",
+   "start": 20.16,
+   "end": 20.52
+  },
+  {
+   "w": "yet.",
+   "start": 20.52,
+   "end": 20.76
+  },
+  {
+   "w": "They",
+   "start": 20.88,
+   "end": 21.15
+  },
+  {
+   "w": "want",
+   "start": 21.15,
+   "end": 21.42
+  },
+  {
+   "w": "to",
+   "start": 21.42,
+   "end": 21.63
+  },
+  {
+   "w": "know,",
+   "start": 21.63,
+   "end": 21.9
+  },
+  {
+   "w": "can",
+   "start": 22.02,
+   "end": 22.26
+  },
+  {
+   "w": "you",
+   "start": 22.26,
+   "end": 22.5
+  },
+  {
+   "w": "fix",
+   "start": 22.5,
+   "end": 22.74
+  },
+  {
+   "w": "my",
+   "start": 22.74,
+   "end": 22.95
+  },
+  {
+   "w": "backyard?",
+   "start": 22.95,
+   "end": 23.34
+  }
+ ],
+ [
+  {
+   "w": "So",
+   "start": 23.76,
+   "end": 23.97
+  },
+  {
+   "w": "flip",
+   "start": 23.97,
+   "end": 24.24
+  },
+  {
+   "w": "it.",
+   "start": 24.24,
+   "end": 24.45
+  },
+  {
+   "w": "Turn",
+   "start": 24.57,
+   "end": 24.84
+  },
+  {
+   "w": "every",
+   "start": 24.84,
+   "end": 25.14
+  },
+  {
+   "w": "we",
+   "start": 25.14,
+   "end": 25.35
+  },
+  {
+   "w": "line",
+   "start": 25.35,
+   "end": 25.62
+  },
+  {
+   "w": "into",
+   "start": 25.62,
+   "end": 25.89
+  },
+  {
+   "w": "a",
+   "start": 25.89,
+   "end": 26.07
+  },
+  {
+   "w": "you",
+   "start": 26.07,
+   "end": 26.31
+  },
+  {
+   "w": "line.",
+   "start": 26.31,
+   "end": 26.58
+  }
+ ],
+ [
+  {
+   "w": "We",
+   "start": 27.0,
+   "end": 27.21
+  },
+  {
+   "w": "are",
+   "start": 27.21,
+   "end": 27.45
+  },
+  {
+   "w": "passionate",
+   "start": 27.45,
+   "end": 27.9
+  },
+  {
+   "w": "about",
+   "start": 27.9,
+   "end": 28.2
+  },
+  {
+   "w": "gardens,",
+   "start": 28.2,
+   "end": 28.56
+  },
+  {
+   "w": "becomes,",
+   "start": 28.68,
+   "end": 29.04
+  },
+  {
+   "w": "a",
+   "start": 29.16,
+   "end": 29.34
+  },
+  {
+   "w": "backyard",
+   "start": 29.34,
+   "end": 29.73
+  },
+  {
+   "w": "you'll",
+   "start": 29.73,
+   "end": 30.06
+  },
+  {
+   "w": "actually",
+   "start": 30.06,
+   "end": 30.45
+  },
+  {
+   "w": "use.",
+   "start": 30.45,
+   "end": 30.69
+  }
+ ],
+ [
+  {
+   "w": "We",
+   "start": 31.11,
+   "end": 31.32
+  },
+  {
+   "w": "have",
+   "start": 31.32,
+   "end": 31.59
+  },
+  {
+   "w": "twenty",
+   "start": 31.59,
+   "end": 31.92
+  },
+  {
+   "w": "years",
+   "start": 31.92,
+   "end": 32.22
+  },
+  {
+   "w": "of",
+   "start": 32.22,
+   "end": 32.43
+  },
+  {
+   "w": "experience,",
+   "start": 32.43,
+   "end": 32.88
+  },
+  {
+   "w": "becomes,",
+   "start": 33.0,
+   "end": 33.36
+  },
+  {
+   "w": "photos",
+   "start": 33.48,
+   "end": 33.81
+  },
+  {
+   "w": "of",
+   "start": 33.81,
+   "end": 34.02
+  },
+  {
+   "w": "real",
+   "start": 34.02,
+   "end": 34.29
+  },
+  {
+   "w": "Toowoomba",
+   "start": 34.29,
+   "end": 34.71
+  },
+  {
+   "w": "gardens,",
+   "start": 34.71,
+   "end": 35.07
+  },
+  {
+   "w": "before",
+   "start": 35.19,
+   "end": 35.52
+  },
+  {
+   "w": "and",
+   "start": 35.52,
+   "end": 35.76
+  },
+  {
+   "w": "after.",
+   "start": 35.76,
+   "end": 36.06
+  }
+ ],
+ [
+  {
+   "w": "Keep",
+   "start": 36.48,
+   "end": 36.75
+  },
+  {
+   "w": "we",
+   "start": 36.75,
+   "end": 36.96
+  },
+  {
+   "w": "for",
+   "start": 36.96,
+   "end": 37.2
+  },
+  {
+   "w": "the",
+   "start": 37.2,
+   "end": 37.44
+  },
+  {
+   "w": "proof.",
+   "start": 37.44,
+   "end": 37.74
+  },
+  {
+   "w": "Use",
+   "start": 37.86,
+   "end": 38.1
+  },
+  {
+   "w": "you",
+   "start": 38.1,
+   "end": 38.34
+  },
+  {
+   "w": "for",
+   "start": 38.34,
+   "end": 38.58
+  },
+  {
+   "w": "everything",
+   "start": 38.58,
+   "end": 39.03
+  },
+  {
+   "w": "else.",
+   "start": 39.03,
+   "end": 39.3
+  }
+ ],
+ [
+  {
+   "w": "Tonight,",
+   "start": 39.72,
+   "end": 40.08
+  },
+  {
+   "w": "count",
+   "start": 40.2,
+   "end": 40.5
+  },
+  {
+   "w": "every",
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "w": "we",
+   "start": 40.8,
+   "end": 41.01
+  },
+  {
+   "w": "on",
+   "start": 41.01,
+   "end": 41.22
+  },
+  {
+   "w": "your",
+   "start": 41.22,
+   "end": 41.49
+  },
+  {
+   "w": "homepage.",
+   "start": 41.49,
+   "end": 41.88
+  },
+  {
+   "w": "Then",
+   "start": 42.0,
+   "end": 42.27
+  },
+  {
+   "w": "count",
+   "start": 42.27,
+   "end": 42.57
+  },
+  {
+   "w": "every",
+   "start": 42.57,
+   "end": 42.87
+  },
+  {
+   "w": "you.",
+   "start": 42.87,
+   "end": 43.11
+  },
+  {
+   "w": "If",
+   "start": 43.23,
+   "end": 43.44
+  },
+  {
+   "w": "we",
+   "start": 43.44,
+   "end": 43.65
+  },
+  {
+   "w": "wins,",
+   "start": 43.65,
+   "end": 43.92
+  },
+  {
+   "w": "rewrite",
+   "start": 44.04,
+   "end": 44.4
+  },
+  {
+   "w": "the",
+   "start": 44.4,
+   "end": 44.64
+  },
+  {
+   "w": "top.",
+   "start": 44.64,
+   "end": 44.88
+  }
+ ],
+ [
+  {
+   "w": "Follow",
+   "start": 45.3,
+   "end": 45.63
+  },
+  {
+   "w": "for",
+   "start": 45.63,
+   "end": 45.87
+  },
+  {
+   "w": "more",
+   "start": 45.87,
+   "end": 46.14
+  },
+  {
+   "w": "website",
+   "start": 46.14,
+   "end": 46.5
+  },
+  {
+   "w": "fixes",
+   "start": 46.5,
+   "end": 46.8
+  },
+  {
+   "w": "your",
+   "start": 46.8,
+   "end": 47.07
+  },
+  {
+   "w": "customers",
+   "start": 47.07,
+   "end": 47.49
+  },
+  {
+   "w": "will",
+   "start": 47.49,
+   "end": 47.76
+  },
+  {
+   "w": "actually",
+   "start": 47.76,
+   "end": 48.15
+  },
+  {
+   "w": "notice.",
+   "start": 48.15,
+   "end": 48.48
+  }
+ ]
+]

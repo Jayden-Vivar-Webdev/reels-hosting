@@ -1354,5 +1354,20 @@
   "posted": false,
   "status": "awaiting approval",
   "note": "1:17 pm carousel slot. Tips only, no stats. Facts: site: operator shows a sample of indexed pages (Google Search Central); Search Console URL Inspection 'Request indexing'; Google Alerts free. Made-up business; ACMA fictional 02 5550 range. CC0 photos (src/img/CREDITS.md). No dashes."
+ },
+ {
+  "slug": "we-you-test",
+  "format": "reel",
+  "posted": false,
+  "approved": false,
+  "post_on": "2026-12-05",
+  "hook": "Count how many times your homepage says we.",
+  "topic": "Website copy tip: the we test. Made-up Corella Landscapes, Toowoomba homepage ('We are passionate about gardens. We have twenty years of experience. Our team, our values, our mission.'): 5 mentions of us, 0 about the customer, who just wants to know 'can you fix my backyard?'. Flip we lines into you lines ('a backyard you'll actually use'; experience claim -> real before/after photos). Keep 'we' for proof, 'you' for everything else. Homework: count we vs you, if we wins rewrite the top. Tips/opinion only, no stats.",
+  "style": "new pale sage #EEF2EC background (varies from sand button-words / grey-blue faq-from-emails), indigo caption keywords, made-up forest green Corella site with Gelasio serif, red marker rings with numbered counts, flip card we->you, before/after cards",
+  "voice": "ElevenLabs Brian, eleven_v3 (NOT yet voiced: ElevenLabs 0 credits)",
+  "video": "nexa/videos/we-you-test/we-you-test_preview_silent.mp4",
+  "caption": "Count how many times your homepage says \"we\". Go on, we'll wait. 👀\n\nMost small business homepages talk about themselves: our team, our values, our mission. Your customer just wants to know if you can fix their problem.\n\nFlip every \"we\" line into a \"you\" line. Keep \"we\" for the proof (real photos, real jobs). Use \"you\" for everything else.\n\nWhat's your count? Drop it below 👇 Save this for your next website update and follow for more fixes.\n\nMade by Nexa Web Development.\n\n#websitetips #webdesign #copywriting #smallbusinessaustralia #websitecopy #tradiebusiness #smallbusinesstips #marketingtips",
+  "created": "2026-12-05 17:40 AEDT",
+  "status": "silent preview: script + visuals done, capcheck 0 problems; needs voice (vo_el.py, join2.py, align.py, build.py, render, mix, transcribe + synccheck) then approval"
  }
 ]

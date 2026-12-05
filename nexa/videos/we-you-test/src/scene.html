@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#EEF2EC}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#7A8577}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#6557E8;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:Gelasio">c</span><span style="font-family:Inter">d</span></div><div id="cap"></div><div id="tag">WEBSITE TIP · THE WE TEST</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',GREY='#6A6480';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+// marker ring (freehand ellipse) drawn over time
+function ring(q,w,h,c=RED){const L=Math.PI*(w+h)*0.55;return `<svg width="${w+40}" height="${h+40}" style="overflow:visible"><path d="M${w*.15+20},${h*.1+22} C${w*.55},${-6} ${w+52},${h*.12} ${w+30},${h*.55+20} S${w*.5},${h+52} ${18},${h*.6+20} S${w*.3},${10} ${w*.62},${16}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${L*1.6}" stroke-dashoffset="${L*1.6*(1-ease(q))}"/></svg>`}
+
+const GRNK='#2F5D3A',TERRA='#C8643B',PAPER='#FFFDF8';
+function phone(inner,w=560,h=980,top=0,z=1.12,dark=0){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:${NAVY};padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:${PAPER};position:relative"><div style="position:absolute;left:0;top:${-top}px;width:${(w-32)/z}px;zoom:${z}">${inner}</div>${dark?`<div style="position:absolute;inset:0;background:rgba(10,8,30,${dark})"></div>`:''}<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:${NAVY}"></div></div></div>`}
+const chead=`<div style="height:74px"></div><div style="background:#fff;border-bottom:1px solid #E3E6DF;padding:18px 26px;display:flex;align-items:center;gap:12px"><svg width="46" height="46" viewBox="0 0 46 46"><rect width="46" height="46" rx="12" fill="${GRNK}"/><path d="M23 10c8 6 9 16 0 26c-9-10-8-20 0-26z" fill="#BFD8A6"/><path d="M23 14v22" stroke="${GRNK}" stroke-width="2"/></svg><div style="font:700 30px Gelasio;color:${GRNK}">Corella Landscapes</div><div style="flex:1"></div><div style="width:34px"><div style="height:4px;background:${GRNK};margin:6px 0"></div><div style="height:4px;background:${GRNK};margin:6px 0"></div><div style="height:4px;background:${GRNK};margin:6px 0"></div></div></div>`;
+const garden=(h=230,lush=1)=>`<div style="height:${h}px;position:relative;overflow:hidden;background:linear-gradient(180deg,${lush?'#BFE0F0':'#D9D4C8'} 0 45%,${lush?'#7DB36A':'#B5A78A'} 45%)"><div style="position:absolute;left:-40px;bottom:${h*.32}px;width:${h*.9}px;height:${h*.5}px;border-radius:50%;background:${lush?'#4E8C45':'#9C8F70'}"></div><div style="position:absolute;right:-30px;bottom:${h*.28}px;width:${h*.8}px;height:${h*.6}px;border-radius:50%;background:${lush?'#3F7A3B':'#8E8166'}"></div><div style="position:absolute;left:35%;bottom:0;width:30%;height:${h*.42}px;background:${lush?'#D9C9A3':'#A8987A'};clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)"></div>${lush?`<div style="position:absolute;left:18%;bottom:${h*.1}px;width:22px;height:22px;border-radius:50%;background:#F2B6C6"></div><div style="position:absolute;left:72%;bottom:${h*.14}px;width:20px;height:20px;border-radius:50%;background:#F7D36B"></div>`:''}</div>`;
+const mark=(w,on,n)=>{const W=w.replace(/[^A-Za-z]/g,'');return `<span style="position:relative;display:inline-block">${w}${on?`<span style="position:absolute;left:-10px;top:-6px;right:-10px;bottom:-6px;border:5px solid ${RED};border-radius:50%;transform:rotate(-4deg)"></span><span style="position:absolute;right:-18px;top:-26px;font:800 22px Inter;color:#fff;background:${RED};border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center">${n}</span>`:''}</span>`};
+const WORDS=[['We',1],['are passionate about gardens.',0],['We',1],['have twenty years of experience.',0],['Our',1],['team.',0],['Our',1],['values.',0],['Our',1],['mission.',0]];
+const corella=(k=-1)=>{let n=0;const body=WORDS.map(([w,isWe])=>{if(isWe){n++;return mark(w,n<=k,n)}return w}).join(' ');
+ return chead+garden(230)+`<div style="padding:30px 30px 0"><div style="font:700 26px Inter;color:${TERRA};letter-spacing:2px">WELCOME</div><div style="font:700 30px/1.55 Gelasio;color:#2B2B2B;margin-top:14px">${body}</div></div><div style="padding:26px 30px"><div style="display:inline-block;font:700 28px Inter;padding:20px 32px;border-radius:12px;background:${GRNK};color:#fff">About us</div></div>`};
+const para=(k,w=900)=>{let n=0;const body=WORDS.map(([x,isWe])=>{if(isWe){n++;return mark(x,n<=k,n)}return x}).join(' ');return `<div class="card" style="width:${w}px;padding:44px 50px;background:${PAPER}"><div style="font:700 26px Inter;color:${TERRA};letter-spacing:2px">CORELLA LANDSCAPES · HOMEPAGE</div><div style="font:700 50px/1.6 Gelasio;color:#2B2B2B;margin-top:18px">${body}</div></div>`};
+const counter=(lab,n,c=RED)=>`<div class="card" style="padding:22px 36px;display:flex;align-items:center;gap:24px"><div class="lab" style="color:${GREY}">${lab}</div><div class="h" style="font-size:96px;color:${c};min-width:70px;text-align:center">${n}</div></div>`;
+const strike=(t,q)=>`<div class="card" style="width:880px;padding:30px 40px;background:#F6F4F1"><div class="lab">BEFORE</div><div style="position:relative;display:inline-block;margin-top:12px;font:700 46px/1.2 Gelasio;color:#7C776E">${t}<div style="position:absolute;left:-6px;top:52%;height:7px;border-radius:4px;background:${RED};width:${clamp(q)*104}%"></div></div></div>`;
+const after=(html)=>`<div class="card" style="width:880px;padding:30px 40px;box-shadow:0 0 0 5px ${GRN},0 24px 60px rgba(21,12,43,.12)"><div class="lab" style="color:${GRN}">AFTER</div><div style="margin-top:12px">${html}</div></div>`;
+const tile=(lab,lush)=>`<div style="width:370px;border-radius:20px;overflow:hidden;position:relative">${garden(240,lush)}<div style="position:absolute;left:16px;top:16px;font:800 24px Inter;padding:8px 16px;border-radius:999px;background:${lush?GRN:NAVY};color:#fff">${lab}</div></div>`;
+const pill=(a,b,c)=>`<div style="display:flex;align-items:center;gap:26px"><div class="h" style="font-size:84px;padding:14px 40px;border-radius:24px;background:${c};color:#fff">${a}</div><div class="h" style="font-size:56px">→</div><div class="h" style="font-size:56px;white-space:nowrap">${b}</div></div>`;
+const tally=(n,c)=>`<div style="display:flex;gap:14px">${Array.from({length:n},(_,i)=>`<div style="width:14px;height:86px;border-radius:7px;background:${c};transform:rotate(${i%2?4:-3}deg)"></div>`).join('')}</div>`;
+const SC=[
+ // 0 hook
+ (p,t)=>at(p,0,`<div class="h" style="font-size:86px;text-align:center;width:940px;line-height:1.04">How many times does your homepage say <span class="hl">"we"</span>?</div>`,540,300)
+  +at(p,.2,`<div style="transform:scale(${1+.05*Math.sin(t*6)})">${counter('WE COUNT','?')}</div>`,540,700,{r:-2})
+  +(p>.65?slam(p,.65,note("Go on. I'll wait ⏳",IND,50),540,1100,-3):''),
+ // 1 corella
+ (p,t)=>at(p,0,phone(corella(),600,1040),540,280,{r:-1.5})
+  +(p>.3?slam(p,.3,note('Made-up business',GREY,36),820,1220,5):''),
+ // 2 circle each we
+ (p,t)=>{const k=Math.floor(clamp(p/.85)*5.99);return at(p,0,para(k),540,300,{r:-1})
+  +at(p,.05,counter('US',Math.min(5,k)),540,1010,{r:2})},
+ // 3 five vs zero
+ (p,t)=>at(p,0,`<div style="display:flex;gap:40px">${counter('US',5)}${counter('YOU',0,GREY)}</div>`,540,290,{r:-1})
+  +at(p,.2,`<div style="transform:scale(.82);transform-origin:top center">${para(5)}</div>`,540,500)
+  +(p>.6?slam(p,.6,stamp('ALL ABOUT US',RED,66),540,1140,-6):''),
+ // 4 customer just wants backyard fixed
+ (p,t)=>at(p,0,`<div class="card" style="width:820px;padding:30px 40px;opacity:${1-.6*clamp((p-.35)*4)}"><div class="lab">YOUR MISSION</div><div style="font:700 40px Gelasio;color:#7C776E;margin-top:10px">"To deliver excellence in every outdoor space."</div></div>`,540,290,{r:-1})
+  +at(p,.3,`<div style="width:820px;border-radius:30px;overflow:hidden;box-shadow:0 24px 60px rgba(21,12,43,.16)">${garden(380,0)}</div>`,540,620,{r:1})
+  +(p>.55?slam(p,.55,`<div class="card" style="padding:28px 40px;border-radius:40px 40px 40px 8px"><div class="h" style="font-size:56px;white-space:nowrap">Can you fix my backyard? 🤔</div></div>`,540,1120,-2):''),
+ // 5 flip it
+ (p,t)=>{const f=eio((p-.25)/.35);return at(p,0,`<div class="h" style="font-size:120px;text-align:center;width:960px">Flip it.</div>`,540,330)
+  +`<div style="position:absolute;left:540px;top:820px;transform:translate(-50%,-50%) perspective(1200px) rotateY(${f*180}deg);transform-style:preserve-3d"><div class="h" style="font-size:200px;padding:30px 80px;border-radius:40px;background:${f<.5?RED:GRN};color:#fff;transform:rotateY(${f<.5?0:180}deg)">${f<.5?'we':'you'}</div></div>`},
+ // 6 passionate -> backyard
+ (p,t)=>at(p,0,strike('We are passionate about gardens.',(p-.15)/.25),540,330,{r:-1})
+  +at(p,.5,after(`<div style="font:700 56px/1.15 Gelasio;color:${GRNK}">A backyard <span style="background:#CDE8C4;padding:0 .1em">you'll</span> actually use.</div>`),540,700,{r:1})
+  +(p>.75?slam(p,.75,note('About them, not us ✓',GRN,40),540,1200,-3):''),
+ // 7 experience -> photos
+ (p,t)=>at(p,0,strike('We have twenty years of experience.',(p-.15)/.25),540,300,{r:-1})
+  +at(p,.45,after(`<div style="font:700 40px Gelasio;color:${GRNK};margin-bottom:20px">Real Toowoomba gardens</div><div style="display:flex;gap:20px">${tile('BEFORE',0)}${tile('AFTER',1)}</div>`),540,640,{r:1}),
+ // 8 keep we for proof
+ (p,t)=>at(p,0,`<div class="card" style="width:900px;padding:50px 50px">${pill('we','the proof',NAVY)}</div>`,540,380,{r:-1})
+  +at(p,.4,`<div class="card" style="width:900px;padding:50px 50px">${pill('you','everything else',GRN)}</div>`,540,760,{r:1}),
+ // 9 tonight count
+ (p,t)=>{const k=clamp((p-.05)/.4);return at(p,0,`<div class="h" style="font-size:90px;text-align:center;width:960px">Tonight's <span class="hl">homework</span></div>`,540,300)
+  +at(p,.05,`<div class="card" style="width:880px;padding:40px 50px"><div style="display:flex;align-items:center;gap:30px;height:120px"><div class="h" style="font-size:64px;width:200px">WE</div>${tally(Math.round(k*7),RED)}</div><div style="display:flex;align-items:center;gap:30px;height:120px;margin-top:20px"><div class="h" style="font-size:64px;width:200px">YOU</div>${tally(Math.round(clamp((p-.3)/.25)*2),GRN)}</div></div>`,540,520,{r:-1})
+  +(p>.72?slam(p,.72,stamp('WE WINS? REWRITE THE TOP',RED,48),540,1080,-5):'')},
+ // 10 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px;line-height:1.05">Write for <span class="hl">them</span>, not you</div>`,540,290)
+  +at(p,.15,`<div class="card" style="width:820px;padding:30px 40px">${garden(200,1).replace('height:200px','height:200px;border-radius:18px')}<div style="font:700 50px/1.15 Gelasio;color:${GRNK};margin-top:24px">A backyard you'll actually use.</div><div style="display:inline-block;margin-top:22px;font:700 30px Inter;padding:20px 32px;border-radius:12px;background:${GRNK};color:#fff">See real Toowoomba gardens</div></div>`,540,470,{r:-1})
+  +at(p,.45,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1150),
+];
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(47,93,58,.08),transparent 70%),#EEF2EC`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>
