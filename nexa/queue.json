@@ -1369,5 +1369,21 @@
   "caption": "Count how many times your homepage says \"we\". Go on, we'll wait. 👀\n\nMost small business homepages talk about themselves: our team, our values, our mission. Your customer just wants to know if you can fix their problem.\n\nFlip every \"we\" line into a \"you\" line. Keep \"we\" for the proof (real photos, real jobs). Use \"you\" for everything else.\n\nWhat's your count? Drop it below 👇 Save this for your next website update and follow for more fixes.\n\nMade by Nexa Web Development.\n\n#websitetips #webdesign #copywriting #smallbusinessaustralia #websitecopy #tradiebusiness #smallbusinesstips #marketingtips",
   "created": "2026-12-05 17:40 AEDT",
   "status": "silent preview: script + visuals done, capcheck 0 problems; needs voice (vo_el.py, join2.py, align.py, build.py, render, mix, transcribe + synccheck) then approval"
+ },
+ {
+  "slug": "internet-stories-ep19-blockbuster",
+  "format": "reel",
+  "posted": false,
+  "approved": false,
+  "post_on": "2026-12-05",
+  "hook": "In 2000, Blockbuster could have bought Netflix for $50 million. It said no.",
+  "topic": "Internet Stories ep.19: Netflix (DVD-by-mail website, monthly plan with no late fees, losing money) pitched Blockbuster in Dallas in 2000: buy us for $50M and we run your online store. By Marc Randolph's account the CEO struggled not to laugh. Blockbuster filed for bankruptcy Sept 2010; Netflix streaming from 2007. Lesson: customers look online first.",
+  "style": "light modern Internet Stories template (ep18), generic video store, DVDs, mailers drawn in code, no logos; made-up plumbers in lesson scene",
+  "voice": "ElevenLabs Brian, eleven_v3 (NOT yet voiced: ElevenLabs quota_exceeded, 0 credits on 2026-12-05 20:2x)",
+  "video": "nexa/videos/internet-stories-ep19-blockbuster/ep19_preview_silent.mp4",
+  "caption": "In 2000, Netflix offered itself to Blockbuster for $50 million. Blockbuster said no. 📼\n\nWould you have bought it? Tell us below 👇\n\nThe lesson for every business: your customers look online first. Nexa Web Development builds websites that make you easy to find and easy to choose.\n\nFollow @nexaweb_dev for more Internet Stories.\n\n#internetstories #netflix #blockbuster #businessstory #techhistory #smallbusiness #webdesign #digitalmarketing #australianbusiness",
+  "created": "2026-12-05 20:40 AEDT",
+  "status": "silent preview: script + visuals done, capcheck 0 problems; needs voice (vo_el.py, join2.py, align.py, build_modern.py, render, mix.py with sfx), transcribe + synccheck, then approval",
+  "note": "8:17 pm reel slot. Facts: Fortune/Newsweek/Yahoo (Randolph book 'That Will Never Work'), UPI/WashTimes (bankruptcy Sept 23 2010)."
  }
 ]
