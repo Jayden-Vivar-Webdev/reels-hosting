@@ -1,0 +1,116 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('../../../../pipeline/fonts/Caveat.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:#150C2B;background:#EAF0F7}
+#bg,#stage,#fx{position:absolute;inset:0}
+.h{font-weight:800;letter-spacing:-.04em;line-height:1}
+.card{position:relative;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(21,12,43,.10),0 0 0 2px rgba(21,12,43,.06);text-align:left}
+.hl{background:#B9A6FF;padding:0 .1em;border-radius:.1em}
+.lab{font-weight:700;font-size:28px;letter-spacing:6px;color:#6E7891}
+#cap{position:absolute;left:150px;width:780px;top:1385px;text-align:center;font-weight:800;font-size:80px;letter-spacing:-.04em;line-height:1.14}
+#cap span{display:inline-block;margin:0 .1em;color:#150C2B}
+#cap span.k{color:#fff;background:#6557E8;padding:0 .12em .04em;border-radius:.12em}
+#tag{position:absolute;left:60px;top:236px;font-weight:800;font-size:30px;letter-spacing:5px;color:#6557E8}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fx"></div>
+<div style="position:absolute;opacity:0;font-family:Caveat">a<span style="font-family:Gelasio">c</span><span style="font-family:Inter">d</span></div><div id="cap"></div><div id="tag">WEBSITE TIP · THE SQUINT TEST</div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const S=$('stage'),C=$('cap'),BG=$('bg'),FX=$('fx');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(7.5*x)};
+const mix=(a,b,k)=>a+(b-a)*k;
+function at(p,d,html,x,y,o={}){const s=spring((p-d)*3.2),e=ease((p-d)*4);
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(${o.c===false?0:'-50%'},${(1-s)*60}px) scale(${.9+.1*s}) rotate(${(o.r||0)*(1-s)}deg);opacity:${clamp(e*1.6)}">${html}</div>`}
+const stamp=(t,c='#E5484D',fs=64)=>`<div class="h" style="font-size:${fs}px;padding:12px 30px;border:7px solid ${c};color:${c};border-radius:16px;background:#fff;white-space:nowrap;letter-spacing:3px">${t}</div>`;
+function slam(p,d,html,x,y,r=-8){const q=clamp((p-d)/.08);if(q<=0)return '';const s=1+.6*(1-ease(q));
+ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${r}deg);opacity:${clamp(q*2)}">${html}</div>`}
+const NAVY='#150C2B',IND='#6557E8',RED='#E5484D',GRN='#12A150',GREY='#6A6480';
+const tick=(on,c=GRN)=>`<div style="width:62px;height:62px;flex:none;border-radius:18px;background:${on?c:'#EEE9E2'};color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">${on?'✓':''}</div>`;
+const note=(t,c=NAVY,fs=40)=>`<div class="card" style="padding:18px 30px;border-radius:22px"><div class="h" style="font-size:${fs}px;white-space:nowrap;color:${c}">${t}</div></div>`;
+// marker ring (freehand ellipse) drawn over time
+function ring(q,w,h,c=RED){const L=Math.PI*(w+h)*0.55;return `<svg width="${w+40}" height="${h+40}" style="overflow:visible"><path d="M${w*.15+20},${h*.1+22} C${w*.55},${-6} ${w+52},${h*.12} ${w+30},${h*.55+20} S${w*.5},${h+52} ${18},${h*.6+20} S${w*.3},${10} ${w*.62},${16}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${L*1.6}" stroke-dashoffset="${L*1.6*(1-ease(q))}"/></svg>`}
+
+const strike2=(t,q)=>`<div class="card" style="width:880px;padding:30px 40px;background:#F6F4F1"><div class="lab">BEFORE</div><div style="position:relative;display:inline-block;margin-top:12px;font:600 52px/1.2 Inter;color:#9AA0A6">${t}<div style="position:absolute;left:-6px;top:52%;height:7px;border-radius:4px;background:${RED};width:${clamp(q)*104}%"></div></div></div>`;
+
+const OCH='#B8741A',INK='#23303D',PAPER='#FFFFFF';
+function phone(inner,blur=0,w=560,h=1000,z=1.12){return `<div style="width:${w}px;height:${h}px;border-radius:64px;background:${NAVY};padding:16px;box-shadow:0 40px 80px rgba(21,12,43,.28)"><div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:${PAPER};position:relative"><div style="position:absolute;left:0;top:0;width:${(w-32)/z}px;zoom:${z};filter:blur(${blur}px)">${inner}</div><div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:${NAVY}"></div></div></div>`}
+const logo=`<svg width="46" height="46" viewBox="0 0 46 46"><rect width="46" height="46" rx="10" fill="${OCH}"/><path d="M10 30 L23 13 L36 30 Z" fill="#FBE3B8"/><rect x="14" y="30" width="18" height="6" fill="#FBE3B8"/></svg>`;
+const hdr=`<div style="height:74px"></div><div style="background:#fff;border-bottom:1px solid #E6E2DA;padding:18px 24px;display:flex;align-items:center;gap:12px">${logo}<div style="font:700 29px Gelasio;color:${INK}">Ochre Hill Painters</div><div style="flex:1"></div><div style="width:34px"><div style="height:4px;background:${INK};margin:6px 0"></div><div style="height:4px;background:${INK};margin:6px 0"></div><div style="height:4px;background:${INK};margin:6px 0"></div></div></div>`;
+const house=(h=260,fresh=1)=>`<div style="height:${h}px;position:relative;overflow:hidden;background:linear-gradient(180deg,#9FC6E6 0 62%,#8DB873 62%)"><div style="position:absolute;left:16%;bottom:${h*.3}px;width:68%;height:${h*.38}px;background:${fresh?'#F3E6CF':'#CFC6B6'}"></div><div style="position:absolute;left:10%;bottom:${h*.68-2}px;width:80%;height:${h*.24}px;background:#6B4A3A;clip-path:polygon(50% 0,100% 100%,0 100%)"></div><div style="position:absolute;left:24%;bottom:${h*.38}px;width:14%;height:${h*.16}px;background:#3E5A73;border:5px solid #fff"></div><div style="position:absolute;left:62%;bottom:${h*.38}px;width:14%;height:${h*.16}px;background:#3E5A73;border:5px solid #fff"></div><div style="position:absolute;left:44%;bottom:${h*.3}px;width:12%;height:${h*.24}px;background:${OCH}"></div><div style="position:absolute;left:84%;bottom:${h*.2}px;width:6px;height:${h*.62}px;background:#9A9A9A;transform:rotate(-12deg)"></div></div>`;
+// v=0 before, 1 after
+function site(v=0){
+ if(!v) return hdr+`<div style="background:#FF2E63;color:#fff;padding:26px 22px;text-align:center"><div style="font:900 44px Inter;letter-spacing:1px">SUMMER SALE!</div><div style="font:800 26px Inter;margin-top:4px">20% OFF ALL INTERIORS</div></div>`+house(250,1)
+  +`<div style="padding:26px 26px 0"><div style="font:600 24px Inter;color:#8A8F96">Welcome to our website</div><div style="font:400 22px/1.5 Inter;color:#9AA0A6;margin-top:10px">We are a family owned business with many years of experience in the industry, offering a wide range of services.</div></div><div style="padding:24px 26px"><div style="display:inline-block;font:600 24px Inter;padding:16px 26px;border-radius:10px;background:#EDEEF0;color:#B3B7BD">Get a quote</div></div>`;
+ return hdr+house(330,1)+`<div style="padding:30px 26px 0"><div style="font:800 54px/1.05 Inter;color:${INK};letter-spacing:-1.5px">House painters in Orange.</div><div style="font:500 24px/1.45 Inter;color:#4B5563;margin-top:14px">Interiors, exteriors and roofs. Fixed quotes within 48 hours.</div></div><div style="padding:26px 26px"><div style="display:inline-block;font:800 30px Inter;padding:22px 36px;border-radius:12px;background:${OCH};color:#fff">Get a free quote</div></div><div style="padding:0 26px;font:600 20px Inter;color:#8A8F96">Summer: 20% off interiors</div>`}
+const lbl=(t,c=IND)=>`<div style="font:800 34px DM Sans;color:#fff;background:${c};padding:10px 22px;border-radius:14px;white-space:nowrap;box-shadow:0 10px 24px rgba(21,12,43,.18)">${t}</div>`;
+const eye=(q)=>`<svg width="300" height="140" viewBox="0 0 300 140"><path d="M20 70 Q150 ${70-60*(1-q)} 280 70 Q150 ${70+60*(1-q)} 20 70Z" fill="#fff" stroke="${NAVY}" stroke-width="10"/><circle cx="150" cy="70" r="${30*(1-q*.7)}" fill="${NAVY}"/></svg>`;
+const btn=(t,c,fg,b=0)=>`<div style="display:inline-block;font:800 46px Inter;padding:26px 46px;border-radius:16px;background:${c};color:${fg};${b?'box-shadow:0 14px 30px rgba(184,116,26,.4)':''}">${t}</div>`;
+const sw=(c,t,on)=>`<div style="text-align:center"><div style="width:130px;height:130px;border-radius:30px;background:${c};${on?`box-shadow:0 0 0 8px #fff,0 0 0 14px ${GRN}`:''}"></div><div style="font:700 26px Inter;color:${GREY};margin-top:16px">${t}</div></div>`;
+const SC=[
+ // 0 hook: squinting eye + blurred phone
+ (p,t)=>at(p,0,phone(site(0),clamp(p*2)*7,560,880),540,290,{r:-1.5})
+  +at(p,.1,`<div class="card" style="padding:14px 26px">${eye(.5+.4*Math.sin(t*3)**2)}</div>`,540,1110,{r:2})
+  +(p>.55?slam(p,.55,note('Where is the button? 🤔',IND,46),540,1000,-4):''),
+ // 1 meet the site
+ (p,t)=>at(p,0,phone(site(0),0,600,1040),540,270,{r:-1})
+  +(p>.35?slam(p,.35,note('Made-up business',GREY,36),830,1210,5):''),
+ // 2 squint test title + blur ramps
+ (p,t)=>at(p,0,`<div class="h" style="font-size:96px;text-align:center;width:960px">The <span class="hl">squint</span> test</div>`,540,280)
+  +at(p,.1,phone(site(0),clamp((p-.35)/.4)*12,500,860),540,440,{r:1})
+  +at(p,.45,`<div class="card" style="padding:10px 22px">${eye(.85)}</div>`,850,1150,{r:-4}),
+ // 3 what's left: labels on blurred phone
+ (p,t)=>at(p,0,phone(site(0),12,560,960),540,280,{r:-1})
+  +(p>.25?slam(p,.25,lbl('big shapes',NAVY),250,700,-6):'')
+  +(p>.45?slam(p,.45,lbl('a photo',GREY),830,800,5):'')
+  +(p>.65?slam(p,.65,lbl('brightest thing',RED),790,470,-4):''),
+ // 4 banner wins, button vanishes
+ (p,t)=>{const b=clamp((p-.55)/.25)*12;return at(p,0,phone(site(0),b,560,960),540,280,{r:-1})
+  +`<div style="position:absolute;left:276px;top:452px">${ring(clamp((p-.1)/.25),560,160)}</div>`
+  +(p>.3?slam(p,.3,lbl('1st thing you see',RED),540,330,-3):'')
+  +(p>.5?`<div style="position:absolute;left:250px;top:1125px">${ring(clamp((p-.5)/.2),260,90,IND)}</div>`+slam(p,.6,note('Quote button? Gone.',IND,40),640,1260,-3):'')},
+ // 5 customer taps the banner
+ (p,t)=>{const tp=clamp((p-.3)/.2);return at(p,0,phone(site(0),0,560,960),540,280,{r:-1})
+  +`<div style="position:absolute;left:${mix(860,560,tp)}px;top:${mix(1200,500,tp)}px;font-size:120px;transform:translate(-50%,-50%) scale(${p>.5&&p<.56?.85:1})">👆</div>`
+  +(p>.6?slam(p,.6,stamp('MISSED THE QUOTE',RED,60),540,1160,-5):'')},
+ // 6 fix: bold button colour only for it
+ (p,t)=>at(p,0,`<div class="card" style="width:880px;padding:34px 40px;background:#F6F4F1"><div class="lab">BEFORE</div><div style="margin-top:18px">${btn('Get a quote','#EDEEF0','#B3B7BD')}</div></div>`,540,280,{r:-1})
+  +at(p,.25,`<div class="card" style="width:880px;padding:34px 40px;box-shadow:0 0 0 5px ${GRN},0 24px 60px rgba(21,12,43,.12)"><div class="lab" style="color:${GRN}">AFTER</div><div style="margin-top:18px">${btn('Get a free quote',OCH,'#fff',1)}</div></div>`,540,580,{r:1})
+  +at(p,.55,`<div class="card" style="width:880px;padding:34px 40px"><div class="lab" style="margin-bottom:22px">THIS COLOUR = BUTTON ONLY</div><div style="display:flex;justify-content:space-around">${sw(INK,'text',0)}${sw('#9FC6E6','photo',0)}${sw(OCH,'button',1)}</div></div>`,540,900,{r:-1}),
+ // 7 headline biggest
+ (p,t)=>at(p,0,strike2('Welcome to our website',(p-.15)/.25),540,300,{r:-1})
+  +at(p,.45,`<div class="card" style="width:880px;padding:34px 40px;box-shadow:0 0 0 5px ${GRN},0 24px 60px rgba(21,12,43,.12)"><div class="lab" style="color:${GRN}">AFTER</div><div style="font:800 92px/1.02 Inter;letter-spacing:-3px;color:${INK};margin-top:14px">House painters in <span style="color:${OCH}">Orange.</span></div></div>`,540,620,{r:1})
+  +(p>.75?slam(p,.75,note('What + where ✓',GRN,42),540,1200,-3):''),
+ // 8 squint again on fixed site
+ (p,t)=>{const b=clamp((p-.1)/.3)*10;return at(p,0,phone(site(1),b,560,960),540,280,{r:1})
+  +(p>.45?slam(p,.45,lbl('1. what you do',NAVY),250,830,-5):'')
+  +(p>.6?slam(p,.6,lbl('2. real work',GRN),830,560,4):'')
+  +(p>.75?slam(p,.75,lbl('3. one button',OCH),810,1060,-3):'')},
+ // 9 try it now
+ (p,t)=>at(p,0,`<div class="h" style="font-size:90px;text-align:center;width:960px;line-height:1.05">Squint at <span class="hl">yours</span>. Now.</div>`,540,290)
+  +at(p,.15,`<div class="card" style="width:860px;padding:44px 50px"><div style="display:flex;align-items:center;gap:30px"><div style="flex:none">${eye(.8)}</div><div class="h" style="font-size:58px">What do you see first?</div></div></div>`,540,560,{r:-1})
+  +(p>.55?slam(p,.55,note('Tell me in the comments 👇',IND,44),540,1020,-3):''),
+ // 10 CTA
+ (p,t)=>at(p,0,`<div class="h" style="font-size:80px;text-align:center;width:960px;line-height:1.05">5 minute <span class="hl">website</span> fixes</div>`,540,290)
+  +at(p,.12,phone(site(1),0,460,700),540,440,{r:-1})
+  +at(p,.45,`<div style="border-radius:999px;padding:26px 56px;font-size:52px;font-weight:800;white-space:nowrap;background:${IND};color:#fff;box-shadow:0 18px 40px rgba(101,87,232,.35)">+ Follow @nexaweb_dev</div>`,540,1190),
+];
+function lineAt(t){let i=0;for(let k=0;k<DATA.lines.length;k++)if(t>=DATA.lines[k].start-0.05)i=k;return i}
+window.render=function(t){
+ const i=lineAt(t),L=DATA.lines[i],nx=DATA.lines[i+1];
+ const end=nx?nx.start:DATA.total,d=end-L.start,lt=t-L.start+0.05,p=clamp(lt/d);
+ BG.style.cssText=`background:radial-gradient(820px 700px at ${72+6*Math.sin(t*.3)}% 16%,rgba(255,255,255,.85),transparent 70%),radial-gradient(760px 640px at ${18+5*Math.cos(t*.25)}% 80%,rgba(201,138,43,.10),transparent 70%),#EAF0F7`;
+ const zoom=1+0.02*p;
+ const out=nx?clamp((t-(end-0.16))/0.16):0;S.innerHTML=`<div style="position:absolute;inset:0;opacity:${1-out};transform:scale(${zoom*(1+out*.04)}) translateY(${-out*24}px);transform-origin:540px 760px">${SC[i](p,t)}</div>`;
+ FX.innerHTML=(i>0&&lt<.15)?`<div style="position:absolute;inset:0;background:rgba(101,87,232,${.06*(1-lt/.15)})"></div>`:'';
+ const ch=DATA.chunks.find(c=>t>=c.start&&t<c.end+0.25);
+ if(!ch){C.innerHTML='';return}
+ C.innerHTML=ch.words.map(w=>{const a=t-(w.start-0.03),on=a>=0,pop=on?0.85+0.15*ease(a/0.12):1;return `<span class="${w.k?'k':''}" style="opacity:${on?1:0};transform:scale(${pop})">${w.w}</span>`}).join(' ');
+};
+window.fontsReady=document.fonts.ready;
+</script></body></html>
