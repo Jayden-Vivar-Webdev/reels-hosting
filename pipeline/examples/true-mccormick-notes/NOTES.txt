@@ -1,0 +1,8 @@
+Ricky McCormick's encrypted notes (St. Louis area, 1999). Format: unsolved mystery / creepiest detail. Silhouettes only, no body shown; cipher text on screen is an invented illustration and labelled as such.
+mc.js needs bt.js (true-bennington-triangle) inserted into scene.html before window.render, then mc.js.
+VOICE: ElevenLabs quota_exceeded (0 credits) on 2026-12-07 9:43 am slot -> Kokoro am_onyx preview, joined VO atempo=1.2, line starts/dur divided by 1.2. Pending Jayden's OK.
+SFX: hsfx.py + bridgesfx.py + thanks-mate/campsfx.py; music_tc.py, MUSIC=0.05. Stinger moved to line start so it doesn't mask "in no code".
+Transcribe (final mp4): every scripted word back (ASR writes "code breakers"/"codebreakers" variants).
+Sources: fbi.gov (Help Solve an Open Murder Case, part 2), en.wikipedia.org (Ricky McCormick's encrypted notes), cbsnews.com, mentalfloss.com.
+Confirmed in 2+: body found June 30 1999 in a field near St. Louis (FBI, Wiki, CBS, MF); age 41 (FBI, Wiki, CBS); killed elsewhere and dumped (FBI, CBS); two notes in his pants pockets (FBI, Wiki, CBS, MF); letters/numbers/parentheses (Wiki, CBS); FBI CRRU + American Cryptogram Association couldn't solve (FBI, Wiki); 2011 public appeal (Wiki, CBS, MF); Olson quote re whereabouts / solving homicide (FBI, Wiki, MF); mother "He didn't write in no code" (Wiki, MF); cause of death undetermined (Wiki, MF); unsolved, no one brought to justice (FBI, Wiki, CBS, MF).
+Left out: his criminal record, the 'used codes since childhood' claim (CBS) vs family denial (Wiki) beyond the mother's quote, 15-mile/no-car detail (single source), Orlando trip, hospital visits.
