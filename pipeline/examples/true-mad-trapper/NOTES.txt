@@ -1,0 +1,8 @@
+The Mad Trapper of Rat River ("Albert Johnson"), NWT/Yukon 1931-32. True unsolved identity. Format: unsolved mystery / creepiest detail. Silhouettes from behind only, no faces, no body shown.
+mt.js needs dyatlov.js (true-dyatlov-pass) + bt.js (true-bennington-triangle) inserted into scene.html before window.render, then mt.js.
+VOICE: ElevenLabs quota_exceeded (0 credits) on 2026-12-07 12:43 pm slot -> Kokoro am_onyx preview (vo.py SPEED=1.27 TAIL=0.8), pending Jayden's OK.
+SFX: hsfx.py (OUT="sfx") + thanks-mate/campsfx.py + true-israel-keyes/extra.py; music_tc.py; MUSIC=0.04 python3 mix.py.
+Transcribe (final mp4): every scripted word back; full-file ASR hears "$1,000" for "two thousand" but the isolated segment reads "$2,000" (ASR context artefact, audio is clear).
+Sources: en.wikipedia.org/wiki/Albert_Johnson_(criminal); thecanadianencyclopedia.ca/en/article/albert-johnson; edmonton.ctvnews.ca (Othram DNA, Swedish ancestry).
+Confirmed in 2+: arrived Fort McPherson area July 1931; trappers' complaints Dec 1931; King shot through the door and survived; dynamite siege at about -40; vanished; caribou-track trick; killed Const. Edgar Millen 30 Jan 1932; crossed Richardson Mtns; Wop May's plane found the trail; shot dead 17 Feb 1932 Eagle River, Yukon; over $2,000 cash + gold on him; no identity; exhumed (2007); DNA/isotopes -> Swedish / Scandinavian; identity still unknown; "Albert Johnson" suspected alias.
+Left out (sources disagree / single source): manhunt length (48 vs 49 days), who was wounded in the final fight (King vs Hersey), "first RCMP use of aircraft", fingerprints, pearls.
